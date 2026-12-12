@@ -1,35 +1,38 @@
 name: Coletar monitor
 
 on:
-  workflow_dispatch:
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: "*/15 * * * *"   # a cada 15 minutos (o GitHub pode atrasar alguns minutos)
+  workflow_dispatch: {}       # permite rodar na mão em Actions › Coletar monitor › Run workflow
 
 permissions:
   contents: write
 
+concurrency:
+  group: coletar-monitor
+  cancel-in-progress: false
+
 jobs:
   coletar:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - name: Baixar repositório
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Configurar Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: 20
 
-      - name: Instalar dependências (se houver)
-        run: |
-          if [ -f package.json ]; then npm install; fi
-
-      - name: Executar coletor
+      - name: Rodar coletor
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
         run: node scripts/coletar.mjs
 
-      - name: Salvar dados coletados
+      - name: Salvar dados no repositório
         run: |
-          git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git config --local user.name "github-actions[bot]"
-          git add .
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Atualizar dados do monitor" && git push)
+          git config user.name "monitor-bot"
+          git config user.email "monitor-bot@users.noreply.github.com"
+          git add dados/monitor.json dados/cache-links.json
+          git diff --cached --quiet || git commit -m "Atualiza monitor $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
