@@ -1,0 +1,10 @@
+Escudos oficiais da Central de Marcas FPF (gabaritos de 1200/800 px), recortados e reduzidos para 256 x 256 px com fundo transparente.
+
+Para trocar um escudo, substitua o arquivo mantendo o nome da sigla:
+PAL Palmeiras · COR Corinthians · SAO São Paulo · SAN Santos
+NOV Furia Novorizontino · RBB Red Bull Bragantino · POR Portuguesa · CAP Capivariano
+GUA Guarani · BOT Botafogo-SP · MIR Mirassol · PRI Primavera
+SBF São Bernardo · NOR Noroeste · JUV Juventus · FER Ferroviária
+
+Atenção: o escudo do Novorizontino na Central ainda é o do Grêmio Novorizontino. Quando a Central receber a marca da Furia Novorizontino, substitua NOV.png.
+Se faltar um arquivo, o painel usa a foto de perfil do Instagram do clube e, sem ela, a sigla.

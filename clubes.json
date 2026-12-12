@@ -1,0 +1,37 @@
+[
+  { "nome": "Palmeiras", "sigla": "PAL", "instagram": "palmeiras", "pote": 1, "g7": true,
+    "noticias": { "janela": "2d", "buscas": ["\"Palmeiras\" site:ge.globo.com", "\"Palmeiras\" futebol"] } },
+  { "nome": "Corinthians", "sigla": "COR", "instagram": "corinthians", "pote": 1, "g7": true,
+    "noticias": { "janela": "2d", "buscas": ["\"Corinthians\" site:ge.globo.com", "\"Corinthians\" futebol"] } },
+  { "nome": "São Paulo", "sigla": "SAO", "instagram": "saopaulofc", "pote": 1, "g7": true,
+    "noticias": { "janela": "2d", "buscas": ["\"São Paulo\" Tricolor site:ge.globo.com", "\"São Paulo FC\" OR (\"São Paulo\" Tricolor futebol)"] } },
+  { "nome": "Santos", "sigla": "SAN", "instagram": "santosfc", "pote": 1, "g7": true,
+    "noticias": { "janela": "2d", "buscas": ["\"Santos\" Peixe site:ge.globo.com", "\"Santos FC\" OR (\"Santos\" Peixe futebol)"] } },
+
+  { "nome": "Furia Novorizontino", "sigla": "NOV", "instagram": "furianovorizontino", "pote": 2, "g7": true,
+    "noticias": { "janela": "7d", "buscas": ["Novorizontino site:futebolinterior.com.br", "Novorizontino OR \"Furia Novorizontino\""] } },
+  { "nome": "Red Bull Bragantino", "sigla": "RBB", "instagram": "redbullbragantino", "pote": 2, "g7": true,
+    "noticias": { "janela": "2d", "buscas": ["Bragantino site:futebolinterior.com.br", "\"Red Bull Bragantino\" OR \"RB Bragantino\""] } },
+  { "nome": "Portuguesa", "sigla": "POR", "instagram": "portuguesaoficial", "pote": 2, "g7": false,
+    "noticias": { "janela": "7d", "buscas": ["Portuguesa Lusa site:futebolinterior.com.br", "\"Portuguesa\" Lusa Canindé futebol"] } },
+  { "nome": "Capivariano", "sigla": "CAP", "instagram": "capivariano", "pote": 2, "g7": false,
+    "noticias": { "janela": "7d", "buscas": ["Capivariano site:futebolinterior.com.br", "\"Capivariano\" futebol"] } },
+
+  { "nome": "Guarani", "sigla": "GUA", "instagram": "guaranifc_oficial", "pote": 3, "g7": false,
+    "noticias": { "janela": "7d", "buscas": ["Guarani Bugre site:futebolinterior.com.br", "\"Guarani\" Bugre Campinas futebol"] } },
+  { "nome": "Botafogo-SP", "sigla": "BOT", "instagram": "botafogosp", "pote": 3, "g7": false,
+    "noticias": { "janela": "7d", "buscas": ["Botafogo Ribeirão site:futebolinterior.com.br", "\"Botafogo-SP\" OR (Botafogo \"Ribeirão Preto\" futebol)"] } },
+  { "nome": "Mirassol", "sigla": "MIR", "instagram": "mirassolfc", "pote": 3, "g7": true,
+    "noticias": { "janela": "2d", "buscas": ["Mirassol site:futebolinterior.com.br", "\"Mirassol\" futebol"] } },
+  { "nome": "Primavera", "sigla": "PRI", "instagram": "ecprimaveraoficial", "pote": 3, "g7": false,
+    "noticias": { "janela": "7d", "buscas": ["Primavera Indaiatuba site:futebolinterior.com.br", "\"Primavera\" Indaiatuba futebol"] } },
+
+  { "nome": "São Bernardo", "sigla": "SBF", "instagram": "saobernardo_fc", "pote": 4, "g7": false,
+    "noticias": { "janela": "7d", "buscas": ["\"São Bernardo FC\" site:futebolinterior.com.br", "\"São Bernardo FC\" OR (\"São Bernardo\" Tigre futebol)"] } },
+  { "nome": "Noroeste", "sigla": "NOR", "instagram": "ecnoroeste", "pote": 4, "g7": false,
+    "noticias": { "janela": "7d", "buscas": ["Noroeste Bauru site:futebolinterior.com.br", "\"Noroeste\" Bauru Norusca futebol"] } },
+  { "nome": "Juventus", "sigla": "JUV", "instagram": "juventussaf", "pote": 4, "g7": false,
+    "noticias": { "janela": "7d", "buscas": ["Juventus Mooca site:futebolinterior.com.br", "\"Juventus\" Mooca OR \"Juventus-SP\" OR \"Moleque Travesso\""] } },
+  { "nome": "Ferroviária", "sigla": "FER", "instagram": "ferroviariasaf", "pote": 4, "g7": false,
+    "noticias": { "janela": "7d", "buscas": ["Ferroviária Araraquara site:futebolinterior.com.br", "\"Ferroviária\" Araraquara Locomotiva futebol"] } }
+]

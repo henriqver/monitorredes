@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monitor Paulistão 2027</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  .plat-bg-instagram { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); }
+  .col-body::-webkit-scrollbar { width: 6px; }
+  .col-body::-webkit-scrollbar-thumb { background: #e2e8f0; border-radius: 6px; }
+</style>
+</head>
+<body class="bg-[#f8fafc] font-sans text-slate-800 p-4 sm:p-6 min-h-screen">
+<div class="space-y-5">
+
+  <!-- Filtros -->
+  <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-200/80 flex flex-col xl:flex-row xl:items-center gap-4">
+    <div class="flex flex-wrap gap-2 items-center">
+      <span class="text-xs font-bold text-slate-400 uppercase mr-2">Clubes:</span>
+      <button data-grupo="g4" class="grp px-3.5 py-1.5 rounded-xl border font-semibold text-xs transition shadow-sm">G4</button>
+      <button data-grupo="g7" class="grp px-3.5 py-1.5 rounded-xl border font-semibold text-xs transition shadow-sm">G7</button>
+      <button data-grupo="todos" class="grp px-3.5 py-1.5 rounded-xl border font-semibold text-xs transition shadow-sm">Todos</button>
+    </div>
+    <div class="flex flex-wrap gap-2 items-center xl:pl-4 xl:border-l xl:border-slate-200">
+      <span class="text-xs font-bold text-slate-400 uppercase mr-2">Período:</span>
+      <button data-periodo="hoje" class="per px-3 py-2 rounded-xl text-xs font-bold transition">Hoje</button>
+      <button data-periodo="48h" class="per px-3 py-2 rounded-xl text-xs font-bold transition">Hoje e ontem</button>
+      <button data-periodo="7d" class="per px-3 py-2 rounded-xl text-xs font-bold transition">7 dias</button>
+    </div>
+    <div class="relative xl:w-72">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="absolute left-3.5 top-3 text-slate-400 w-4 h-4"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      <input type="text" id="busca" placeholder="Buscar clube, legenda ou notícia..." class="w-full pl-10 pr-4 py-2.5 bg-slate-50 rounded-xl border border-slate-200 outline-none focus:border-indigo-500 text-xs font-semibold text-slate-700">
+    </div>
+    <div class="flex items-center gap-3 flex-wrap xl:ml-auto">
+      <span id="resumo" class="text-xs font-semibold text-slate-500"></span>
+      <div id="sync-status" title="" class="flex items-center gap-1.5 text-xs font-semibold text-amber-600 bg-amber-50 px-3 py-1.5 rounded-xl border border-amber-200">Carregando…</div>
+    </div>
+  </div>
+
+  <div id="aviso" class="hidden bg-white p-6 rounded-2xl shadow-sm border border-slate-200/80 text-sm text-slate-600"></div>
+
+  <!-- Colunas -->
+  <div class="overflow-x-auto pb-3">
+    <div id="colunas" class="flex gap-4 items-start w-max"></div>
+  </div>
+</div>
+
+<script>
+{
+const ON = 'bg-indigo-600 text-white border-indigo-600 shadow-sm';
+const OFF = 'bg-slate-100 text-slate-600 border-slate-200 hover:bg-slate-200';
+const TIPO = { IMAGE: 'Foto', VIDEO: 'Vídeo', CAROUSEL_ALBUM: 'Carrossel' };
+const IG_SVG = c => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="${c}"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>`;
+const NEWS_SVG = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg>';
+
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const norm = s => String(s ?? '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+const url = u => /^https:\/\//.test(u || '') ? esc(u) : '#';
+
+function haQuanto(iso) {
+  const min = Math.round((Date.now() - new Date(iso).getTime()) / 60000);
+  if (min < 1) return 'agora';
+  if (min < 60) return `há ${min} min`;
+  const h = Math.round(min / 60);
+  if (h < 24) return `há ${h} h`;
+  const d = Math.round(h / 24);
+  return d === 1 ? 'ontem' : `há ${d} dias`;
+}
+function inicioPeriodo(p) {
+  const agora = new Date();
+  if (p === 'hoje') { const d = new Date(agora); d.setHours(0, 0, 0, 0); return d.getTime(); }
+  if (p === '48h') { const d = new Date(agora); d.setDate(d.getDate() - 1); d.setHours(0, 0, 0, 0); return d.getTime(); }
+  return agora.getTime() - 7 * 864e5;
+}
+
+// Se não houver escudos/SIGLA.png, usa a foto do perfil do Instagram; sem ela, a sigla
+window.trocaEscudo = img => {
+  if (img.dataset.alt) { img.src = img.dataset.alt; img.dataset.alt = ''; img.className = 'w-10 h-10 rounded-full object-cover border border-slate-200 flex-shrink-0'; return; }
+  img.replaceWith(Object.assign(document.createElement('div'), { className: 'w-10 h-10 rounded-xl bg-indigo-50 border border-indigo-100 flex items-center justify-center text-indigo-600 text-[11px] font-black flex-shrink-0', textContent: img.dataset.sigla }));
+};
+
+let dados = null;
+let grupo = 'todos';
+let periodo = '48h';
+const fonte = {}; // por clube: { ig: true, news: true }
+const abertos = new Set();
+
+function cardPost(p) {
+  const img = p.imagem
+    ? `<img src="${url(p.imagem)}" alt="" loading="lazy" referrerpolicy="no-referrer" class="w-full aspect-[4/5] object-cover bg-slate-100" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'w-full aspect-[4/5] plat-bg-instagram'}))">`
+    : `<div class="w-full aspect-[4/5] plat-bg-instagram flex items-center justify-center text-white">${IG_SVG('w-10 h-10')}</div>`;
+  const aberto = abertos.has(p.id);
+  return `<article class="rounded-xl border border-slate-200/80 overflow-hidden bg-white">
+    <a href="${url(p.link)}" target="_blank" rel="noopener" class="block relative">${img}
+      <span class="absolute top-2 left-2 text-[10px] font-bold uppercase tracking-wider text-white bg-black/40 px-2 py-0.5 rounded-full">${TIPO[p.tipo] || 'Post'}</span></a>
+    <div class="p-3 space-y-2">
+      <div class="flex items-center gap-1.5">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-lg plat-bg-instagram text-white">${IG_SVG('w-3.5 h-3.5')}</span>
+        <span class="text-[11px] text-slate-400 font-medium">${haQuanto(p.data)} · ${new Date(p.data).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' })}</span>
+      </div>
+      <p class="text-[13px] font-medium text-slate-800 leading-relaxed whitespace-pre-line ${aberto ? '' : 'line-clamp-4'}">${esc(p.legenda) || '<span class="text-slate-400">Post sem legenda</span>'}</p>
+      <div class="flex justify-between items-center">
+        ${p.legenda && p.legenda.length > 180 ? `<button data-abrir="${esc(p.id)}" class="text-xs font-bold text-slate-500 hover:text-slate-700">${aberto ? 'Ver menos' : 'Ver legenda completa'}</button>` : '<span></span>'}
+        <a href="${url(p.link)}" target="_blank" rel="noopener" class="text-xs font-bold text-indigo-600 hover:text-indigo-800">Abrir no Instagram →</a>
+      </div>
+    </div>
+  </article>`;
+}
+
+function cardNoticia(n) {
+  return `<article class="p-3 rounded-xl border border-slate-200/80 bg-white hover:bg-slate-50/80 transition space-y-2">
+    <div class="flex items-center gap-1.5 flex-wrap">
+      <span class="inline-flex items-center justify-center w-6 h-6 rounded-lg bg-indigo-600 text-white">${NEWS_SVG}</span>
+      <span class="text-[11px] font-semibold text-slate-600 bg-slate-100 px-2 py-0.5 rounded-lg">${esc(n.fonte)}</span>
+      <span class="text-[11px] text-slate-400 font-medium">${haQuanto(n.data)}</span>
+    </div>
+    <a href="${url(n.link)}" target="_blank" rel="noopener" class="block text-[13px] font-semibold text-slate-800 leading-relaxed hover:text-indigo-700">${esc(n.titulo)}</a>
+  </article>`;
+}
+
+function avisoIg(ig) {
+  if (ig.status === 'sem_token') return `<div class="text-[11px] font-semibold text-amber-700 bg-amber-50 border border-amber-200 rounded-xl px-3 py-2">Instagram aguardando token da API (veja o LEIAME).</div>`;
+  if (ig.status === 'erro') return `<div class="text-[11px] font-semibold text-rose-700 bg-rose-50 border border-rose-200 rounded-xl px-3 py-2">Instagram com erro na coleta: ${esc(ig.erro)}</div>`;
+  return '';
+}
+
+function render() {
+  document.querySelectorAll('.grp').forEach(b => b.className = `grp px-3.5 py-1.5 rounded-xl border font-semibold text-xs transition ${b.dataset.grupo === grupo ? ON : OFF}`);
+  document.querySelectorAll('.per').forEach(b => b.className = `per px-3 py-2 rounded-xl text-xs font-bold transition ${b.dataset.periodo === periodo ? 'bg-indigo-600 text-white shadow-sm' : 'bg-slate-100 hover:bg-slate-200 text-slate-700'}`);
+  if (!dados) return;
+
+  const q = norm(document.getElementById('busca').value.trim());
+  const desde = inicioPeriodo(periodo);
+  let visiveis = 0;
+
+  const html = dados.clubes.filter(c => grupo === 'todos' || (grupo === 'g4' ? c.pote === 1 : c.g7)).map(c => {
+    const f = fonte[c.sigla] || { ig: true, news: true };
+    const nomeBate = !q || norm(c.nome).includes(q) || norm(c.instagram).includes(q);
+    const posts = (c.ig.posts || []).map(p => ({ ...p, k: 'post' }));
+    const news = (c.noticias || []).map(n => ({ ...n, k: 'news' }));
+    let itens = [...(f.ig ? posts : []), ...(f.news ? news : [])]
+      .filter(i => nomeBate || norm(i.k === 'post' ? i.legenda : i.titulo).includes(q))
+      .sort((a, b) => new Date(b.data) - new Date(a.data));
+    const noPeriodo = itens.filter(i => new Date(i.data).getTime() >= desde);
+    if (q && !nomeBate && !itens.length) return '';
+    visiveis++;
+
+    const ultimo = itens[0];
+    const vazio = !noPeriodo.length
+      ? `<div class="text-center py-6 space-y-1"><p class="text-xs font-semibold text-slate-500">Nada novo neste período.</p>${ultimo ? `<p class="text-[11px] text-slate-400">Último conteúdo: ${haQuanto(ultimo.data)}</p>` : ''}</div>`
+      : '';
+    const qtdPosts = noPeriodo.filter(i => i.k === 'post').length;
+    const qtdNews = noPeriodo.filter(i => i.k === 'news').length;
+
+    return `<section class="w-[340px] flex-shrink-0 bg-white rounded-2xl shadow-sm border border-slate-200/80 overflow-hidden flex flex-col">
+      <div class="p-4 bg-slate-50/50 border-b border-slate-100 space-y-3">
+        <div class="flex items-center gap-2.5">
+          <img src="escudos/${esc(c.sigla)}.png" alt="Escudo ${esc(c.nome)}" data-alt="${c.ig.foto ? url(c.ig.foto) : ''}" data-sigla="${esc(c.sigla)}" referrerpolicy="no-referrer" onerror="trocaEscudo(this)" class="w-10 h-10 object-contain flex-shrink-0">
+          <div class="min-w-0">
+            <p class="font-bold text-slate-800 text-sm leading-tight">${esc(c.nome)}</p>
+            <p class="text-[10px] font-bold uppercase tracking-wider text-slate-400">${qtdPosts} posts · ${qtdNews} notícias</p>
+          </div>
+          <a href="https://www.instagram.com/${esc(c.instagram)}/" target="_blank" rel="noopener" class="ml-auto text-xs font-bold text-indigo-600 bg-indigo-50 px-2.5 py-1 rounded-lg hover:bg-indigo-100">@${esc(c.instagram)}</a>
+        </div>
+        <div class="flex gap-1.5">
+          <button data-clube="${esc(c.sigla)}" data-fonte="ig" aria-pressed="${f.ig}" title="Mostrar posts do Instagram" aria-label="Instagram"
+            class="w-9 h-9 rounded-xl flex items-center justify-center border transition ${f.ig ? 'plat-bg-instagram text-white border-transparent shadow-sm' : 'bg-slate-100 text-slate-400 border-slate-200 hover:bg-slate-200'}">${IG_SVG('w-4 h-4')}</button>
+          <button data-clube="${esc(c.sigla)}" data-fonte="news" aria-pressed="${f.news}" title="Mostrar notícias" aria-label="Notícias"
+            class="w-9 h-9 rounded-xl flex items-center justify-center border transition ${f.news ? 'bg-indigo-600 text-white border-indigo-600 shadow-sm' : 'bg-slate-100 text-slate-400 border-slate-200 hover:bg-slate-200'}">${NEWS_SVG.replace('w-3.5 h-3.5', 'w-4 h-4')}</button>
+        </div>
+      </div>
+      <div class="col-body max-h-[780px] overflow-y-auto p-3 space-y-3">
+        ${f.ig ? avisoIg(c.ig) : ''}
+        ${noPeriodo.map(i => i.k === 'post' ? cardPost(i) : cardNoticia(i)).join('')}
+        ${vazio}
+      </div>
+    </section>`;
+  }).join('');
+
+  document.getElementById('colunas').innerHTML = html;
+  document.getElementById('resumo').textContent = `${visiveis} de ${dados.clubes.length} clubes · role para o lado`;
+}
+
+async function carregar() {
+  const st = document.getElementById('sync-status');
+  try {
+    const r = await fetch(`dados/monitor.json?t=${Date.now()}`, { cache: 'no-store' });
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    dados = await r.json();
+    document.getElementById('aviso').classList.add('hidden');
+    const min = (Date.now() - new Date(dados.atualizadoEm)) / 60000;
+    st.className = `flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-xl border ${min < 45 ? 'text-emerald-600 bg-emerald-50 border-emerald-200' : 'text-amber-600 bg-amber-50 border-amber-200'}`;
+    st.textContent = `${min < 45 ? 'Atualizado' : 'Coleta atrasada'} · ${haQuanto(dados.atualizadoEm)}`;
+    st.title = `Última coleta: ${new Date(dados.atualizadoEm).toLocaleString('pt-BR')}`;
+  } catch (e) {
+    st.className = 'flex items-center gap-1.5 text-xs font-semibold text-rose-600 bg-rose-50 px-3 py-1.5 rounded-xl border border-rose-200';
+    st.textContent = 'Sem dados';
+    const aviso = document.getElementById('aviso');
+    aviso.classList.remove('hidden');
+    aviso.textContent = location.protocol === 'file:'
+      ? 'Esta página precisa estar publicada (por exemplo, no Netlify) para ler o arquivo dados/monitor.json. Aberta direto do computador, o navegador bloqueia a leitura.'
+      : 'Ainda não há dados coletados. Rode o coletor (GitHub Actions › Coletar monitor › Run workflow) e recarregue a página.';
+  }
+  render();
+}
+
+document.querySelectorAll('.grp').forEach(b => b.addEventListener('click', () => { grupo = b.dataset.grupo; render(); }));
+document.querySelectorAll('.per').forEach(b => b.addEventListener('click', () => { periodo = b.dataset.periodo; render(); }));
+document.getElementById('busca').addEventListener('input', render);
+document.getElementById('colunas').addEventListener('click', e => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  if (b.dataset.fonte) {
+    const f = { ...(fonte[b.dataset.clube] || { ig: true, news: true }) };
+    f[b.dataset.fonte] = !f[b.dataset.fonte];
+    if (f.ig || f.news) { fonte[b.dataset.clube] = f; render(); } // pelo menos um fica ligado
+  }
+  if (b.dataset.abrir) { abertos.has(b.dataset.abrir) ? abertos.delete(b.dataset.abrir) : abertos.add(b.dataset.abrir); render(); }
+});
+
+carregar();
+setInterval(carregar, 5 * 60 * 1000); // recarrega os dados a cada 5 minutos
+}
+</script>
+</body>
+</html>
