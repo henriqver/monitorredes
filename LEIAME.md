@@ -22,6 +22,7 @@ Netlify publica o repositório
 | `.github/workflows/coletar.yml` | O agendamento a cada 15 minutos |
 | `escudos/` | Escudos dos clubes, um PNG por sigla (da Central de Marcas) |
 | `dados/monitor.json` | Gerado pelo coletor; não editar à mão |
+| `dados/cache-links.json` | Endereço real e foto de cada notícia já resolvida (evita repetir o trabalho) |
 
 O token da Meta fica guardado só nos Secrets do GitHub. Ele nunca vai para a página nem para o arquivo de dados.
 
@@ -66,6 +67,14 @@ Conecte o repositório no Netlify do mesmo jeito que o Dashboard de redes: sem c
 - **Notícias de outro clube aparecendo:** refine as buscas do clube em `clubes.json`. Valem os operadores do Google Notícias: aspas para a frase exata, `OR`, `site:` e `-palavra` para excluir.
 - **Janela das notícias:** o campo `janela` de cada clube define até onde a busca volta. Está em `2d` para o G4, Bragantino e Mirassol e em `7d` para os demais, que estão sem jogos. Na página, o filtro "Hoje e ontem" é o padrão; "7 dias" mostra o resto.
 - **Frequência:** altere o `cron` em `.github/workflows/coletar.yml`. São 16 consultas à API a cada execução, bem abaixo do limite da Meta.
+
+## Fotos das notícias
+
+O RSS do Google Notícias não traz imagem. Para cada notícia nova, o coletor descobre o endereço real da matéria e lê a imagem de destaque que o site informa. Cada link é resolvido uma vez só e guardado em `dados/cache-links.json`. Se o Google mudar o formato dos links, as notícias continuam chegando, só que sem foto. O log mostra quantas notícias vieram com foto em cada clube.
+
+## Teste: posts do Instagram via Google Notícias
+
+Enquanto a API não está pronta, o coletor faz uma busca extra por posts do Instagram que o Google Notícias indexou. Esses itens aparecem no filtro do Instagram com borda tracejada e a etiqueta "via Google Notícias · teste". O Google indexa só alguns posts, com atraso e legenda cortada, e o item pode não ser do perfil oficial. Para desligar o teste, troque `TESTE_INSTAGRAM_GOOGLE` para `false` em `scripts/coletar.mjs`.
 
 ## Limitações conhecidas
 
