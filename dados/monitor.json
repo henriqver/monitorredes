@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-18T02:46:32.819Z",
+ "atualizadoEm": "2026-12-18T09:22:50.077Z",
  "clubes": [
   {
    "nome": "Palmeiras",
@@ -13,20 +13,52 @@
    },
    "noticias": [
     {
-     "titulo": "União Corinthians vence São José, reabilita-se no NBB e segue na briga para ir à Copa Super 8",
-     "fonte": "ge",
-     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNZzQ2NmFIQktwSnpBaFJHbDJPWFY2bExqbWlFRUxuMlduc0wtNVhsOXNYMWVaVXNHT254Q0s0eElqcUZiNFQ2QTY4em83S1BUclFGVXY4cmoxQUYyeVFSLWI4MzdSZnBIOGZzSVBSdElMR25iYU9pSDhuUWp5STJKcklyMjhzYXhsR1p4SzNOcW4xcmZDVHBGbU9XbDU5Z3ZUaXlVMDM1WGpXbjVmOHRWLUVFWm45OHZQSnZydktTekFtSHNNdEl2T2lJd0ttRlBKN21iZmNVaEpfTHd6X01NNVMyN2NzUGNNVWVQSHRIR1FQR25vNXNKZ1o4cGNWNjdnZVdnNHhpT2XSAZcCQVVfeXFMTWx5OXdKRnV3Z3laNE5qTV9IX1pORVBuc0ROYl84QVRxdkNnYlBzdm5PSFZCZGxGX0NMTzZQV0tuVVRpajN6OGl1cFh1bnZVbWVjbnBkMkFXZThXYjdzSXREaDJfN3VmbXBRN0pjTGtOcng3Rk1SVXJaM1RXdVhJbVMyYWRGU1ZCbVhOaDVDd1NaYy1iVGJMdHhJVGYzUkFnNDBsb09vUzFwZFlJNkMzSHlHU2NTU0NTTjdVbmJINl9SR1RLWDFZaDBFQkRsVFoxdWI5NVBic0doWXZCNUtxR0pFeUoyOVRyN0k5MV9YejdKV2lPeUdRbGxha3lzdDJPRHJmZ3pBLUdkTjZjZVl1bE51Qk9aYW1B?oc=5",
-     "data": "2026-12-18T02:22:49.000Z",
-     "url": "https://ge.globo.com/sp/vale-do-paraiba-regiao/basquete/nbb/noticia/2026/12/17/uniao-corinthians-vence-sao-jose-reabilita-se-no-nbb-e-segue-na-briga-para-ir-a-copa-super-8.ghtml",
-     "imagem": "https://s2-ge.glbimg.com/mFW1JnxtS5dqwo_tzrzqq8UdMX8=/768x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/P/3JmaABSbOxdlvj0qLyYA/3w9a5296-768x512.jpg"
+     "titulo": "Pesquisão UOL: Palmeiras supera Flamengo e vence como 'Melhor Time' de 2026",
+     "fonte": "UOL",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQVJGR3pBUC1ZSVdzb293akVmMkRlRm1vTEFLMTBreERyTkhZLTF3bmhaMnpHM19QdmRTWXZSbnZoQjBjRk1JMEQtZ1h5aWVpTGpCZHlockt1X2w5WmcxczJObTAzdGhnSHFNRllkQnZNdDdYZFFvZDM5VGhYNE9CMkpqSWtNSTdwcVkwbGxZRmMyajFrMW9VS243ZU1ZbE9qX2NRUDY2ZkhMT1dCcGVja0c3T29UM3NwZm1jeHVHSjYtVDQxNmN0MlZVM0lFR1BBNjk2NnNZZUtPcDM1?oc=5",
+     "data": "2026-12-18T08:30:00.000Z",
+     "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/18/pesquisao-uol-palmeiras-supera-flamengo-e-vence-como-melhor-time-de-2026.ghtm",
+     "imagem": "https://conteudo.imguol.com.br/c/esporte/2f/2026/12/10/leila-pereira-e-abel-ferreira-comemoram-conquista-do-derbi-das-americas-apos-vitoria-contra-o-toluca-1796937980171_v2_615x300.jpg"
     },
     {
-     "titulo": "Herói do Palmeiras na Copa do Brasil de 2012, Betinho relata crise financeira",
+     "titulo": "Raízes em Sobradinho e títulos: o caminho de Fabiano até o Palmeiras",
+     "fonte": "Correio Braziliense",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdTRSeUpCT18yeV85TVNtTlZmS3hoS2FtV2VyT0dnQkxYTWpEQzVxVGd1LS02NFdhSmhrZloxQk1KdFFOTjVMSlZtbFZncEdUZHlXdHVRVk5IUWdCcjA3cjI2S2dXSEl3cEpPckpfZVgxbUNDYlEzalpBYng4UlhieF9OWXBUWmNXUGhBRDZzbE5UUDZnQWxQRzJZeHZucXBBQ09EaUczQ0szN2xyUjg5MXFtbkl4OS1sN0MwelYzQWpzX0RHM1hxY2dPNTd5anFq0gHWAUFVX3lxTFBDaFdGQjJBTGN0b3g0TXFwR1NySXlob0lfUUkxQmJXVEp4NVRKVmhxODFFNXFNRFdDZjRzNFR5X2FEYXhIbHdfNHdLUFA1SU1xajBkZVR1V1FVcV8wcUZLblNPcUdOVHFRcDZwUF9MMTFXbEJCdFFqck1TeXhUQUd5TDZZVDNwaWt5UHBvYU0xWGxDNncwazRhUWdlQXpBRUVWOXJaR3U4azRkZHFvNjRNM1oycG9zaHR0Mk9HdEJYNmZqQmowZE5JWC1rVFhJQ0x1ZE1CX2c?oc=5",
+     "data": "2026-12-18T08:00:00.000Z",
+     "url": "https://www.correiobraziliense.com.br/esportes/2026/12/7556464-raizes-em-sobradinho-e-titulos-o-caminho-de-fabiano-ate-o-palmeiras.html",
+     "imagem": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/17/675x450/1_e73a053a-73f3-45fb-8027-fbdb30fbbe02-68455642.jpg?20261217210414?20261217210414"
+    },
+    {
+     "titulo": "Tobio diz que jogou em 'outro Palmeiras' e elogia momento do clube: 'Estão ganhando tudo e merecem'",
+     "fonte": "ESPN Brasil",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWERDLXVJeEJ0c3h5QUVWOGlvZ3c2N3JLTHFuMlR0cGxpekJQVl9UQWw4X0ZyQndtbkdCSGVuV2VSWDVCaXZGeE5pZWIxMUZVUDhMQWxuU2ZvVWVzN1dDWV9peUV0Zk9Mb3hvZDhXQmQ3ekhwUFJsdzd2T3QxUWgySU53U2tkZ2NDM2VtNTZJVzAwMElEdWgyRXQyeldyTXhxNW1hN3VydTBnMko2S2hVVl9DeE9jaGF4dHZfSkV0OGZtbF82T1gtWWYzSmE5RW1VSUk0Nm5iamhxaEFZMnVZTWN3eHllVldrSC0teGJn?oc=5",
+     "data": "2026-12-18T03:25:00.000Z",
+     "url": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17652962/fernando-tobio-diz-jogou-em-outro-palmeiras-elogia-momento-clube-estao-ganhando-tudo-e-merecem",
+     "imagem": null
+    },
+    {
+     "titulo": "Botafogo pode lucrar com nova contratação do Palmeiras",
+     "fonte": "Terra",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUFplMGdjWHlIMnNYeWFPd2NRWlpGeU5lVEtNQ0UtYmdkbW9idF9LUWVIeFdjTHpySEg0VExfLWVJM3k5ZDRiWVBOWm9Pd0pva1FxcDlhc2NPWkduRUV6ZmFvRGZrYnczdzBCbzV3cU41S1lCd3BqcUZWZ0xYV1QwZ0I4V2RTTmFvdzhYTUNpdC1VQjc5Unlyc1h3a2pVLU9VZGhxRXRyb29DalpiTk02ZE5Ia09WTklTNmtxcE9WSFQ3ZWRGQkFmMDZCSTIxcmZzSVUwVlBZMEZnc2s?oc=5",
+     "data": "2026-12-18T02:18:00.000Z",
+     "url": "https://www.terra.com.br/esportes/botafogo/botafogo-pode-lucrar-com-nova-contratacao-do-palmeiras,6e16d0712c0c1c73a84a6e25a58bcbdehyrzbwtc.html",
+     "imagem": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/18/1338389193-camisa-do-botafogo.jpg"
+    },
+    {
+     "titulo": "Betinho: herói do título da Copa do Brasil do Palmeiras relata crise financeira",
      "fonte": "VAVEL.com",
      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTUEwTXdMQ2xaNG1ES0RsSHl3V3JodWpSS0hIZ19KNmNsMXptTGRIVGl2RUszdVdUN2lwN1ZRWkV5Q3NfR1I5aVZ5MGE5clNEUVhXVHhMcHRzakJUVl81NkI1Qy04VmF2ckJnRnZRYjdaOFFjcDhVbHhiQ0dTVFlOWEpVZlpoWkdlYV9Nbm9nTjJ6c294R1lsUU8zYkloVnhxbkZCX2ozZEtGbURKYkJuSjFhVGVkbDZTTzJiX1oxRHhzald0MzJNWmQzeVJ2VWFMRERIZ1lYN0xqdDYxX2c?oc=5",
      "data": "2026-12-18T00:42:58.000Z",
      "url": "https://www.vavel.com/br/futebol/2026/12/17/palmeiras/1284260-betinho-heroi-do-titulo-da-copa-do-brasil-do-palmeiras-relata-crise-financeira.html",
      "imagem": "https://img.vavel.com/c169_betinho-gol-1797538888863-x6mlsl.jpg"
+    },
+    {
+     "titulo": "Muito além do pace: como a corrida de rua pode ajudar a cuidar da mente",
+     "fonte": "ge",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNDRyMlhjbTh2NDJBWnI1YXp4NGhYa1pleUpYZW95TGVWNUI3Wk8zam9VRXFxaC1Zc1JLTGxoaFlxS3QyQ0xuam1WMDFLaEFoRXB5bkRYY0lQdGdPR3habG1FWVdGYnYwWDJ2Z2hJYndyVllZTm5qWnhOOW9oX2wzRHdfLWhNN0huZ0l4VHRGc2VPcl9Wa1p0WFZFWUlFS2JZeUI1eV95cXMxNXExem5QclJPNC1lTS1zcHF30gHKAUFVX3lxTE1hajZKOGtRekZTcUkxekNYR3NpYk1wbF9TWTJNRURQcUlDdUNKclhnOGNVRVpyRGVJSWg4WUJuMWYtbTJFY09XVEk4Y3VZWWJkSXhjRmlXTm93SXRROTVNMFVZZlp5YkJoWDM0UlNNekFtT1RzOU1mUWF0YVBPUk5CVzEwQTdnOWdQb282TDFhS0JQbnlMZjctWEladHRZbHdJZG16UV9CWHNVRENMaTFheGpDWkR3b3JHSF9JNVhRaEo0SDRxWk1YeXc?oc=5",
+     "data": "2026-12-18T00:33:00.000Z",
+     "url": "https://ge.globo.com/rn/noticia/2026/12/17/muito-alem-do-pace-como-a-corrida-de-rua-pode-ajudar-a-cuidar-da-mente.ghtml",
+     "imagem": "https://s2-ge.glbimg.com/cA26X37ZOjS95BE83JQMlH0-RvQ=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/v/3/7WWAimRbaV3KVpw8aoGg/treino.jpeg"
     },
     {
      "titulo": "São Paulo pode buscar três reforços no Palmeiras",
@@ -37,6 +69,14 @@
      "imagem": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/18/1813039695-escudo-palmeiras-bandeirinha.jpg"
     },
     {
+     "titulo": "Sesi-Bauru vence Suzano de virada e emenda a sétima vitória consecutiva na Superliga",
+     "fonte": "ge",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPYUVYejJ4MWw3ZzViOE9WaFJRYlNWZndyUHdCazUzZEQxZTVTcmdQcFRrTzByTWdrT1BtdU1CUlhGVllMQlAxQ25JS04xR2hjOTg2QnhKb054MW5WVTd0NVc2UWFub3ZPWFRnc1A2LW5rNXBOLTBIM0pnNGpzczFTWkVPaDFlUlhPRFBrUk9Jc1VVRXhZeThaOGNHRkUtTk5EbE0xcHh3Zi01UV8wdlhUcjl2a0lBeTdDQno0VU1SQmUwYWpjSEl2YlRCWE1PV05EbnBiOFZQemZVNlZ6eDJNckZLR2JwdHN1Y1A5WUdQa0ZrTjR20gGDAkFVX3lxTE9KR3hFaTIwcjZSWmsxQ1ZkUzdsYXppT21PNDFXS1lqOEp1SXJ5WmNOS25CZi1kWUM1OWIzVmpHWkFkbE8wVU9mazU4SmQwN3YxWHZzQlp5Rm9VUE54YzFjSlh3OTcyekY2VzNGWkxxSVhBcXFmeGRyQWcxUGJJYVRmcUJPN29KOHY1Ni04S0xTdC1fcnlSMjNPaU5OU29ZWjhKeENUb2NYdzhGUTNid0RsM2JQeTN3RFJVdHZYc1RhLU14NEhSckgyTTZLMnZaYVRzYlFjaHVJbUF0RktqSldjOUltSXBhaW1TNmc2blRMSVA4RDlSZ3FTVnhnQU40WllwU1k?oc=5",
+     "data": "2026-12-18T00:04:36.000Z",
+     "url": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/volei/noticia/2026/12/17/sesi-bauru-vence-suzano-de-virada-e-emenda-a-setima-vitoria-consecutiva-na-superliga.ghtml",
+     "imagem": "https://s2-ge.glbimg.com/lxtxDeEuJfp_ekeQPl6FgOIAkPE=/2976x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/0/X/BiOa9AQ3e2nxs72BX6JQ/img-5164.jpg"
+    },
+    {
      "titulo": "Grêmio negocia com Palmeiras para manter Caio Paulista",
      "fonte": "Terra",
      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOX21rN2cxWXZ4M3FGRVZTZGF3OFp4QnFLd09yazYxSk1YTlBSVkJTckJLT01VTHprd051dDJKd2RwYW02dmtiYWdNZTNLcWFINU5nNnpsbjFBbHdZaTNLT20zY1RvSjJQYUdYNFBaWk5kTFZCMDBsMmNhMGdJX0M0Y3FJR0E2UFVzdjg0cjBuU0lETmhLQ0U2WjBrQzFRTTdXOXVULVU0ZU4wV3dRY3lUNkJpY3IyalJkMHVLa0RZb1huTzY4ck1vQndUSDNxaXAtUC1iNlFWUlM2UQ?oc=5",
@@ -45,28 +85,12 @@
      "imagem": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/18/1889523019-2026-palmeiras-gremio-lateral-esquerdo-caio-paulista-contrato-1.jpg"
     },
     {
-     "titulo": "Endrick avisa que quer deixar o Real Madrid: \"Quero sair e ter minutos\"",
-     "fonte": "ge",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNV1laMld0ZElsRmhMQm0xOWgyWU9iWTdLVG9xLXExankyS1Npd2c0ay0wVlFEUDNBcUk0TnBoRGNIcmQ4WkNhOWRiNDZ6OEFpOWxKTy1fRXNGZEZSVXpiR0d0UHJDeFVOa1ZkWDBtOHNia0Y4Q2NCMlB2RU82LUJnMi05Y0Y3anZWUmhmdTFUMDhwemdma1U2ZFduT2YzUDFNdzJLRWdDNGxrR2Zqd1locVZRR0ZWcWdXN2ZOQTJnQVdJeTFYSl96ODVobW5mai1XOVHSAeABQVVfeXFMTzBua1NrMjZ1R0FUbTI3NzhNX0Z4cjZmWWNjTmVYbHZuNmdNdm1aWXVxLXZ0SDlvNlJWN0NFSUpyemdzbktsU3R5MlJyNzJnZXFaeTM3SUotbzRIalFMdjF3RnR3RldCR2RzcGpHZkpaeWY5NzF1aXF5MEd0WlNqM05zNzdKQ056NVpKdVVQU09wTk95SlN2TXdlMi05dWNjWG12aExPNy1pd3dNZ05PX25UaGNoRzFueUNXbUcxZzByZVludzRVdkhBeXRlcG1mS1I1THZJQ1pkbjdhdWlLd0Q?oc=5",
-     "data": "2026-12-18T00:00:17.000Z",
-     "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/noticia/2026/12/17/endrick-avisa-que-quer-deixar-o-real-madrid.ghtml",
-     "imagem": "https://s2-ge.glbimg.com/UYPBRA8z-47QjLikNXCLNubV0aw=/4656x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/z/x/RMbVwxRRWuYXuGG9Vnow/67a315f2e5753b56041710daee2041e8809dd757.jpg"
-    },
-    {
      "titulo": "Ex-Vasco, zagueiro Ricardo Graça é oficializado pelo Santa Cruz",
      "fonte": "ge",
      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTHFva3RFNGNKdG1pWllocWhTUkEwRjE4RW8zbUFxbG1yTnphMkg5Ry1xZlJmamQ1UVlWeXFKdFNvM2xWdWdxVVI3N3pzRHc0dkhJS09Vd3pxaXBTRE5iQjAyWng4RFM1aUtIa0hnMzZGQnBZWDhtOExFRGFyeXFMYXFQRGlsTzRGZmdNbnVJN1pKdFpnMnBVMkJ0a3hsUDYtbzVhYzRCLWtNcjA2SU9CUkNZTk5qeXQxRTFoc21IQ3VDMDRFQWpMeG42R3hVZjYyVlHSAeABQVVfeXFMUFI0NU9pMnZwdDA4NVp6Ti1uampjUV9pSGxaUGxVTllXZzV6QVZkRG5kZmpTQmMwT2NOSllJRDFhcmlRa1hFUlNDeGpmZDVfNGp2Q05UNUpRcldGZTNlWV9mSkEzNUlmN1JYeHQ1RkJpTElmN1ZQNlpuWERTdVh0VTFVeXN5azI5eHBwMHFieW9jRWVVR0tEcURZblVUMGhmSkNTOVhLdmlxY3QxOERvUWp5MmY2b0tES1NTbEhZS3dwVGFVOWJqQzFBM3Z0RGxHLXloMUNNVG1YTHJFVjVNVUs?oc=5",
      "data": "2026-12-17T23:51:40.000Z",
      "url": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/17/ex-vasco-zagueiro-ricardo-graca-e-oficializado-pelo-santa-cruz.ghtml",
      "imagem": "https://s2-ge.glbimg.com/npn43RBxQcO8s5eCPiWpax3o73M=/1296x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/U/G/0JY303TBaDS97VJafNww/captura-de-tela-2026-12-17-205042.png"
-    },
-    {
-     "titulo": "Campeão pelo Cruzeiro assina contrato com o Palmeiras para 2027",
-     "fonte": "Terra",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcXhXOHV4UkhjM1ZDbi1kQm5LeEJiUkZVQjRYc3A1aVVVaTFmSEZlUk1tSEhGQUh5WngtdnRtbWV2dUFNUXZabWJIY0FyZ0dJNlIzSjFzbFRJTThMQ0JFWmQzR3JTXzk3ejREVno4QmlqS040T1VKR2RBVVZmdFliSnNUYmdfcGJTSGxYdFA0Ymw0dWpRME55aThSTUtGN1RvOWl0RDM1c0p0enh1cHJLYV9EekNlZWlnS2p2amctNkRDTU9KWWlPbi1iQlZYMkFCSzNiODBJV1pzS2IxeFlmNlFYM2ZiOUJB?oc=5",
-     "data": "2026-12-17T23:06:00.000Z",
-     "url": "https://www.terra.com.br/esportes/palmeiras/campeao-pelo-cruzeiro-assina-contrato-com-o-palmeiras-para-2027,99ddafeb24e4ac041acb69aa25c1eab9crq9bokt.html",
-     "imagem": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/17/369054489-53777823008ec7f638256c.jpg"
     },
     {
      "titulo": "Veja datas e horários de Palmeiras x Boca Juniors na Recopa Sul-Americana 2027",
@@ -93,14 +117,6 @@
      "imagem": "https://s2-ge.glbimg.com/QyWpL8vx0GeSI05M5MGGMs85uGU=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/v/A/hOQProQXGzODN49dVIMA/design-sem-nome-38-.png"
     },
     {
-     "titulo": "Palmeiras é alvo de cobrança na Justiça em caso envolvendo Piquerez",
-     "fonte": "Terra",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZW8wcHVmVXpHc2h2azB4X3B1eUNDOFRBVlNIc1NjenhsTXdWYjl5Q0h1T3lobnNFMnBQUWtZTWtOMFZKWTZzVUlrQ09zZE80Y3U3dWhwWnNiZlRvcTV0U1NPeHZrT21uc1ZPTDZmQjZ3MlpBQUtIZFlaN2t1SFZpS05zNFFnSFJ1WldhMHZvTGJ2a1ZsZm5nV3VqdFowUEo3TXFUWnZyS2c4Z1BkQms0NGdNUUdaZ1phcmxxckdKNnc5T2pmdWZGTUYzQjdCVVVXaTFBd0VyX0tnOVV3WHNhSE56SnNrblNpYnNYNzB3?oc=5",
-     "data": "2026-12-17T22:17:00.000Z",
-     "url": "https://www.terra.com.br/esportes/palmeiras/palmeiras-e-alvo-de-cobranca-na-justica-em-caso-envolvendo-piquerez,47899c52e7ef393fa2be8c7946439cf2trewf18e.html",
-     "imagem": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/17/486577895-o-lateral-esquerdo-joaquin-piquerez-durante-treinamento-3-610x400.jpg"
-    },
-    {
      "titulo": "Sportradar fecha acordo com FPF para distribuir dados e monitorar integridade",
      "fonte": "Máquina do Esporte",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMnB3eWNtaFN5TWpxN2hlSVhCdzlPVmtoWm5kbVNnaHJBSUt4NHZXVFNSZlh0N2IwTjhHTVRuNi1KejhOcUNjMnFtb3VFNl9ySWNqZWVIZnh4a0JkbGlEYmQxUDBmd2hrUm5LakdMalBkd1ZxblpJLWowOGwwSDctWVV0T3QwbWxqa2I4SHpKRVRjV00xRWlsX21wenJBeVRuVGpKZmlBVUhCdmEwdVEwLUNZNmxfMkJ5WUE?oc=5",
@@ -115,39 +131,23 @@
      "data": "2026-12-17T22:08:51.000Z",
      "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/17/palmeiras-larga-o-paulistao-o-vasco-em-2027-arnaldo-e-tironi-respondem.ghtm",
      "imagem": "https://conteudo.imguol.com.br/c/esporte/37/2026/12/17/tironi-e-arnaldo-respondem-sobre-palmeiras-paulistao-e-vasco-na-comunidade-no-whatsapp-1797525156077_v2_615x300.png"
-    },
-    {
-     "titulo": "TV Sergipe exibirá especial sobre o ano da seleção brasileira de conjunto neste sábado, 19",
-     "fonte": "ge",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOM1lJM0h6V2VEWGRELU5nQ0Z6SG9WQTZjNGFKMlMtTWxrY0ZjZmVjVVFRYVdGeTZiYjAzNW1RYjlZNkFFbkNqRDRqR1FwVG1hY09KQU1Rb0N6MW50ZU5KaEJnZFBxZDdWbHpxT1lsSmw2MmNUdlNZYjRyNlVXZ0g5NURqTGwyYzNTN2o0RV9WZDZsaHJveVhDM2p3emZhZm5lMW9rU0ZrQ3h2TEltVXNQVXN1MFBOWFpkZ3dwR3FXZDVhck5yU2R3YXRqYVlqbFFxUVBWb0tTbzh6RGxCbkVNOC1RTVB2b2tsYmZaddIB-wFBVV95cUxNN3NISXF6aWNGZFgyTmpGV2tId054eUtYR1huSFNuT3hCeDdrTVNReDFzUW5ZTnNkLWVydXJHNkkxTDI2T3ZVc0NVRnY0OHFDZDktUzVUUUZOcEE2QUpzc0ZsdWtCWlpmcEc4Z19xXzJFRWx0cUEyb2ptcFU3WmRRYkphVXJXemNxWFptb0xJOV84ZlhjdkJWMDlUeV9vZXNmTzF1allvZFl2ZXFlMEt5QUp2TVNEQUk4YU9vVDdtY1h1TTdoaDNuZnd5WHc1Z0VZSXJfaXI0SnNBZm00WURCYjdJY3pkZmowcHk4R0xSM1NjQXdOSVRKY1I3bw?oc=5",
-     "data": "2026-12-17T22:06:53.000Z",
-     "url": "https://ge.globo.com/se/ginastica-ritmica/noticia/2026/12/17/tv-sergipe-exibira-especial-sobre-o-ano-da-selecao-brasileira-de-conjunto-neste-sabado-19.ghtml",
-     "imagem": "https://s2-ge.glbimg.com/zee9C4Bg3FBUyFw1QNyGrB8AKxA=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/R/E/FLq0deQGWgaBU3e056MA/a-vaga-e-nossa.png"
-    },
-    {
-     "titulo": "Jovens do interior do Acre recebem homenagens após conquistas históricas no esporte de base",
-     "fonte": "ge",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaW9jelNiRFNidV9aZnc2by01cnRVLTRRZXFzMHY5YThtZ0U2eGZqM0VQQ1BmUXN5TlJfbUEwODdyMlVDX2NZLXE2a1lpUEVZZWFwMTdDdm45R3VQWWFDLU5pWHVUUFlDbEZVaC1kZ05SM1JBZWN5SFc1S0NZTGZPWERIUnQ3OHZyazRsU1ROcV9hUjIzT3ItRzItYXAxYVl6bkZDWjZ3dHVPOUdPc094RndYSzdaYkVKX3NDOTFOWGVfa3pId2lBN0RGV3FJSHFnX0NVVmZ3aW55Y1AxbmVXcFUxSnTSAfMBQVVfeXFMTjJBYUN6QUViUFVXT2hlNkFWSEZIb2NDRkhHN0U2bl9KbTctdTZpaTAxZDFabmtRR1U2RzRlc1haM05Ya29YbzNOV1BRU3VoZTdncHBKUkhBbXBoc01IWkJmRzhMN2hZTXl4S3I2V1FUMmJzYUJmMVFPVkZMQ2xNNTVzNHQwQ2ZiY2owQ1FzMUFnZUpFVU96UzRzUXZSTGlMdFJYb2VXb1VfUHFkaTF0UUwwWG5ObHloSk9GZjJYczNUa3FnRDZ5TGdJWDZ2aDZLX3o3WWtLWm5ta0xfb1R6bHlRd2owMXJjbmVLMVZvRWdjZUIw?oc=5",
-     "data": "2026-12-17T22:05:01.000Z",
-     "url": "https://ge.globo.com/ac/atletismo/noticia/2026/12/17/jovens-do-interior-do-acre-recebem-homenagens-apos-conquistas-historicas-no-esporte-de-base.ghtml",
-     "imagem": "https://s2-ge.glbimg.com/zy908UpnlohqQZe1LlomWmi7BL0=/5184x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/R/j/UfhM0oRquxR7xNjlWdKw/img-9048.jpg"
     }
    ],
    "instagramGoogle": [
+    {
+     "titulo": "IMPASSE NA JUSTIÇA! ⚖️💰 O Palmeiras é alvo de uma ação movida por uma empresa ligada ao empresário André Cury, que cobra R$ 1,87 milhão por um problema envolvendo os direitos de imagem de Piquerez. O Verdão contesta a cobrança. #BandSp",
+     "fonte": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UVmxoOGEyVTQxNTI3Uld2NEd1NmZEeWV5dnFlVGVoamQxaVEzcDdsWjFFeHlwSjZGVk9mdnRvcnY0amdjcEltcy1NTGwxUlhMWWc?oc=5",
+     "data": "2026-12-18T03:13:01.000Z",
+     "url": "https://www.instagram.com/p/DhEHxX5DlmN/",
+     "imagem": null
+    },
     {
      "titulo": "A conclusão de uma história épica e cheia de glórias 😉😎 #DunePartThree #DuneMovie #Dune",
      "fonte": "Instagram",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Yc2IzcHF2NEVQS211OHFjRTZRVF9QeTg5SWx1R0hUZnYyM0NnZ3pxS3pTTDh0b1RVNlFNQjh2U0JVdjdmS29ZN083WkQtM3VYWlE?oc=5",
      "data": "2026-12-18T00:50:20.000Z",
      "url": "https://www.instagram.com/p/DhEGEIAFjy4/",
-     "imagem": null
-    },
-    {
-     "titulo": "ANOTA AÍ NA AGENDA! 📝 A Conmebol definiu as datas da Recopa Sul-Americana 2027! Ansioso, torcedor? #FutebolBrasileiro #Palmeiras #BocaJuniors",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwYWxyWGZmeVI4d3hUbE9BWnMtRE5NSUxTTUJxR3dDOWN3Qmt4YnVXYnZfV1Zrc194RjBtX3FHZHlZT3huZU9USktKMS0yT1VYNGc?oc=5",
-     "data": "2026-12-18T00:23:10.000Z",
-     "url": "https://www.instagram.com/p/DhED8UCh3be/",
      "imagem": null
     },
     {
@@ -183,14 +183,6 @@
      "imagem": null
     },
     {
-     "titulo": "TEMPORADAS INCOMPARÁVEIS! O comentarista Arnaldo Ribeiro deu sua opinião sobre a comparação entre o Flamengo de 2025 e o Palmeiras de 2026. Confira o que ele disse: “O Flamengo foi eliminado nos pênaltis pelo PSG e a gente não teve essa di",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmWHRPVEtROTBPcS03OGRVWWR3bmtOSlFCOXBZQTRHMFYyVGRGcXBsY3l5OTZnbGVQWFFjSHRvbHZmSnJGdDgxS2Z6ai1SY1lnM0E?oc=5",
-     "data": "2026-12-17T23:14:35.000Z",
-     "url": "https://www.instagram.com/p/DhDu3_fx5DP/",
-     "imagem": null
-    },
-    {
      "titulo": "PALMEIRAS X BOCA JUNIORS: DATAS E HORÁRIOS DA RECOPA DEFINIDOS 🏆 A Conmebol confirmou o calendário da Recopa Sul-Americana de 2027. O primeiro confronto será no dia 18 de fevereiro, às 21h30, na Bombonera, em Buenos Aires. A parti",
      "fonte": "Instagram",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kZ3pDc3IyRWFsNnJ4eDdaX2E5OE9Hb2h2MTBQZTNneEFpUTlHdDBSd0UwQVFVaVp1ejF5Rkt4SDRnbHpFVDdWZ1lTMHNxUnlWSHNRMmxn?oc=5",
@@ -213,6 +205,14 @@
      "data": "2026-12-17T23:00:25.000Z",
      "url": "https://www.instagram.com/p/DhEOoljjafA/",
      "imagem": null
+    },
+    {
+     "titulo": "FLAMENGO E PALMEIRAS ESTÃO CADA VEZ MAIS DISTANTES DOS DEMAIS CLUBES BRASILEIROS? 👀 A diferença entre Flamengo e Palmeiras e o restante do futebol brasileiro se assemelha à superioridade dos clubes europeus no Mundial? O debate",
+     "fonte": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16Nzl3enNrWktBcVVrV1VYSVhkd2F2ajZRUXY4N2NmbWc2TlFFVXFUaEswU19sSkVDRGNKQzV2WnQ0bWtlY1pqQ0plcmh2M0JFZkhDUEhB?oc=5",
+     "data": "2026-12-17T22:50:50.000Z",
+     "url": "https://www.instagram.com/reel/DhESmjhFDh1/",
+     "imagem": null
     }
    ],
    "noticiasStatus": "ok"
@@ -229,127 +229,135 @@
    },
    "noticias": [
     {
-     "titulo": "União Corinthians vence São José, reabilita-se no NBB e segue na briga para ir à Copa Super 8",
-     "fonte": "ge",
-     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNZzQ2NmFIQktwSnpBaFJHbDJPWFY2bExqbWlFRUxuMlduc0wtNVhsOXNYMWVaVXNHT254Q0s0eElqcUZiNFQ2QTY4em83S1BUclFGVXY4cmoxQUYyeVFSLWI4MzdSZnBIOGZzSVBSdElMR25iYU9pSDhuUWp5STJKcklyMjhzYXhsR1p4SzNOcW4xcmZDVHBGbU9XbDU5Z3ZUaXlVMDM1WGpXbjVmOHRWLUVFWm45OHZQSnZydktTekFtSHNNdEl2T2lJd0ttRlBKN21iZmNVaEpfTHd6X01NNVMyN2NzUGNNVWVQSHRIR1FQR25vNXNKZ1o4cGNWNjdnZVdnNHhpT2XSAZcCQVVfeXFMTWx5OXdKRnV3Z3laNE5qTV9IX1pORVBuc0ROYl84QVRxdkNnYlBzdm5PSFZCZGxGX0NMTzZQV0tuVVRpajN6OGl1cFh1bnZVbWVjbnBkMkFXZThXYjdzSXREaDJfN3VmbXBRN0pjTGtOcng3Rk1SVXJaM1RXdVhJbVMyYWRGU1ZCbVhOaDVDd1NaYy1iVGJMdHhJVGYzUkFnNDBsb09vUzFwZFlJNkMzSHlHU2NTU0NTTjdVbmJINl9SR1RLWDFZaDBFQkRsVFoxdWI5NVBic0doWXZCNUtxR0pFeUoyOVRyN0k5MV9YejdKV2lPeUdRbGxha3lzdDJPRHJmZ3pBLUdkTjZjZVl1bE51Qk9aYW1B?oc=5",
-     "data": "2026-12-18T02:22:49.000Z",
-     "url": "https://ge.globo.com/sp/vale-do-paraiba-regiao/basquete/nbb/noticia/2026/12/17/uniao-corinthians-vence-sao-jose-reabilita-se-no-nbb-e-segue-na-briga-para-ir-a-copa-super-8.ghtml",
-     "imagem": "https://s2-ge.glbimg.com/mFW1JnxtS5dqwo_tzrzqq8UdMX8=/768x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/P/3JmaABSbOxdlvj0qLyYA/3w9a5296-768x512.jpg"
-    },
-    {
-     "titulo": "Alan Patrick por Gui Negão? Salário é alto, mas Corinthians conversa",
-     "fonte": "UOL",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPT1hoYk92U1BpUG9WbERaRmZHSm9WMDNHX1pQLWFGalpac0lJd0tSQkhtMHN6cHVwNC1IZVJsbFhLUU5FREJPV0RhWS16R2hxNmhNU1J0YmZIZDNzRmRNQ1h3SnVLQTU4S2k2YUZpZmtCV1YyNXlfVk9aVUNOdkc1Z2hDTlBKR0luMFQzMHZBazF5aTdqMXNyNG1QRFBBd0FLM3J1cFpnMndkU0hvVlFXMnQwSWd0RzNRbF9Oelh2TTJaZk05bE02UW1QbDFTRGZSeVBlUg?oc=5",
-     "data": "2026-12-18T02:07:24.000Z",
-     "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/17/alan-patrick-por-gui-negao-salario-e-alto-mas-corinthians-conversa.ghtm",
-     "imagem": "https://conteudo.imguol.com.br/c/esporte/55/2026/09/13/gui-negao-celebra-gol-do-corinthians-sobre-o-flamengo-em-jogo-do-brasileirao-1789338976537_v2_615x300.jpg"
-    },
-    {
-     "titulo": "Sorocaba vence o Corinthians em final tensa e é octacampeão do Paulista de Futsal",
-     "fonte": "ge",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTmR2bUNDbk1uZWxhUUY2Z01VUW1rLVE3eUpDYzJlUnd6RUhFdWhlMm9JVDhvMko5dkE3NG83MlVscFR5NWVDLTBXT0tzSkU2cGF2eUt6RW9aS3dqUEZ0SWcwUHhJQzZEY2tHUU9RN29XcjMxQ3J2ZlNvYWNwSHM1dVo5UmZrdGxmUXMzWkd4WEpIZzFCY0p6al9UN2k1VXo1dkxCQXVaY0xTVnV0UFl0V3h0dlUwaVNpVVlPbTBjbk9UZ1YxMTRWMnFWbUdnRXY2d3c1UmpSYkJ2YTZ5bWt1ekFSSdIB8gFBVV95cUxPbnFaOGlUUE84YVVuTEMzSFp0S1RJVFBkMzFyVHZfaW5lVUZzcGlnSGY3XzdmSUhwZFljODdrRkxKc0ljQUxvTHhIX3ctVkxoRHJ1b0NacFBJZUk2TmRFZUJnRklreTdXLTlKTTNnZmM0UzN3TEVBX0ZnTS1INUpjTVU4NUpteV9RX0VScjBSZUpoOVFVcjUxY0V4emlIdXF5OEMyWU9VN3lnRGRuWmEybXhpMG9wMDUxcWQ2VFA2c0NiUmNTMV9McUNMWFBtb0VWNFAwell2dDd1V2VqTUdDdXdpd3o0d3FBYm12eUtLWkFKZw?oc=5",
-     "data": "2026-12-18T01:49:02.000Z",
-     "url": "https://ge.globo.com/sp/tem-esporte/futsal/noticia/2026/12/17/sorocaba-vence-o-corinthians-em-final-tensa-e-e-octacampeao-do-paulista-de-futsal.ghtml",
-     "imagem": "https://s2-ge.glbimg.com/t-dgNWIxxK2vEJ7ceBBZi6Y_GL0=/1280x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/a/DZUtBET76QTrVbA6yWJQ/img-8230.jpg"
-    },
-    {
-     "titulo": "Inter antecipa reapresentação e inicia preparação para 2027; veja ficou de fora",
-     "fonte": "ge",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcWd5XzkzMjV5a1RKOHBQckd1TGpTd2wtaU84NHZIM0JqNUhCUVNFSGk0T0FkbWpOS21WTlJ0cTM2d1I5NkZNUkFDODI0ektUTEhfSDNnUXY3UDBsWWw0cERfLXZCYUcwY3RXZk04Y1VMaTBqY0dfNFZIZTBYQ2dJVE9YMW9TN282a3h2czMxeXcxRGpwTmJMNGk5ZXEyU2RmYjN2Q3JzNVJDb05sRWp0cU5FVU9JOUxyTzY2ZVJ2V2doNzV6blJIZ2dMTS1JZ3M1YjVVb2Q3ODM2N0hpNDkzTzducWZLWEhCMnow0gH6AUFVX3lxTE9kRjJ6cTI3ajZBdjhfaGhRQ0VoWG1hNGY5MXZhY09Fd1A0elowZkw1X2lNbkd3TjFxOFJ2a0RSNWpmMnhkZG9HTjV3UlpINzNTb3d6Q0kwazlGZWRtb2RyWUdhR2RqMEVEcG9FSEhQamRPOEduTUNiOTVTMVR5QWpfYzBaaHZJR0Z6bTNBYm1aWjZkVVpLYndJbXl2YXJDQTlaX0JCVUxYVjNPM050eDN1NGhDSWY3T3BiRGdPRkxGLVhSV05oRFNiZmxidlktMWgtenNWSXdHdlpPV1E3N2JuU2trWHRveWtSdVB6NVZyOVNMOUpjVThoV1E?oc=5",
-     "data": "2026-12-18T01:25:11.000Z",
-     "url": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/17/inter-antecipa-reapresentacao-e-inicia-preparacao-para-2027-veja-ficou-de-fora.ghtml",
-     "imagem": "https://s2-ge.glbimg.com/qwmGvpO71qu_-u_OGe0wGkDQf7c=/2048x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/5/ydWVIrTvWSaBdC8Nc3wA/hzxetlhxiaeum65.jpg"
-    },
-    {
-     "titulo": "Sorocaba x Corinthians: final do Paulista de Futsal tem briga generalizada e seis expulsões",
-     "fonte": "ge",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcHh2d1dzNWI1MExQMk1nV1ZiazBGODN3R2oxTUVIWGJ4Nnd1UVNnckQ3dHZrOVVKcWlRdVZDZzZqbTh3UWxmV3VVTHRCM21aeVhtdHNtTHdQb0t4M05TQXdUTnlXYlVGN2o1ZmpiVlVucnJkbk1ieUZFMVdLSTc1WFRTYW9uVG4zODZfVjIyNllvNk41S3BEWXhobmw4aVU5dEU2V3E4YlF5UUdqRGV3Tks4RnBCeU5hc2J3M1JMQll1UmI5MzF2ZmhkYVlxb2tIbVpTdHRvbXBmZjFBa19KOHg1bHNoRGlZbGhSTlZ3VdIB_gFBVV95cUxPUDVCS01WNDBFakRjS3l4QU5KSkgyUjRteUxhTlNkUlRhZXc4cktEdHkxbTN5amhUa2pwZUVJTUxEZktLUHVOSGtIM01hX3RxeURHSDJHTkg5eVBndkg1QlR6eXBLMzd6RFZ0dUlCdmlLOHVyQW9qcUU1N1B0Z3hLTy02bjhzazJOZTBKQVFfMFRYSG9fd0hTZW9lbXJfUXdYY2dEcWVkcFRBc2dhYVBxQjlDTkJkLXJHcThRMjZxVUJOcmw5ZWVZLXZXMng0ZnBXN2hhS1djLUdnd3ltaDVsZkFKRklpS0tsaXBkU2IyVFdPc1cxZFc4RVp3ZDFJUQ?oc=5",
-     "data": "2026-12-18T01:18:32.000Z",
-     "url": "https://ge.globo.com/sp/tem-esporte/futsal/noticia/2026/12/17/sorocaba-x-corinthians-final-do-paulista-de-futsal-tem-briga-generalizada-e-seis-expulsoes.ghtml",
-     "imagem": "https://s2-ge.glbimg.com/8QpyJCbMax0UN2PAaDVi9ZJjIRw=/2380x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/c/I/mZIxLUQX2CtHn9X8tHqQ/v2-309fb36b-7310-4053-bfe3-93af9ba75ee6.jpg"
-    },
-    {
-     "titulo": "Santos renova com Everton Cebolinha",
-     "fonte": "ge",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUnU0amNDb2tlR1p3VjdwdmVuNnBpWURJaGxvOG9TT3hXck9hSmZZYklXZ05GOVZPTWM1WGIteTNDanJTN1I2Qks4VVhCSHlvS2FBaEt2WGh2Mk82U0xUcng1WmFTMzV0eTNHRGVtVTRRZml2V2xSTXJNSVlSOWhOWGljN0llQW8wZVRuSVk2Y3pIenZKUUF3ZERmdVJBMDVyUUF4cFpjeGh2ckZNN0tsSGo3ek1nS1NFVlZtazFB0gHMAUFVX3lxTE5GcUVyeEViREFoMWNUN2E1cDZicFJ5RVhTQjBvS1ljQzJibm1PS29BWF9OSVROOVB6NEc5VmFhLWw3M2Q1XzZkc01IendVUWNxWVlTbUFWVG9qclpSTEdTSk41TTktWEI5N1Q4MHUzYVNLbDVON3ZMRktlODQ1RDNjUWowYmQtZ2tpeFI1YU1zaTRwQnBDQU9nUGtqTmFaX1Qzak5jT0w4V3BPTW9uN0E5Ri1lbDE0Ri1KUV9jaER5dDNSTlBLa3VXRlpPXw?oc=5",
-     "data": "2026-12-18T01:11:56.000Z",
-     "url": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/17/santos-renova-com-everton-cebolinha.ghtml",
-     "imagem": "https://s2-ge.glbimg.com/8rtb9m5WygP3DUTAlGac_5OrqZA=/3543x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/L/tU1rp1Rea98tQr5M8DQg/agif26091220024543.jpg"
-    },
-    {
-     "titulo": "Show de Roberto Carlos no Corinthians é adiado",
+     "titulo": "Corinthians vence o Botafogo pela 5ª rodada do NBB",
      "fonte": "Identidade Corinthiana",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNWQzWDBpMmgxd2g1NTVjUnFCdkMwaFgyaFRET0hrdmd3UDFjYm05dF81djNBcjVpOHBrMmRMLWdOS0t4YUlzVEs2ZjNhYUFSSkdiazQ5eU9DNDVsVFlDRkg4Zjhka3Z4STY5SXVheFpQaFBZUDIycGg4TEVreVlJTEdOeGg?oc=5",
-     "data": "2026-12-18T01:02:32.000Z",
-     "url": "https://identidadecorinthiana.com/veja-tambem/show-roberto-carlos-corinthians/",
-     "imagem": "https://identidadecorinthiana.com/wp-content/uploads/2026/12/show-roberto-carlos-corinthians.webp"
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd3ZLa1lQY2dXSmVFZXZWRXpmT29UVnNVR1dNY1NZdnZ4WWhlbGlueDlLeVhaOWlHd2dlZXVqY2xzd1pXQWpnbzlNY3JqLVRWSUxNbExXMk9Fa2ZGREU0Um1IcEhrd1pmVHRBMlg0cXNFZ1BWTUM4OVU1QnEzQnlGejdBWkttbUVLaHJkNUw3Q1RhajZFNzlNMVlwM21xZkpYVDFJd0tR?oc=5",
+     "data": "2026-12-18T09:16:58.000Z",
+     "url": "https://identidadecorinthiana.com/timao-nas-quadras/corinthians-vence-o-botafogo-pela-5a-rodada-do-nbb/",
+     "imagem": "https://identidadecorinthiana.com/wp-content/uploads/2025/11/corinthians-vence-o-botafogo-pela-5-rodada-do-nbb-01.webp"
     },
     {
-     "titulo": "Internacional tem interesse em Pedro Raul, do Corinthians, para a Série B de 2027",
-     "fonte": "VAVEL.com",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNajlUQjUzWDRxQlZ1UVh6eVpvQUs3MlFIT1E5ck1ZQmpFVWZiaTlnM0JFZk5mZTBIT0taTzhQVEdOZzRITFo1bGlGNHNjQlBKRnJFSHJFWEp6d1lzSXRCMVVBSE1EakwzenZoRWhiS2FNNGk4SG9OLVQ4aTBNNHRJV2RmVU5lNHg5VGZVaTZYWlMzaGlPSC1heXcteDBRN1l5S0QtZU1icllpeVhwak5weWl5blQwQ1NjZ2ZEVFZpZV9MOFhYT0t3Njc1YWJZZGNTb2w3MVNEQUJpZGd2RHEyc3h6SQ?oc=5",
-     "data": "2026-12-18T00:45:39.000Z",
-     "url": "https://www.vavel.com/br/futebol/2026/12/17/corinthians/1284272-pedro-raul-desperta-interesse-do-internacional-para-a-disputa-da-serie-b-de-2027.html",
-     "imagem": "https://img.vavel.com/c169_251168-1797541753406-13tvab.jpg"
+     "titulo": "Impasse na política atrapalha planejamento do Corinthians para o futebol",
+     "fonte": "UOL",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSDJVZkVFMTlSRldfeXpGMFFIZXNRT1pZbk9QTjRvanVpOS1IQnhkTGJfcmZqVGl4cDBRY1QtTEVfalYtR09PVUFYUC1yYURuWFpkU3ZaaW81VjNfZnQtOVBtQ0V0RldtY1BOWjJoaTluQW9EMmZRRTA1Z0ZtdjY4VGtqXzlOMmNGVm4yMF83bHBja2JVSzBGdUlyVzRWVHZrZjhqVnNFd09rQklrWXpZMlhISWRFQldFaFBQeUtMU1FMRVFYeHd1NnBtSHNCUVRWbXB0TGVmQ29WTTVG?oc=5",
+     "data": "2026-12-18T08:30:00.000Z",
+     "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/18/impasse-na-politica-atrapalha-planejamento-do-corinthians-para-o-futebol.ghtm",
+     "imagem": "https://conteudo.imguol.com.br/c/esporte/98/2026/12/15/seedorf-no-primeiro-contato-com-o-novo-presidente-sergio-janikian-1797376060452_v2_615x300.jpg"
     },
     {
-     "titulo": "Corinthians conhece possíveis adversários na fase de grupos da Sul-Americana 2027",
-     "fonte": "VAVEL.com",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVFk5azc4UUJ2OHc2T3FFbzdCeHNrZm5KZkQ3ZUR5Tl9tbkhlWmNXMnIwYy1ZcjRqbkxVWDduQnVKVmpVLW1kY1d5VWozU0NvMjBtVVJVNWdGVF9JQWJ3OTJFMkh1Ry1wM1liS1lSZDE4bFBXMElxZ0dUZmpOMXpBa3Z6M1g2anZiTGVkOHBrZVJZQ25wRktwSF91czU0b2gwMU5OTG1SN2t3SlRkcGo1RlBZSzZpM3pwcU5temZVYjh3TDJ0VlZvT3hJQjZpOWJ6VU5hU1lQcnhpa1ppNDFxT09wYWVBVVgxT084WHdB?oc=5",
-     "data": "2026-12-18T00:44:57.000Z",
-     "url": "https://www.vavel.com/br/futebol/2026/12/17/corinthians/1284270-corinthians-conhece-possiveis-adversarios-da-sul-americana-de-2027-veja-os-classificados.html",
-     "imagem": "https://img.vavel.com/c169_taca-copa-sul0americana0-1797541300351-b6l1zu.jpg"
+     "titulo": "Especialista vê Corinthians no caminho da SAF para manter competitividade",
+     "fonte": "CNN Brasil",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOV2hUMFdCZzRnSFFRUWpiTTFkSlJJZEhwMndPaU1PUU1ZYVpCQXVNM1VLTVlvQnFtLXZBalJCZ203VE92a1FkLVFJSm1ySXA3Yjg1VmtCWngtNnlVUExxcXJscEdtT05FSFBNdk5MMExCN1FsSUpNYlFxU09VXzZGZl96UFhPbS01TzVQTXh0R0ZpX1FUajJwQ3lYWVItWVlLRkx5RG5EZ3dtZVBBUUdRMWFxWFBLd0ljUlI1bVVMNk5HS2kzbWdDY1B6SHg?oc=5",
+     "data": "2026-12-18T08:00:03.000Z",
+     "url": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/especialista-ve-corinthians-no-caminho-da-saf-para-manter-competitividade/",
+     "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/11/parque_sao_jorge-e1764026605435.jpg?w=1200&h=630&crop=1"
     },
     {
-     "titulo": "Ex-zagueiro do Corinthians relembra dança com Tévez e brinca sobre momento: “Sou cintura dura”",
-     "fonte": "VAVEL.com",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNaldoYmhjbVlVNWRuSldYaXQ0U3kyT1J2c0w5SUwteUFnVUNkU3dIWk5MRGMtUXoyOHFVUnZUN2R6bWpXMzhCaWpfNUY3d3Fza2VzZG55bUd1UlVjbXNReU8yb0pIbC1PTUU2WHhReDRfWklzSjRrU1JpUEJaazB2WnRueXJIYkg3NnVydlNBMk05ZlhYejlraWNDMkx4aWlaOFk3QkpiTUhYSDcwWGI3ZjZrUlFGMWVlNFRSNVUyY1FoODRCZERBb1duX1NRbWNlY1ZKNzZRTEFrTXpOM2pweUFoemthN2l5QWotWVlzS1k4QQ?oc=5",
-     "data": "2026-12-18T00:43:51.000Z",
-     "url": "https://www.vavel.com/br/futebol/2026/12/17/corinthians/1284267-ex-zagueiro-do-corinthians-relembra-danca-com-tevez-e-brinca-sobre-momento-sou-cintura-dura.html",
-     "imagem": "https://img.vavel.com/c169_00074436-1024x685-1797540410028-k06l7r.jpg"
-    },
-    {
-     "titulo": "Corinthians define Celso Campello como diretor financeiro na gestão de Janikian",
-     "fonte": "VAVEL.com",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNLUpOLWNkV2NuV1RGeWItaWxBTlVrNXdWSmdYcWlxRFp0RVVtTUQ3bWZCMDQ4Sy1XWlBuRUNHVHU1akNna0U4Z01WZ21GU1ZrMjlfT1FHd1FFRDBCRkYtSy0weUoyM2tVWENqU2pVRk93ektrcWktY2tUM3NWc1NPeDZoOXd4UWdJck9BLU05ZWlyX2kxejdVbnFGUG92YmI5RExvaGxiODBUeXB5MXVzVHlwdmE5a1ZlUHZBT1VFSTZTM1ZrT3B5Wkx2ZHpPMG9obzN3OWVpVEFGYmRxOW11bE5R?oc=5",
-     "data": "2026-12-18T00:42:30.000Z",
-     "url": "https://www.vavel.com/br/futebol/2026/12/17/corinthians/1284259-corinthians-define-celso-campello-como-diretor-financeiro-na-gestao-de-janikian.html",
-     "imagem": "https://img.vavel.com/c169_celso-campello-e-o-novo-diretor-administrativo-du941w-1797538888189-c4biro.jpg"
-    },
-    {
-     "titulo": "Corinthians renova patrocínio com o Banco BMG para 2027 em acordo de R$ 7 milhões",
-     "fonte": "VAVEL.com",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMFNhZUxkSjdxeF8wa0l3cDh6b0hxWjZaQWhTdnFmTGU0MElaYTNpLXJaejYyc21mcmdmZkkzcG12dWNka0ZxdTFwSXNaOGNoMXZjdXZQV0FZUDZTNDhQUVVHN1hRdnF4ME8teHFFVFBkWEJnbFdRQ3JNd0ItdS1uT0ZvVFFwQ2ExdXRLdFB1UHJ1emlfbzlQcnZxR1N0R200RlFZS1RDanBGMDAtbUFtZ29EcFhpVFNSV2JjbmRkeVRSVEdhdXZfaVF2WDJVRDJZbllTV2NB?oc=5",
-     "data": "2026-12-18T00:42:13.000Z",
-     "url": "https://www.vavel.com/br/futebol/2026/12/17/corinthians/1284255-corinthians-oficializa-renovacao-de-patrocinio-com-banco-bmg-para-2027.html",
-     "imagem": "https://img.vavel.com/c169_design-sem-nome-1-1797536207726-tunwod.jpg"
-    },
-    {
-     "titulo": "Sesi-Bauru vence Suzano de virada e emenda a sétima vitória consecutiva na Superliga",
+     "titulo": "JF Vôlei x Itaquá pela Superliga B Masculina: horário e onde assistir ao vivo",
      "fonte": "ge",
-     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPYUVYejJ4MWw3ZzViOE9WaFJRYlNWZndyUHdCazUzZEQxZTVTcmdQcFRrTzByTWdrT1BtdU1CUlhGVllMQlAxQ25JS04xR2hjOTg2QnhKb054MW5WVTd0NVc2UWFub3ZPWFRnc1A2LW5rNXBOLTBIM0pnNGpzczFTWkVPaDFlUlhPRFBrUk9Jc1VVRXhZeThaOGNHRkUtTk5EbE0xcHh3Zi01UV8wdlhUcjl2a0lBeTdDQno0VU1SQmUwYWpjSEl2YlRCWE1PV05EbnBiOFZQemZVNlZ6eDJNckZLR2JwdHN1Y1A5WUdQa0ZrTjR20gGDAkFVX3lxTE9KR3hFaTIwcjZSWmsxQ1ZkUzdsYXppT21PNDFXS1lqOEp1SXJ5WmNOS25CZi1kWUM1OWIzVmpHWkFkbE8wVU9mazU4SmQwN3YxWHZzQlp5Rm9VUE54YzFjSlh3OTcyekY2VzNGWkxxSVhBcXFmeGRyQWcxUGJJYVRmcUJPN29KOHY1Ni04S0xTdC1fcnlSMjNPaU5OU29ZWjhKeENUb2NYdzhGUTNid0RsM2JQeTN3RFJVdHZYc1RhLU14NEhSckgyTTZLMnZaYVRzYlFjaHVJbUF0RktqSldjOUltSXBhaW1TNmc2blRMSVA4RDlSZ3FTVnhnQU40WllwU1k?oc=5",
-     "data": "2026-12-18T00:04:36.000Z",
-     "url": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/volei/noticia/2026/12/17/sesi-bauru-vence-suzano-de-virada-e-emenda-a-setima-vitoria-consecutiva-na-superliga.ghtml",
-     "imagem": "https://s2-ge.glbimg.com/lxtxDeEuJfp_ekeQPl6FgOIAkPE=/2976x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/0/X/BiOa9AQ3e2nxs72BX6JQ/img-5164.jpg"
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObDYzTW90SzVTN28xcjJyaV9JcndhY09jMmVPY2xzUFR5eTNWVGg3R0RZWDRZYTM0ZWF5TGx6cVJUZktManhqTlZqQklMYTFIaTlsM2RQRHNUSGR0Q3RyRk1qV3B1djJaVlZIcXRWWUpFdTAtRVRMWUJPcFZHVUYyUVBHUjhoNDQ5dTYxTmpfeVR4aG9nUHl2Q2doOFlIZFR1ZzdaY1pFT211Q0x0Yi1SblZCdzBIYmFpaElLODdEUFRLX2ZySVVpUEpQS3U2OS1OSTRVNUtLaERPS2haTXNHU2stMHRjOXRQcWfSAfgBQVVfeXFMT0d3SU83dVNkQmdGZEl5c2ltWjZfT0taRGFzM1NYV1VhM3M0X3ZDVWt1NTFiQUZJMDduOTZqWFRrZDMxTmZ0aENUUXlMSFJrSjNnYWxDOEVtZkxnMXl1RjAzT0h3d1Zlajh0QUZ5bjRnRFZiNmVrRmJtYmdDN0FpMmpXbkI4NGg2dTJCeW1IVUtHUGRWRzNfRXFNT3pmR1RRd3VUTUVaWnlaTW10UWNEUzVEVkZ5MVFPb0ZkRzgxdHNpaTR3RXNpRWJjUUNsTHZnS2ZJcUlaX1h4WmItSW5xbHlBSnRoTkluYmo3U000MVVKcW5NSjJuUnI?oc=5",
+     "data": "2026-12-18T08:00:00.000Z",
+     "url": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/volei/noticia/2026/12/18/jf-volei-x-itaqua-pela-superliga-b-masculina-horario-e-onde-assistir-ao-vivo.ghtml",
+     "imagem": "https://s2-ge.glbimg.com/SiLSW5nsttE3WqOyvqq_xZKoedw=/1616x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/A/BYZACsQ2mKAMPKEcJRyg/img-6785.jpg.jpeg"
     },
     {
-     "titulo": "Endrick avisa que quer deixar o Real Madrid: \"Quero sair e ter minutos\"",
+     "titulo": "Real Madrid minimiza declaração de Endrick e classifica atitude como “erro juvenil”",
      "fonte": "ge",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNV1laMld0ZElsRmhMQm0xOWgyWU9iWTdLVG9xLXExankyS1Npd2c0ay0wVlFEUDNBcUk0TnBoRGNIcmQ4WkNhOWRiNDZ6OEFpOWxKTy1fRXNGZEZSVXpiR0d0UHJDeFVOa1ZkWDBtOHNia0Y4Q2NCMlB2RU82LUJnMi05Y0Y3anZWUmhmdTFUMDhwemdma1U2ZFduT2YzUDFNdzJLRWdDNGxrR2Zqd1locVZRR0ZWcWdXN2ZOQTJnQVdJeTFYSl96ODVobW5mai1XOVHSAeABQVVfeXFMTzBua1NrMjZ1R0FUbTI3NzhNX0Z4cjZmWWNjTmVYbHZuNmdNdm1aWXVxLXZ0SDlvNlJWN0NFSUpyemdzbktsU3R5MlJyNzJnZXFaeTM3SUotbzRIalFMdjF3RnR3RldCR2RzcGpHZkpaeWY5NzF1aXF5MEd0WlNqM05zNzdKQ056NVpKdVVQU09wTk95SlN2TXdlMi05dWNjWG12aExPNy1pd3dNZ05PX25UaGNoRzFueUNXbUcxZzByZVludzRVdkhBeXRlcG1mS1I1THZJQ1pkbjdhdWlLd0Q?oc=5",
-     "data": "2026-12-18T00:00:17.000Z",
-     "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/noticia/2026/12/17/endrick-avisa-que-quer-deixar-o-real-madrid.ghtml",
-     "imagem": "https://s2-ge.glbimg.com/UYPBRA8z-47QjLikNXCLNubV0aw=/4656x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/z/x/RMbVwxRRWuYXuGG9Vnow/67a315f2e5753b56041710daee2041e8809dd757.jpg"
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOeTJwMVFyeV9uWlVIVDdPS0lGUUhqcjhEbFFqZ3g5SVlPUGs0UWJFWWZXajBkVGFGaENnOFpHUlg5NnZ6R0ZGR0V0ekhnX0RNM2txMVdKenJTWUJCNzJDblNReDF3anFjekUyM2FQMFo0UFNDR01IbjQ5T0tyZ2p3aWlaR3YtSUVpY2l2bGgyc216SzROalhCU3dYZHZfMGlmMEhpQnRYS2cxdU8zWldwTk9HNVRRay10aHE0MXdNOGJUNWswdlpxeXluNUFJVzdvSzcwZTdxcFI4SUE5QkdYdE80dGl1TmJEWUFmVFNB?oc=5",
+     "data": "2026-12-18T07:42:32.000Z",
+     "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/18/real-madrid-minimiza-declaracao-de-endrick-e-classifica-atitude-como-erro-juvenil.ghtml",
+     "imagem": "https://s2-ge.glbimg.com/sSDrvOCvWx1xvRjg7pQqXBXjfLU=/8256x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/O/D3F1ohReAx6JRfIlBbyw/afp-20261014-d3bg94l-v1-highres-fbleurc1romarealmadrid.jpg"
     },
     {
-     "titulo": "Resumo da Central: Inter propõe troca por Gui Negão, André perto do Napoli e Vasco investe R$ 144 mi",
+     "titulo": "Danilo Pereira encerra primeira temporada no futebol do Brasil e tem futuro aberto no Botafogo; veja cenário",
      "fonte": "ge",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQzY2ZnNJTnlYZmNtSm53c1BjQlVXVWRNR1IwcnlJN3pqcHpyenR6T01tcUxKbzVRYVYyOUk5a2Z6c2pCWkpuMi1CX3U2dFJrYndET1RsOHV1dDZPTzN4NTNySUNVTVFiU2VBbWxYY3cxazY1VEIwX2wyTlVWbEdPdU1hX3hxUktSYXlOME1LTUtBQ2VWb2NPNlBRc0U5aUZLeVE2NHpqUlBpbnJQeUpyQ0NYLV9EVFVFNUNEWmJNUTI3blQxTGxkb0s1aWREakZCQUszTEMxM2FzSXRhM2YyWW42ajNCQ09ELXfSAfgBQVVfeXFMUHlQOUF1UHJrZ3pZdDhidGhwd2VtXzU0aXpsbnZXZk5sNWRBMktvbDZNVXpJb2xPcC0wSll5cUV6dXRfNHBRaUdmam9zemV0NVBhMHExU1BFMmtCbTNuR1dVcTRKbFduNEtSYXZMUlVOQU1BZlFBdlVmS2hqcFU5NFFlNi1wTUNwWUhfSHNSSmlBM3JTQ1gyUEpGWVZoNXpMRlRQanFpdmItaUhGV2c4ZVBQZmZIbUlUZHB3enhuZ0Vsc2RkaEl2ZjZBSFI1Yk5pZVBlY0ExZDNMWm1PazYxZXl5NDAzVUZmb1FLc2F5OFF5bUV1N20yOC0?oc=5",
-     "data": "2026-12-17T23:00:17.000Z",
-     "url": "https://ge.globo.com/pe/futebol/noticia/2026/12/17/resumo-da-central-inter-propoe-troca-por-gui-negao-andre-perto-do-napoli-e-vasco-investe-r-144-mi.ghtml",
-     "imagem": "https://s2-ge.glbimg.com/WpLvWeXi4MG2phhPF4HiH1D4yBU=/8256x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/R/T/q7jMTESeSoYLbAjmgANQ/90.jpg"
+     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxObDM2cFAxaHpPeEZjR3AyQkMtMnBJWlhCaFhQanRVaVRVUFdKdnZoRC1UN0F3eldzNFRRVGFVcG9QWE9DSVN5QnJsZEllVVRVUG1HdnNaZHRlNU5hanB0R2RBdTJGQVI3VVVCVkJEREhueVNxU0hHcnRreHR0VE1JTXJ3TnVVdk9VNUtjYk9BZjFhQkx6REhBM2RHei1rWVNIdE1oc1U4Qy1mWEV1SmZydzZpZzJXb0FsdmtyVVlqM0JuZkZ2WkZZV0ozTXh5NGFmVEtJUEtHcFFTRVphbEdTWW1mZ0g3cU5Ndk02SDFORnF1UG1rT0V1T1l2Wkc2MlZYM2k1WnVOMNIBlgJBVV95cUxNZ3ZnVXBzMVNuT2NackpYb0pDVVprdVRkVnBjUS1LZWI5enhlWTJ6M3RJeThpQzhfanBmbXFVcVU3Z0c4RFM1U0podmI5SGRlVUsyOE5vRnhCS01lYXkyNDk0cVJzY1pJeU9rSnlBYml1R0RXZTAzV1dGVXhvYlIzS1JqbWRtYmdfTURZMUgydVUzZ0RBZWo2OS1kWWR4TjdnNjU5N0JkUDNuSzBxNVZDYjBzZFNsaXd2cnhQOEE2YmVCTE9zd2pxSkFNNHZkei1hQ3hGUGxRUG1HS0hDQWc0OTNheWxwbHpldmZqTDlubFczT0Uxb19CWm5mNnBrOEFfSF9TRzNISGM4UE15OXhqZmNab0lwQQ?oc=5",
+     "data": "2026-12-18T07:01:07.000Z",
+     "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/18/danilo-pereira-encerra-primeira-temporada-no-futebol-do-brasil-e-tem-futuro-aberto-no-botafogo-veja-cenario.ghtml",
+     "imagem": "https://s2-ge.glbimg.com/p4xq1B9_DScquT4t6qJZJCZKj0A=/2047x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/F/HNSwOLTHmAu97aZAHQyQ/55477755663-848c35c0ef-k.jpg"
+    },
+    {
+     "titulo": "Dos cortes no elenco aos títulos: os bastidores da reconstrução da base do Corinthians",
+     "fonte": "ge",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNdkNFbXpablIwUG10QlNuUEdLc2hzNWhtdnc0cUM1Tk1rNzFjWldVVjJXdWtUX3hEQ3g5X092d0VfUFk3LUtUcFJHSE5lVlhRamZEWEp6UnBlUE9SWkRRLUx5eEIxa1VGVmZ4MG56OU5OMDMxX0hIYkJQWWJNRmNCa3U5ZXk4VjNkd1JnamhGU0wzRmpDNmVFSmtocUc1Vno1akE3YUM4RS15dENkeDd4eHppX3V6Wm1Ua2o3NFlxUXFyRnppMUsteENXRlI4X1dlRDh2ajNLdFRNOFEzc0tnQ0EwemY2LWlCcVRUT1h30gH8AUFVX3lxTFBPUkwzZmxldHczYndYU3Z3SVNmNXIzUnRYdWtWeTdYMWhKRHllLU90d0RZQ2RkenhhTUZ6WWcySEEtQjZ4STJpc0JpZElZbXJzY0s1bHN4RkJfa0ZKM0RrMEY5RDN1bjFtZUhIaEFWNlRjanJUOGtpQU5PN3F4V3ZuQ29JQkV4M25weVFBbU9FenJReGF5QmRSQWxpRm1ycjdCcUdLZkVhWThNeHo3WTI2UnUxVThJZGZ6eTA5UEhGMGV1WE1jVDBfanNnM0dRaWozZy1OWVI1bE9BZjZWNzhnaHk5RnpfR1V0SDcyUTlULXdrNXAwRFc0aFF3aw?oc=5",
+     "data": "2026-12-18T07:00:45.000Z",
+     "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/18/dos-cortes-no-elenco-aos-titulos-os-bastidores-da-reconstrucao-da-base-do-corinthians.ghtml",
+     "imagem": "https://s2-ge.glbimg.com/o-eMwv83l1luoL9Pv33UqpKkib0=/4160x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/c/2/DNncmtRASYLXil0NBtUg/portaobase.jpeg"
+    },
+    {
+     "titulo": "Pré-temporada, Mineiro e Copinha: Cruzeiro alinha planejamento para voltar a campo em 20 dias",
+     "fonte": "ge",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZnBmTUk1ajZnYVZCaUlMdEJlT1JBYVIydXZpa0F0dUliNXo4RGxEelE4dTVETk1HWDNIMV9lTlJGUENqTjFmMEFDYmJ1YWhBcUVwSmdrd0VZc3RGUllwVnRxV2ZxSHBEM3BFeUprRllKcVh5R3BidmU2MERSZk0xYklaOFNxZ1h2UTVqZXEtMnVzTkI3THp3VkpCclF6YWdNUF83TVRWMmZCV0RVcVRZYjRXN1c1bExqV0xqT2tYOGZIc01UcWNCNnRieGZnUUVmSDRGWUFUTWlrbWtxb3VEdjBhWjVzQzJvZDVBT19VVE9QZ9IBgAJBVV95cUxObGtKU0tnZzRpZXdfQ1BTMWk4NVJUczNLUFRXbWVLYVBKOW14SS1xTGNwRmdVSFQxMTFSUkdCbVQyT1FWd0RuSUlsdEszSVN2VVRhMjNBVzNub29XQlBHVWxBTTZITlJqa1ZEREEyeVRMNUw2MEhFUUI3a3NkNy13QVFmVVZ1c2lxU0VJd2haUTYzSkZjQ3JNMUtIb1dtb3BGVjA1UlR0WWk2UFFGbmtMYkM3SlIyd3F1QzFCUjVkLVdJcXNySm0wYmw0NDZXeVlxTEY4cHlPeDdfN1lFMjdydV9TM2c2V3JVc25DQm43REFpRXI1R2NJb2padnlMWE42?oc=5",
+     "data": "2026-12-18T07:00:45.000Z",
+     "url": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/18/pre-temporada-mineiro-e-copinha-cruzeiro-alinha-planejamento-para-voltar-a-campo-em-20-dias.ghtml",
+     "imagem": "https://s2-ge.glbimg.com/3DOetMtrydvWB6MKnz0gkU45i1s=/2400x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/M/M/vQie0eQbaDqSBG75ftdg/55481759811-812a8999c9-o.jpg"
+    },
+    {
+     "titulo": "Entenda por que o Santos trata a renovação de Cebolinha como batalha vencida nos bastidores",
+     "fonte": "ge",
+     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNU0xjM1VLZVctd19OR05PdzVVZUgtemRLWl95RVQ3Q1I4UzdwcTZNYTB5ZV9mX1BuMEk3YUVBZmFZTi0wTlUtOWZoVEhLMkJwZXhKN1o2Skc0SklNLTNBdkloNWVOZUs2SEhRMUZ4dHA2bGtCNTRNakN2ajNidXVIS1FPa1Rqa0dtakVKYUJ2MlBNR3JNbzJWd0FYTTNvUXR0eVdRQXg1Z3dySGZEWElBdi1MVzhPTlVUTjNUQk80U0U1X3pwY3dSd0NGbDBsMHFPYS1IeFIxd1l1Q21GZVpWZURYeXFpNmNMNjVYZWR4MWxTcC1qOUNScHhlZWprQkNJandEVnBMNUTSAZcCQVVfeXFMT2FJQkZMcnJhTVE2aktuUXVaN0E3N1dQWGZaY0Q0ZG9BUjM2SnlGbFNDTGpRMUdWVHlPTThQcGtQZzgyb081Rks0QjM1b08zelhoUXlRT0J5Q3JkbFl3d253S2ZKdlRwM3NIdndGeFpHN2VLZkFVVmEzdGUwOW96Vy1zdm9jaVphY3Y4X2U0cE1iQjdMODYzYV9Dazl3cFNHNVFLSnZ0MDZTdUttTV9FOGI3TjRlRlltay1FbXpBd3lZVUEtZHBQYjNfS2kxa283Z05Idmx5ZDRQb0tnREZLdHpVMGVaRDZGQ2pCNmZWQjhRbFd2UWhsRnUxVUlnc0FDOUJCMXR0NS1MTzFKR0pXekJDaHN2NlU4?oc=5",
+     "data": "2026-12-18T07:00:32.000Z",
+     "url": null,
+     "imagem": null
+    },
+    {
+     "titulo": "Janikian desmente Diego Cerri e nega proposta do Corinthians",
+     "fonte": "Identidade Corinthiana",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWGFnX2N4MFl2ZktpekJVZlE2S0lJNGVrd1V2bWxBWmdoa2N5XzM1dUd0M0wzWi1rNnRsTGExbVBjMGRhaXdMSzJ2UDRzenI2Q2hiUGlfcHF6S3BkYVRSbWRfblBrQXhlVTB1dzg1OXRtby1xTGxyNmpMTGNUQTNHVWFR?oc=5",
+     "data": "2026-12-18T06:46:41.000Z",
+     "url": "https://identidadecorinthiana.com/corinthians/janikian-desmente-diego-cerri/",
+     "imagem": "https://identidadecorinthiana.com/wp-content/uploads/2026/12/janikian-desmente-diego-cerri.webp"
+    },
+    {
+     "titulo": "Retornos de Allan e Viña aumentam desafio do Flamengo de reduzir folha salarial",
+     "fonte": "ge",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNS2xWWkFsbUpQNThFTkJkRGdmbTVhdHo3NW9VZUVPVHROWFBvei10Nmd6eEN5aWFGWHRqWm4yYVl5UVVrak04N1BuYU9kVDBKM1VRWkpucU4zcXEySk9qZDNNTjZUQVdWVlJmYzVERm83Y2ZBTTlIQ2oyQWxoeWxiVjlhOU1ualN2VEJPUXhrVTdZS3FKclNWRmxLeDVlRmFvOWdLTUs1TGUyZHBvZWRBZ0RDRHU3Q0FjaEYwanRpRGljSDQtV09rUzlxNHZjZXF3TEJlQi1TLWVwN1pwempUOHl30gHwAUFVX3lxTE1tYWZOdUotak9SZnJLNTRVXzFwZFd1QWx6UVpwWlpRa1pCOS00QjlGV3RUdHh1S2V1OEdGLXBtT09GTWxEWTBsVHo0OWk5aURKUDJma0dJZHlEYWc4SVJyTDJ6T0RlczBDeWRPLUloRnQyNUlnX3hwYnFudlNvWmZZUGctS0lVZlp2Tm1mbndwNDZhOVVZa1pqYTF5cmtKUFNjQ01PTU42cGlyMnFWU1hmQU8wZTJuNDdUNlFsZ0Z6WVBuRmI4UDliUk4za25QYmZwekgzNTVWNXFmc1M1MU5FSS1JamppcGw2RTEyMGdheQ?oc=5",
+     "data": "2026-12-18T06:29:11.000Z",
+     "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/18/retornos-de-allan-e-vina-aumentam-desafio-do-flamengo-de-reduzir-folha-salarial.ghtml",
+     "imagem": "https://s2-ge.glbimg.com/iawHE3A8PDL9Sg4z312_ZsVQMIs=/1596x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/W/ToTiB0TNuviJh5sG6LLA/whatsapp-image-2026-12-17-at-21.29.03.jpeg"
+    },
+    {
+     "titulo": "49ers vencem Chargers e chegam à sétima vitória consecutiva na NFL",
+     "fonte": "ge",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNN1BNaDdUTFNtQkJ0bHlpcDNiOTBSNi1KN052MFh3Q1FndG5GNmpTUzdJRXBTWWVVSVEyelFjbFUwTnRoMjZmd0pYMFBtT2dvTnh3R1IzamxEN0lfUFR1RjlrUG93ZEVNVjJRODZBVC1kLUNZME1zMk8wTkJtVUlvd2I5Q2hRMkR3ZjJwMFJwNUhod0hJR21xNDBsSExCX2R5UHFDSEpwNUljc2Y1dElqVHdseXVNOVVEbFVQM0ZBSElOVDVOcjZOcFYxbnZBY3PSAd4BQVVfeXFMTWNrN281cmFRc0ZpbUlVdE9HOVRYaDF3VldpXzhtMVJZU1Y2cko1VEY0QTRJNXZzTnR4R2ZjbHhxMExCOFZZa3Z1VTRjdmJzV0J0Yk90UlpQOVV6cVZQb0ZoUDhwMWhGdUFaSkU3Qnp6MEttVWg3ZWxOcVE4NGE5M0ZtQTJ6cW44cHYtSWNDNlhnd0ZlWVJKdi10RmFBYzA2b0kxVzF6ck5PX3lUR2VwUUR0UnVqZ05NaGFPUHJvZmFtSjFEOXFnU2FDWmpHUTZPNThkVlF1Y01iSXp5cERn?oc=5",
+     "data": "2026-12-18T06:20:16.000Z",
+     "url": "https://ge.globo.com/futebol-americano/nfl/noticia/2026/12/18/49ers-vencem-chargers-e-chegam-a-setima-vitoria-consecutiva-na-nfl.ghtml",
+     "imagem": "https://s2-ge.glbimg.com/SNdQZ6Q2pUWxw3ss5kijldZOvyY=/3114x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/S/7fZISsRDmmLBZ7XXnDZw/snapgram.io-vd0f8v5agaai.jpg"
+    },
+    {
+     "titulo": "Jogos do Corinthians com presença de João Pacheco",
+     "fonte": "Meu Timão",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1tQTRIQk54Q3Q4SVQ3c0ZvWGRUbzMxZUNWY3lkWjJnbkFwdVRKMUh4NTRBb3BMR2ROLTB1a3kzLVFDWWRudXdlNjNCeW1kNmpQcnR2Ukk1Mk53VVV4aVpQdnNGMURCN0JZa3NONUZSNklPVU9h?oc=5",
+     "data": "2026-12-18T05:03:39.000Z",
+     "url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/cavalo",
+     "imagem": null
+    },
+    {
+     "titulo": "\"O que me fez voltar foi o projeto e a cidade\", destaca Bruno Raimres após renovar com o Amazonas",
+     "fonte": "ge",
+     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQQ1BIeFR6aHlWemNxRnhtOG9nOXhVampLeFg2c1BiaGIzWkh5c1EtWDctS0ZVdzZQbFZHTWd6V01xZVdVbFQ1Y0xiVTJUU2Z2RUdkamx6LWx1Ums5XzNFQUZkcmxtTFZDSlN0VTBlZjRtX3Z4X09YRThXOF9lYlh5M3phMkFVNWkyS0J5MDBiZ1Q2NU5mQXdwUlNEYWp3V3NxY2RybDNiek43RTlRRzgwWXhjaXJMbk9WM0dwY0pRbTdEZ0ozeGRpYmNucEVzUjJHZ29GUDgxT3M1c2UzdndiWHNFdXVfLVROQ2tlZHJoXzhYWHAxcVNFSHEzLW9uUdIBjAJBVV95cUxONkxVZlUwSXFJNG1kRzd6ZURyVi1FTHNscC1nYjUtTE9OdHBwZVNGZERxWXQ5Y3h6V25hS3dheFZqQkpoVDBUVWVIeDk2RlBuaEtWdWdmTS1oR1Q1aFdOOVZpTzNoN0VtdUkwcGJvcnVXUDl2OTZONEFZd1k1YmMtbnQweGl0bGhLNFotNE9MM0o5TXRQOUI3SnJoSFhQV2N3Z2JLM1p1U3Ftd2ZZdmNEckVNd1dPcE0yT0J6SFdsa2N1Ym5ERWJsME9kbjBKaC0zeW82ZnVUZnQxdVhoRmk3LXRHVUlnUk5idXV6QlRoOHV4MU85VWg3ZmQ0aVJtUU42bjRVWVVmTk01MmJh?oc=5",
+     "data": "2026-12-18T03:49:45.000Z",
+     "url": "https://ge.globo.com/am/futebol/times/amazonas-fc/noticia/2026/12/18/o-que-me-fez-voltar-foi-o-projeto-e-a-cidade-destaca-bruno-raimres-apos-renovar-com-o-amazonas.ghtml",
+     "imagem": "https://s2-ge.glbimg.com/uqACisWwWWRKsvcURWRkgn9kC3Y=/686x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/e/F/35AwkGSqaWevo1GOBEeg/ddd.png"
+    },
+    {
+     "titulo": "Jogos do Corinthians com presença de Alex Neris",
+     "fonte": "Meu Timão",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQakh5U09reks3MV9pTjA0STY4M043cE13VXNFdTNtdHBveUxtQUNiMm5GRXRxSVJoNDBSVW9WZGtKSmhJSWU5czNnc2gtN1cwZFltcWs4VWx3Qm9VRnZyMlJrRnRFajRvWHgxWHl0eU9SODc3TUpnZTJMbDhzNzRMNXYxV3NJVjQ?oc=5",
+     "data": "2026-12-18T03:32:27.000Z",
+     "url": null,
+     "imagem": null
     }
    ],
    "instagramGoogle": [
+    {
+     "titulo": "TROCA DE PESO NO MERCADO? 👀🔄 O Internacional ofereceu Alan Patrick e Vitinho ao Corinthians em negociação envolvendo o jovem Gui Negão! Com salários altos, a dupla pode aliviar a folha do Colorado. ⚽🔥 Leia a matéria completa nos nossos stori",
+     "fonte": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96YzlKMTBGNnhhS0FnOGVfREJjejZKZ3VPMFVWSXo3RzZuSW1zWmFoSEdnV0FEeWVFVTV4WmtaYkVIMC1YRmdmMHo3OFQ2eGRjNUE?oc=5",
+     "data": "2026-12-18T03:12:07.000Z",
+     "url": "https://www.instagram.com/p/DhEJbwtimuv/",
+     "imagem": null
+    },
     {
      "titulo": "\"O JÂNIO QUADROS MORREU!\" 🤔 😂 O tempo fechou no #PapoDeCraque SP - 2ª Edição na hora de falar da política do Corinthians. O Benja e o Bello bateram de frente com o Calil por causa da intervenção da Justiça no clube, da eleição e da cobrança par",
      "fonte": "Instagram",
@@ -372,6 +380,14 @@
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nclFvR1FfWVMtSHFtOUJqblBQQ3lEVHFMNG9ackRfNmpMMHZGakt6Wjh2RzNmQUYyaDR1Q1Y1YjFVODdfZ056SDhIcU1XeF8tX2c?oc=5",
      "data": "2026-12-18T01:53:45.000Z",
      "url": "https://www.instagram.com/p/DhEnmIVhoJI/",
+     "imagem": null
+    },
+    {
+     "titulo": "🚨🔥 MERCADO DO FUTSAL! 👀 Vandinho, do Corinthians, estaria sendo cogitado para defender o Minas Tênis Clube na próxima temporada! Será que vem novidade por aí? O mercado está movimentado! ⚠️ ATENÇÃO: APENAS RUMORES! NADA OFICIAL",
+     "fonte": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wdzNXZC0zdTRoNUFMNEZSaFd2WHdid0dzSHBRWk1QMTllMXBhUXo3V3R0RV80ZEUxSFBmWU5FLXRoaVV3UHFvTk9lMHhMRlBjRVE?oc=5",
+     "data": "2026-12-18T01:26:38.000Z",
+     "url": "https://www.instagram.com/p/DhEkfyGoN5H/",
      "imagem": null
     },
     {
@@ -399,14 +415,6 @@
      "imagem": null
     },
     {
-     "titulo": "TROCA DE PESO NO MERCADO? 👀🔄 O Internacional ofereceu Alan Patrick e Vitinho ao Corinthians em negociação envolvendo o jovem Gui Negão! Com salários altos, a dupla pode aliviar a folha do Colorado. ⚽🔥 Leia a matéria completa nos nossos stori",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96YzlKMTBGNnhhS0FnOGVfREJjejZKZ3VPMFVWSXo3RzZuSW1zWmFoSEdnV0FEeWVFVTV4WmtaYkVIMC1YRmdmMHo3OFQ2eGRjNUE?oc=5",
-     "data": "2026-12-18T00:38:33.000Z",
-     "url": "https://www.instagram.com/p/DhEJbwtimuv/",
-     "imagem": null
-    },
-    {
      "titulo": "Negada 🏴🏳️ Em decisão divulgada nesta quinta-feira (17), a Justiça de São Paulo negou a solicitação do conselheiro trienal e secretário do Conselho de Orientação (CORI), Paulo Roberto Bastos Pedro, que pedia a liberação da posse provisória dos eleito",
      "fonte": "Instagram",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03Z0x4SkVTTjRxbnB0eDJPbTBmd1RJYi1VcnNkejdjWndDOThsVlZIamw1YmYzMm44VkdWWndSbkxNd1hnUjVBaXMybmFvZE13dmc?oc=5",
@@ -415,19 +423,11 @@
      "imagem": null
     },
     {
-     "titulo": "O CLIMA SÓ PIORA! 😳 O elenco do Timão deixou a quadra criticando fortemente a arbitragem... Assista Magnus x Corinthians, pela final do Campeonato Paulista de Futsal, AO VIVO no Bandsports. #BandSports #Futsal #Corinthians #Magnus",
+     "titulo": "MAGNUS AMPLIA: 2 A 0! ⚽🔥 Na final do Paulista de Futsal, o Magnus segue em cima e faz o segundo gol em cima do Corinthians. Comemoração em grupo e muita vibração do time de amarelo, que vai ampliando a vantagem na decisão. Paulista de Futsal",
      "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IQzlEVlM5WFN2MzZ6NVp5R01EWENHcWZwUXM1SDZGbDNkdzBaakZzeFQ3emVWa3h6dFVaRV9WTkhlXzU2MGtHdUNKMGM5MW1jUzVaaHJ3?oc=5",
-     "data": "2026-12-18T00:04:19.000Z",
-     "url": "https://www.instagram.com/reel/DhEa886qzav/",
-     "imagem": null
-    },
-    {
-     "titulo": "A Justiça de São Paulo rejeitou, nesta quinta-feira, o pedido de Paulo Roberto Bastos Pedro, conselheiro trienal e secretário do Conselho de Orientação (Cori) do Corinthians, para liberar provisoriamente a posse dos eleitos no pleito de 28 de novembro, que",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UX0RVUTIzUENYWGxYemF2blpuUXZidlZQWUhWRTFpUVVjTFZaWmRxemF0Nlp5S3QyaVdMYUpSNVlEVXNhb05rN0N0ZUNlUDhWRmc?oc=5",
-     "data": "2026-12-17T23:39:43.000Z",
-     "url": "https://www.instagram.com/p/DhEYQxLByP-/",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vY2pIcDVrQVExVGJSS0FDand0blBCdGc1QjEzaXRRRlpNRDMtUklCeTJ3bWZfVnNYaF9HQjZqemFpMzBENHl6V1FabWVUeVpoQzdON1NR?oc=5",
+     "data": "2026-12-18T00:11:09.000Z",
+     "url": "https://www.instagram.com/reel/DhEbxvrAuFS/",
      "imagem": null
     }
    ],
@@ -444,6 +444,62 @@
     "posts": []
    },
    "noticias": [
+    {
+     "titulo": "Três jogadores em fim de contrato deixam o Grêmio e outros três vivem indefinição",
+     "fonte": "ge",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOX2R2clhfYm1NY0o4TkRQUldBS0pxNlRXeC1mUWtnTS1zQWZYaWNJTnFSaXFiVlpnYmtSQnRTcHVkOGRLczNYNVR6cjJ2MWxjcl8waHIyNzh2QTA4NVJVU3dLN0JUN05UcU5mMWhSdVgtRy15SGtQbm9CbEV0ekd6bGpJMXV0cnREMlBINUJENVhTN25iZy1BTkFTcHNpOExWRkgzZmNxQktBOTZ5QzY4emJxNGFIam1HX1JWd1dmREo2Y3BSQVlYVndnak1TTldlVlViVVZZQ29NQW10UUFyZTg5S0xWZ9IB9AFBVV95cUxNZGNHSlZjbkktRkM0Y1VIWmxwRzloY2lxN2hVbkZqbHd3cEl0VkRRUHYyVWZiTlNjTVR5ZVI0UWxaaEZTY0Q4S3JURFhMTlV4dm5ncTVSYUlNV2VNWDJpZTB2bHNSRlZJOHpHNktfLWNGWkhEOVA0dkJ3WWhiXzRrQmZfXzZkMFFhRHR1TXZ2R2FuTzRJUUZyT2hiY01iYjFhbjRuUWdjNGpmYzhNU1ZDV2U4SDdlMFdqdnJyQUlKSkZTekdvZVlveUxJc3k3S1d4UkRZQ0ZPbVZ4M0w4OW9INkNjMi03dXluOXpJVC1yZ1pzMDJO?oc=5",
+     "data": "2026-12-18T08:00:00.000Z",
+     "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/18/tres-jogadores-em-fim-de-contrato-deixam-o-gremio-e-outros-tres-vivem-indefinicao.ghtml",
+     "imagem": "https://s2-ge.glbimg.com/9i2VPuqV-Y-w2-XWy45N-ZJgxGQ=/3614x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/9/P/8n7SnAQJ6zFmSAAaze3w/agif26112321404221.jpg"
+    },
+    {
+     "titulo": "O que Guanaes dizia sobre assumir um grande clube e o cenário que vai encontrar agora no São Paulo",
+     "fonte": "ge",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNT1U0RUs5TXY5cGl2a2xCcXNfT0pMX01tVlhOMFZhU2pWWHpKRXhYdm9uVnhndEhZYzN4Vmw2YjJDTUpYX0hTUFFmMDB3VnozNUlha1dHUzRxblVaV1Nfb3c4YlJEV0hfZzZONThkbUdia0NGWE9fSmJZMEJWYmsxN3h1N1k2aVl3ZFdHaUZmbk1LUjhONjR1QkNRZ0IwTjZkeHE2aFBVT0hjUmg3QUxvc2p1R0RmNWxybFFmcGF2LUYxcWQ4QmJDMDRfZXN2MUlMQnVwck9UQk5LRHZ4aURUczY3ZFJXRDhzRG9lU2ExdGx3aVU5ZGhCUVg0WEfSAYsCQVVfeXFMTmFweFZFcjVsVmEtQ18yc2hmZFJNajRlSlRFdEpFVW1TeWdMYnBySW5xRmltSkJ5Ui1oejJVNmwtNllzN1ZhTExtWXNrdWFmV0h2T09fT1hIVURkVlNoaEx5TDR3dmdYWVQxWkVFalV1bWQwR254aGtGWktsd1Z1eVV4d3B4djlmVDlNQnpmcUJvdXNOekdDQWt4Z212RmszWXdoNEl5MUl4UVJDRlp4RDJFMjl5Qm1ETmdHSFlyeDdidzR4d0ViWF82NEctTVBYa2tjNjhNVWZBWW9oa1dWWlpwR3IxSzdXUUozSDhlWVNXYTRpOFFZTkxsZ2RaakxTaEhKb2czbGFsQWtv?oc=5",
+     "data": "2026-12-18T07:00:47.000Z",
+     "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/18/o-que-guanaes-dizia-sobre-assumir-um-grande-clube-e-o-cenario-que-vai-encontrar-agora-no-sao-paulo.ghtml",
+     "imagem": "https://s2-ge.glbimg.com/ILjwjrr-acLfEz9WI6JXz8DBgrA=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/j/s/sYDwxuSIOLaAdYdJlmnA/2.png"
+    },
+    {
+     "titulo": "John Kennedy, Fábio e mais: veja jogadores que entrarão no último ano de contrato com o Fluminense",
+     "fonte": "ge",
+     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQLVBFaTNCMlRPU2d0VFQxNXNTYnhkVVZnRVpsNEE1bkpLZldqNEM3Y1JWREZBazBkUDJLTkhmOV82QTBBVk96dENtR19PXzQtTlk0bzVfSlFJTkRzVnRTcFVDY3ZBU3haR0d6RUpONFpYWHhLVjR6MVd2WVU0OGF0Q1h3Z2lGSEZxQUllaFhHNlZBaVdLclB6YWgxa2pBQWpCQ1VyY0tSVDF2MGNUNHZ6aWJQYjdWRUl5OUhPUWFOM3VpUDRQODlwaklaMkl2aW1MMGgzQ0FxZlluSmJrcnVZb2QwQ0ZaMFIzTHNlbFFrem9fRzJUbFdlc2tzb9IBigJBVV95cUxNdzBLelY1ZGhhbGh5ZTdpbVdBcnl0NGZyT0NsWHhHYkNNcHhKbGJqZXpIYXF3WVp5bVJmOUs0dFZFYkVfczB2Sm1FMkxzdHZxTTFUQ2otWWM5RHJ1SkRPRlF6ckRaT1lfOFZYV0VrTWdTb3J6anltYXlETm5fQkZxUlNjN0puMjdYcTg1bmxJUEFuaXNsbV9jMzJuTkdTRFFTTWo2NE5aekRBRnA0X0lKVjFuOTVQTUNJd2tYcTB1VlJuV2tVZlVhRmo0WUxDLVVxb01nRnhCTzhfOUVCdlRVYXRGR2ZvTEFzNjczaVJCeUpJLW1aM1FYajNmaHhER0RmUXhhWnkxZ0doZw?oc=5",
+     "data": "2026-12-18T07:00:46.000Z",
+     "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/18/john-kennedy-fabio-e-mais-veja-jogadores-que-entrarao-no-ultimo-ano-de-contrato-com-o-fluminense.ghtml",
+     "imagem": "https://s2-ge.glbimg.com/i2PUt5WvM5WuMnq9bI7LPijIjoE=/7617x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/Y/Vq3A3fRJSCuZ1ccOiTBw/10-3-.jpg"
+    },
+    {
+     "titulo": "Campeões juntos na base do Flamengo, Thiago Ennes ganha aval de Zé Ricardo no Santa Cruz",
+     "fonte": "ge",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUnhlUndlRy1yZWx5QWdEamkxa09WODFjdFRtY1JuaDJqYjNidGNsRlBRWUZNeVJ6TlN0VTRjT3ZEWFZocTYxWVozWHVTcmt3NGR1My1tZFNQcFdrMVhSZnVOTTZPRE02eEFQaVR3NDNpTVk1TzVjVjgxZzFrLVZhdVBhNGJUdkd4SzNCeGpxZTRHOFRaamRRSkRUNEZna2NJZnoyblFzRmg3ZEJDbUxyUVpSeXJNVXpLMkNRS1hibDR1bDVFZm9vT1hCYzZVekR0eF9WSTVDYkhIeF92ME5IM2FlRUpqeHQxY3VJSEpoUUt0YkHSAYICQVVfeXFMTm9rS05xQkJyaGpvY2FGbExTNkNLM29KcHBSczdqUmVPQzlTSXhxQlB3cGlCSlh3YkFLY1NfQTBMbXpwVDNwLUQ5d2x2OUt0ejBUdFJ0N1VpeFhOb0hULWZLWXpJdHRYbzY1ZUcwdElObU0wWFIwM2hMVkRNN1MzeUx0dDYtNjJUQ3pHal9WM1BqZE1vVGdJb0p3SFAzMEZyZ0h4LUFaT19YY2xHczNpaG5tSGZEY2daaVRNNjZmUGw5X1pBRjBYczJKVkkxZ2loQURJc0FRRFhTZDMtNi1QV1gyVUdhTHhxME5ybEJVRU1UblluaDI1eEl6cy1YNVlqMXVR?oc=5",
+     "data": "2026-12-18T07:00:45.000Z",
+     "url": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/18/campeoes-juntos-na-base-do-flamengo-thiago-ennes-ganha-aval-de-ze-ricardo-no-santa-cruz.ghtml",
+     "imagem": "https://s2-ge.glbimg.com/4htsrQhI-fkqPIuB_5SjVOEKOh4=/2643x0/filters:format(jpeg)/http://s.glbimg.com/es/ge/f/original/2016/11/14/20161114115620_131.jpg"
+    },
+    {
+     "titulo": "Há 21 anos, São Paulo era campeão mundial; relembre vitória sobre Liverpool",
+     "fonte": "CNN Brasil",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWDFOWTM2dXh1bmRVUlRtZjJmMUlJS0RBdFh6dXNrdENWeEZJTFhEb3MtSW5xMlZTeWNEek1wZXd5eERIZXRwZ1U2b21RdmcwQnFmUFZyOUQ5TWhiWlhHNW1NVlhDM1NkcGNjY1RXT3Fhei1ScWVUMWxBZ3oydERteFcxeTd4dW1lS2htWjgzUEgwZDFlVllZbFRMY3ZDRjZNeW1IejdmY2hlR1RROHhZaTR3bkZGeXNhSW8yeC00SFk1LVBhWjNJOUl3?oc=5",
+     "data": "2026-12-18T07:00:17.000Z",
+     "url": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/ha-21-anos-sao-paulo-era-campeao-mundial-relembre-vitoria-sobre-liverpool/",
+     "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/07/rogerio-ceni-sao-paulo-liverpool-mundial-2005-e1751735880962.jpg?w=1200&h=630&crop=1"
+    },
+    {
+     "titulo": "Multidão, emoção e sósia: na casa dos pais, Diego Lopes recebe o carinho após título no UFC; vídeo",
+     "fonte": "ge",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWTk5QzcydlFMX1FYMThxa3VIeDk5NzVFa2dTTWpGTXlFdk1vajJnSERtalhHUVNrNVFXVkNvSm5FQ3o3Y1lGQUpyN2ZBYzh0dUVOeHctaDVOa05tc0FHYk83eDRMNDRlZ3Z5RWRQNG96Y2NzdXRWQlFQNUduaUJWZ05zcDhsZjBSc3dDT21LXzVEOWY0NDVZczRuVGdqSGNkZ09jcTI1R3Z6SmhrdEQ4X2FDblI2eThjUWlPOHJ5TmpwblBOd01nV2FfR21CaG9UcUZTbmdFWl9YRUHSAeoBQVVfeXFMT191YkViVmJHdWs4SW5VTzJKeXhKYmw1MWF5ekFUcmxvY05WRG55VkRIc0JTUnB0OXZXMlJISmJtWXdyWHZVbzRBMW1CTWg1eUFESlBDaURIemdjYWJnUy1EMjdOX25FbWVfMXMza3VycGVqNzZ4VlBGUUtKUEZzbkJnaC1Wc2YwdHhTMW95TW1lUGJSTkpxeU5pcDZGSnBuZi1Na05TaFJyc0lycnVBLWJLaFd5NWc5NzV5ZUxiekQtYWZOYzY1TXp2R1NYaXVZWmdkal9DNUFENUU5ZWotZ0otc1Q4dml1eUlR?oc=5",
+     "data": "2026-12-18T03:06:43.000Z",
+     "url": "https://ge.globo.com/am/noticia/2026/12/18/multidao-emocao-e-sosia-na-casa-dos-pais-diego-lopes-recebe-o-carinho-apos-titulo-no-ufc-video.ghtml",
+     "imagem": "https://s2-ge.glbimg.com/EdgaNl_7jbxeG03cJcHwyhpzV5A=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/t/O/FYWOqESMmuecbWjTuzdg/vlcsnap-2026-12-17-22h51m09s788.png"
+    },
+    {
+     "titulo": "Briga generalizada no Paulista de Futsal",
+     "fonte": "ge",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRENCLWZscnU2X0VueGtLUE4wdVllU2RKdGpJVGFsWnFhWXR2TmRGYzRla2l1dW01NTNCd2dxM3piZ3pqUU9SdHhIcE80OE1feG5BNlFHbVhpVndydGk0aEF3MmFmWHhwTTVfblRWSzljUERKeG96MjBiNjVYQlNodVFtZ3RxUTBXWUHSAZgBQVVfeXFMUFRQODRJWWtMRkxZQklxYklQSWlhWXpvbF95U3R2T3lfVE1YcVVsZ2R1SmZzaTV1OXhfVXE4cnozclc2MEhmeVVhSFFpQnRnNXZ0RE5SUlpGWEpzQlM5UzRxUzRKYUNWOG9KbjBhUmhnTGplb09tcDdkUi1WMU9RdG9BLWRxZnRua1VBcDJMQmQzeXdzanBRVUU?oc=5",
+     "data": "2026-12-18T01:17:22.000Z",
+     "url": "https://ge.globo.com/video/briga-generalizada-no-paulista-de-futsal-15344417.ghtml",
+     "imagem": "https://s02.video.glbimg.com/x720/15344417.jpg"
+    },
     {
      "titulo": "São Paulo escolhe Rafael Guanaes para chefiar sua reestruturação tática",
      "fonte": "ge",
@@ -477,6 +533,14 @@
      "imagem": "https://i0.wp.com/saopaulo.blog/wp-content/uploads/2026/02/image-22.webp"
     },
     {
+     "titulo": "ABC lança planos de sócio-torcedor para 2027; veja preços e benefícios",
+     "fonte": "ge",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVWU5T052UDZ1TmhGdV9DVDJnWUtfRnlEemhWYkpHN0FNRGM5T0NRejQwNEFRMWlyMDBxZjlKUGxGZFNueExycnFTMHRkUmNKUVpHbXVUaVlRWHJ3Z1lEN3JmallTMExvUWk3aFpQNUFWcGZzU1BsRzhYdjBUV2lPMXIwSEFWaHJ0aGhUNEVSY3JiTVBLUzR1ZnVGSnBITGpCakNqQTVBU0VVd2VwcHp6QTZrdDBaOEgyTTVMVlJBOEIwQ2NjY3pqaHNkVDZ1MTdrZ0HSAeABQVVfeXFMTmxKN1dfYUdxR3dvWjAtaDFZSlg2cEdZWUhzdVVaa3VSQnRSbTZickpKU05kQTBwbXhwRGpvbEN6YWxnWVhEeEJ2Zk1UVVRYeERtNlBfZEZ1MmdteDM4NUVMMVV3eXZORmZ5WDlJb2dsSTl2c0pRck1hbzFNVDhMWlE2WjFvOVZLTUtRcGZ2aG5WVWE5UWt3Mm53VUdUdnp6RWhKM2h3SDNWeXUwcUgwUzZQSWN3d0loU1pSSVdXcGZRdi10X1RBRE1udmlkMXFnekViTFVGbjd4aFVaQ25seDc?oc=5",
+     "data": "2026-12-17T23:09:00.000Z",
+     "url": "https://ge.globo.com/rn/futebol/times/abc/noticia/2026/12/17/abc-lanca-planos-de-socio-torcedor-para-2027-veja-precos-e-beneficios.ghtml",
+     "imagem": "https://s2-ge.glbimg.com/P8rWmfTEL3tzMjAKmJBQ1ETeRBQ=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/V/i/Q8eCB8SaumbtAY4Uni6g/arena-abc-x-luverdense-01.jpeg"
+    },
+    {
      "titulo": "Fortaleza espera resposta de Vojvoda, busca executivos e corre para resolver transfer bans",
      "fonte": "ge",
      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcVFDWGZWT3FNWVJZbG0xMlFBekNjcDVnLUxtakl6TjBMYXdHM3lGV3BkZmNSRElnZGN6aFV0QjcwVVNCNEJPUXVFTnpwT01ScWlhYUlXekN5YWhZUzVlVXBMVDRsamZNWHo4ekk4MEo2VTVLZ085ZEJJVURnaExBOVVGcWlyVXc3S2VBV19lbU10a1JzLS1LOGY0QkNKeWRTcTI0N1pfTlA1emtlNTdlTFN6QkhJTUpadU5TVVhKcHVOUjVnWEg5QTR2VUJYN091a3h1RFdMNms2ZUpyMEhtOEZEdVNNSWlGUmF3aXpGWjJDeHhL0gGDAkFVX3lxTE9UTmJ5MFdzc3N3V0lrMkJkY2ZubTRVZmFEdmZETnFjSDBhVkZRSkZPT1hyRW5jQm1sWGRmZzBaWXVvdTBuOXB5Z2Exa1NSWFladkFVZmpsVTYzVmpJYnhoaG1BUG0zb2lLQ3hZNFNnT3lxaHBVQWx4RUkwemFRTkgxTnVNeENmRnNZcE0wMlZjdTIwVVgwd253NS1WWXN2MVkwbTlIV0tDWW5RUWI5VUFLODRsUWZKN2ladjNjLVFVeGE0c3BKTmNjR0gyX3lERHdhTkRDZnlNdm14R0FCblpTVXpmdDlIM29PRXptTmVOR2xvRzVkcmxWRmRCVWxJMkR3aGM?oc=5",
@@ -499,155 +563,20 @@
      "data": "2026-12-17T22:51:00.000Z",
      "url": "https://nacaotricolor.com/noticias-do-sao-paulo/sao-paulo-e-tem-tres/",
      "imagem": "https://nacaotricolor.com/wp-content/uploads/2026/12/mpg-8.avif"
-    },
-    {
-     "titulo": "Circuito Cearense de surfe consagra campeão profissional mais jovem da história da modalidade no país",
-     "fonte": "ge",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSjlDb3VWN2hPWlhnR29qNnFLcFVrRUZKbVo0Nk9JUF9tT2M0T0FUSTc1QW53MmZ6TFVQWmtxQUc0OUNhTElVaDVaWTE0bUU1b1FuR2pmaXVTRm1HVVduRFhaTFl5UVN3bHdycDJLUU8tYW9Ua280dFpYZDlsNFl6SEhqN3NncGlTY2NlYzVtTDhsbDZNSEZMcUoySWN3Y3VWeU01ZzQ3OGFSbEF6TVR2bE9CMGRUdTU0SzA0Z3V5Z2d5dVdiNjV2aWxHY3dwR2lUVlhv0gHiAUFVX3lxTFBjMThfcEY5Q29YSk1IT0FndHRMVUp2YUZZamFLZjJ4Z1huZnlBOTg1a2ZtWF84b0pKNTNiREJtdl8wQ3k5VC16bjgyZTRvVjhITmdUZTllc1NLTFFOSzFLNmhTRWQwZV9Id1pRcWpselpEQWJvTHJVeUVJM1U2UG4tMGU5T3NlNmo2Zi1TUHdHcjVlNFFDeVVXMGtMY1pDc3ZjVExWMU5jeWZVZkdVVm1SNFBoMDBrczJfRlBQWGF2U2xrR2pCN21mWjZSYUpqOW5peFhhRkl4R0dvYmdoQy15YVE?oc=5",
-     "data": "2026-12-17T22:05:25.000Z",
-     "url": "https://ge.globo.com/ce/noticia/2026/12/17/circuito-cearense-consagra-campeao-profissional-mais-jovem-da-historia-do-surfe-nacional.ghtml",
-     "imagem": "https://s2-ge.glbimg.com/kV0O5BMBkprEM2BxOFU_t5GDygo=/3744x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/O/xnfqGNRuKrY6ASA0sYWw/nicolas-silva-ponte-surf-final-heat-dia-04-foto-limagenspro-28.jpeg"
-    },
-    {
-     "titulo": "Jovens do interior do Acre recebem homenagens após conquistas históricas no esporte de base",
-     "fonte": "ge",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaW9jelNiRFNidV9aZnc2by01cnRVLTRRZXFzMHY5YThtZ0U2eGZqM0VQQ1BmUXN5TlJfbUEwODdyMlVDX2NZLXE2a1lpUEVZZWFwMTdDdm45R3VQWWFDLU5pWHVUUFlDbEZVaC1kZ05SM1JBZWN5SFc1S0NZTGZPWERIUnQ3OHZyazRsU1ROcV9hUjIzT3ItRzItYXAxYVl6bkZDWjZ3dHVPOUdPc094RndYSzdaYkVKX3NDOTFOWGVfa3pId2lBN0RGV3FJSHFnX0NVVmZ3aW55Y1AxbmVXcFUxSnTSAfMBQVVfeXFMTjJBYUN6QUViUFVXT2hlNkFWSEZIb2NDRkhHN0U2bl9KbTctdTZpaTAxZDFabmtRR1U2RzRlc1haM05Ya29YbzNOV1BRU3VoZTdncHBKUkhBbXBoc01IWkJmRzhMN2hZTXl4S3I2V1FUMmJzYUJmMVFPVkZMQ2xNNTVzNHQwQ2ZiY2owQ1FzMUFnZUpFVU96UzRzUXZSTGlMdFJYb2VXb1VfUHFkaTF0UUwwWG5ObHloSk9GZjJYczNUa3FnRDZ5TGdJWDZ2aDZLX3o3WWtLWm5ta0xfb1R6bHlRd2owMXJjbmVLMVZvRWdjZUIw?oc=5",
-     "data": "2026-12-17T22:05:01.000Z",
-     "url": "https://ge.globo.com/ac/atletismo/noticia/2026/12/17/jovens-do-interior-do-acre-recebem-homenagens-apos-conquistas-historicas-no-esporte-de-base.ghtml",
-     "imagem": "https://s2-ge.glbimg.com/zy908UpnlohqQZe1LlomWmi7BL0=/5184x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/R/j/UfhM0oRquxR7xNjlWdKw/img-9048.jpg"
-    },
-    {
-     "titulo": "São Paulo consulta zagueiro campeão da Série B para 2027",
-     "fonte": "Nação Tricolor",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LRk9EZURBdDhEMTFXd3FReVJTUjRRQnMxUHgzNGpqS1J5Um9PamxmSmlOR0gyYl9hM2F5cWpBcER6UnJnd0ZXSktkX3pJSDRvSll4cTd2X1NSOFNCS0FuQTZvczAxbXpwUUVkeHFLYl81bjhDQVR3cw?oc=5",
-     "data": "2026-12-17T21:52:00.000Z",
-     "url": "https://nacaotricolor.com/noticias-do-sao-paulo/sao-paulo-consulta-b/",
-     "imagem": "https://nacaotricolor.com/wp-content/uploads/2026/11/287146-532e4aae.webp"
-    },
-    {
-     "titulo": "Grêmio abre conversas para tentar retorno de Everton Cebolinha",
-     "fonte": "ge",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeU9YNktPODVPQzJMZWt6VjM1eWRTRlJrZW40ZlBFbG5Yb1dYeFBpQUx5TWU4VHZseWVDZVRDbFpGZ2tIQW56aDVUTGhmR2JQcTEway1TRmJ2WXEwTWswd2V5M2w4T0c2dDJiV2RJQktKbE9nam4yclctZ0hCREFQSkxSVjFYY2lZaXBVU0ZVLWx1SjBZbHk3WlpReVBBbnI4RGZLMTNyMFQ2Z2lpcGp2aEZnODJINHdvWHdBVWlKRmFfc1JNZHFxRENJMVLSAdsBQVVfeXFMTTV5SFB1bkdrLVBmcU1YMmVGLVRoalc1ZXFuLUc0RkpxUTgwXy0yanNEdVlhaFI1ekc3UkExVS1uN0NwSVV5b2RUWndhUEVxQzJNR0x0X1lqT3doZ0NCbm41VGpKOFh6czFDYmZtc0I4ZnRCS3hmenZLUTBLTWVuUGVuWEpVNjM2Wk5idUhQaTlxdkxtWVJhWk1PSmFZbnNrTVFubW44ZWx5MWRBNDVPN3lNMkE0NXJJRDZLMlphN0c0d3AwYnVLc3duR0VLbV9jSmYyQWR6Qk5rOVRV?oc=5",
-     "data": "2026-12-17T21:36:42.000Z",
-     "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/17/gremio-abre-conversas-para-tentar-retorno-de-everton-cebolinha.ghtml",
-     "imagem": "https://s2-ge.glbimg.com/8rtb9m5WygP3DUTAlGac_5OrqZA=/3543x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/L/tU1rp1Rea98tQr5M8DQg/agif26091220024543.jpg"
-    },
-    {
-     "titulo": "Ex-Inter de Milão e Seleção, Zé Maria divulga vídeo se oferecendo trabalhos como treinador",
-     "fonte": "ge",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRjgwOTdvRGtqVk4wS0VwaUdQU2UzUkZVdnE1Y2NKTWhaeHFSU0JxdWdLeXFUTGJwMVFFckozdEdzblpYRE00TklZc1djOTBQSmhBYWc0MC0zSXNsN2xYa3o1dllwNHgxSG9KZm9VVHRCeWY0ZWUxTE9QaDRTX0h0M0U4Y1JSYVlMeXpQdEVuWHBDSjhUUDd6ZkNvRVVKZnhGS1ZucVNBU3pMamJoRy1aN05PZldtV3hMdU8yQlRrczNsYjZrV1J4dUduYXNrZmw5QnAyQVByONIB5gFBVV95cUxPTE5HT29nbU5wWDZZbWdfdzE1TTdNUDJ1ZXphYlBvOFA5Q0ZHWVZJSGdhMDZ6d0lScFFKNjVTNC1GLUFfd3Yta1V5elpaUFUyQ2kyOWhDaWFvakRZSzNURjhDSjg2aDAzRUlySnFiYWFUV1Riem9ZYm9tMzRYelZIbXFwVTBaMlhET1pBRlRUUWplVTVUWU13X1V4VGd1VDFPTW5adS04czhPQ0xid0tPTDVTTWVOMUE3U1VvYW8xMlpsTjNOVU1jRzhOTFJ3VC1peG8tTE9PV0dORU9aU0lNR0JVZnpxUQ?oc=5",
-     "data": "2026-12-17T21:26:07.000Z",
-     "url": "https://ge.globo.com/pi/piaui/video/ex-inter-de-milao-e-selecao-ze-maria-divulga-video-se-oferecendo-trabalhos-como-treinador-15343765.ghtml",
-     "imagem": "https://s02.video.glbimg.com/x720/15343765.jpg"
-    },
-    {
-     "titulo": "Natan elogia estrutura e justifica escolha pelo Paysandu: “Maior clube da minha carreira”",
-     "fonte": "ge",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYUNidFY4SlZEZVJIWFV4a3pqdXRVTzNDVU05SVN5VVBXLU9jdFluRHR6ZkVCdHVDSWd3NUFfZUlOU1R3TlU1TEtPb3pMWnN5cEdiTV8ydE9nVmx5cF80U0o0dXlsVFd0LUo4a1huMFE2ZW5ieEZwcmUzVExuZnJVR0QwUkN0a1BjeUF6OFBkWW1fUzlwc3plN2xyNHN1VGREenBtQzkwbXQzS0ZfangwdWRQLVh6SjFzXzFWSGRBLXVwY01lNFRfVnZvNjIzSFF4UTQ3Nld0WG56aTRsVHpTbUtyc0Y0Y0xwUHItcXEyd9IB_gFBVV95cUxQODVIM3FDWDY4Um9GaFdhdE1YcVUtRERkOEo3S0MweHdZdlV5blJfYnpLSmR1LUJuLTBBemkyQ3VoSGI5YXZDYXBGSExGQ2JOeWlJeTNYS0ZVdXg2eDBmZmtNTzdsSnVPOHRnR093aU9zcURqX3ZjNllwY2FWelBrVnJoUUpzalBtZVlPMHAyT21Uenc3cFpfQ3ZJdVFvTGdJNmloV3A1OUl5bjF6c3lCM212dnlLejU2NGQ3cmRiZXpTWURpVnVkN192Qmd1NTdlaFJPa2lXTkk1YkpBUW5yNUdWVFdVSE9KVFB5SjVzQ2NPN0lJeWJjUDE3YkVCZw?oc=5",
-     "data": "2026-12-17T21:02:36.000Z",
-     "url": "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/17/natan-elogia-estrutura-e-justifica-escolha-pelo-paysandu-maior-clube-da-minha-carreira.ghtml",
-     "imagem": "https://s2-ge.glbimg.com/AIxRHkvHr5BtJakRnCYmUYQ62_M=/2047x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/v/8/0mfJVBTpeATpB5kitV2A/55698049414-133a0057bb-k.jpg"
-    },
-    {
-     "titulo": "São Paulo tem retorno confirmado de velho conhecido para a temporada de 2027",
-     "fonte": "Nação Tricolor",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jNGN2RzdHbFlOVGFPTEtBeExhVGFGYWJzbHJ2OWFSLWowVFlEVEpKMVk5UWdjNV81a2pHZi00clBiaHV4UUZsR1cxR1B6MHRCdkpFX05LMzhVbjd6S0F0Rm54cEZSVUJ1ai1HZ3Z6bVEzaHc?oc=5",
-     "data": "2026-12-17T20:53:00.000Z",
-     "url": "https://nacaotricolor.com/noticias-do-sao-paulo/sao-paulo-tem-de/",
-     "imagem": "https://nacaotricolor.com/wp-content/uploads/2023/04/SP-4.webp"
-    },
-    {
-     "titulo": "Em fim de contrato, Samuel Granada se despede do Fluminense",
-     "fonte": "ge",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRjlYTEg2d0tMUEVVcUFtWGhKT3ZBdUExTllOc0FPeVVGWm1Ta2lUNmM1ajhENTd0eUtrVFh2Y3d2TEZHR1J3Rnp5bmdiYkJwVWNNYmVWTFBlOEpDVXY2STBWbWlHdmJiSUN4UGpWX0FSQWl4QUw3TVBjS3hmMHZIUUhzM1pDbG9ZeUNlQ3VjVlZwa1lXY3d6cVl5WHUtTGd4NXNoc3FtWEptdjZndWJKRi1TSHhXMG5YSWF2bjZSV2hGWWlSck1OLdIB1wFBVV95cUxPX09lMjdyQ3VHN21nWHNnTm02MU5mX0hJd09WbXhhblhPNG5Rc3lVV3JFTHJTM2EwVm9wMVpUdFY5SnVrT0JRZnJrM3JPWGZ6a3p6SmRHbUpGdjdySDg0ZklhZWdLODNCVHR4RTdaWHpxbjR0QnNKSXNqVmFHNzVCSlVLMklJa1hvcl9JRW5WQXlwdXR3SWlFcTdSdFQ4dTYxNmZ4MW54UnRCbkhja0YwU2x4Tml3X2dXZ3dBaGhDREJ5ZEFqeFRwU0c5NDRaSU81TGRMRHM5bw?oc=5",
-     "data": "2026-12-17T20:39:22.000Z",
-     "url": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/17/em-fim-de-contrato-samuel-granada-se-despede-do-fluminense.ghtml",
-     "imagem": "https://s2-ge.glbimg.com/rmnUlaWnyl5VevV--X6cKYE2pu8=/2048x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2020/R/y/e0Sf2aSfWJlh4zMtL3cA/50482664657-eebcc668a9-k.jpg"
     }
    ],
    "instagramGoogle": [
     {
-     "titulo": "É ISSO, O PRIMEIRO E MAIS IMPORTANTE PASSO PRA COMEÇAR A COLOCAR A CASA EM ORDEM. Os presidentes de clube sempre fazem isso, distribui cargos de diretoria do clube a seus conselheiros amiguinhos aliados. E esse é um dos fatores que",
+     "titulo": "TRÊS MADE IN COTIA NA SELEÇÃO BRASILEIRA! 🇧🇷🇾🇪 O São Paulo terá três representantes no Sul-Americano Sub-20 de 2027! O técnico Paulo Victor divulgou nesta quinta-feira (17) a lista de convocados para a competição, que será disputada na Colô",
      "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4taHROUDF2Q3pTLXlCaEhibmMyV2hvQ0JvVndFRXIxXzBaNnZFMG9aMnRucXFZMy1sVEVDNUZkUWlxTmRzRXE2ZkxfWEtmd2swY3c?oc=5",
-     "data": "2026-12-18T02:38:31.000Z",
-     "url": "https://www.instagram.com/p/DhEsuZ1RvVC/",
-     "imagem": null
-    },
-    {
-     "titulo": "Ta cansando essa choradeira 😂 #saopaulofc #palmeiras #corinthians #flamengo #santos",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFMXhEcFczbjV2b3luc3hhRmlReUpGQXRYWE43Wm16Slp4TjNTZDJuSmZYZ0ZEeEt5b20tZnFYbXJ4RWZqRTZjM2k5RGlWeldPWWhjSWx3?oc=5",
-     "data": "2026-12-18T01:57:06.000Z",
-     "url": "https://www.instagram.com/reel/DhEn3S7RJuS/",
-     "imagem": null
-    },
-    {
-     "titulo": "Pedro Ferreira, nosso cliente de consultoria tática individual, foi convocado e representará a Seleção Brasileira sub-20 no campeonato sul-americano da categoria. Parabéns ao atleta! Seguimos juntos por mais, @phferreira_10! 🔭",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Dc2x0S3h5dVZvVjFoRkkwRnV3am5ROU5uQnozZlBPRFI1ZXNNZFZIRlgwMGpQaGp3MFZtRFp5WXRRejVzWlVDM2pfb2w5eTduR1E?oc=5",
-     "data": "2026-12-17T23:52:47.000Z",
-     "url": "https://www.instagram.com/p/DhEZtQ5RhiO/",
-     "imagem": null
-    },
-    {
-     "titulo": "🗳 A diretoria eleita do São Paulo Futebol Clube, liderada pelo presidente eleito Marcelo Portugal Gouvêa, lançou um portal para dar transparência ao processo de transição entre as administrações. A plataforma reúne, inicialmente, informações sobre as fren",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4M0EzMkRvUFJjMl9BQU50VWhRMWlxWE9JZnNpRU9PM0pqS2NhYVljT21FaTZ1YXlxaEtGT0J3QWRVTGE0cFM5Q1AteXNiNFRqV3c?oc=5",
-     "data": "2026-12-17T23:39:08.000Z",
-     "url": "https://www.instagram.com/p/DhD0ZPFjvT_/",
-     "imagem": null
-    },
-    {
-     "titulo": "Um pouco da minha experiência na SAO STORE! 🔥 Uma loja que reúne qualidade, estilo e muita personalidade. Curti demais conhecer o espaço, conferir os produtos e ver de perto o trabalho da galera. Vale muito a pena conhecer! Obrigado à equipe da SA",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iNzQxQVVwZTVJRnZTVTE4T250eTF4OTJvTHhCaVRIcGxlMUNtT1pId0VISFB6cE9PeVZFb0g0WjN5dWlNeWQwbFk3NVhVUzJzdWc?oc=5",
-     "data": "2026-12-17T23:24:19.000Z",
-     "url": "https://www.instagram.com/p/DhEWgY1lL3K/",
-     "imagem": null
-    },
-    {
-     "titulo": "Olho no lance, éééé…\" @silvioluizbarbas 🎙🙌🏽⚽️ São Paulo 4 x 1 Barcelona final do Troféu Teresa Herrera em 1992. 🎬 Reprodução/Bandeirantes 📲 @lendariosdotricolor",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LVkxxcmFqbmp5NHpzcUdmX3VhdFM0WmhLVW85VS1jaGRnYnJ5T0hUeXZmNFdBaGctS3N3aURvNnpIZ2MzUXAwR2FCVml2aVY0T3NlZnJB?oc=5",
-     "data": "2026-12-17T23:17:20.000Z",
-     "url": "https://www.instagram.com/reel/DhEVrJ2zdpi/",
-     "imagem": null
-    },
-    {
-     "titulo": "Simplesmente ALOÍSIO, DENILSON, DAGOBERTO… 🤯 Um duelo recheado de craques, técnica e muita qualidade dentro de campo! De um lado, Lugano, Cicinho, Josué, Denílson e Dagoberto. Do outro, Deco, Edmílson, Belletti, Saviola e Sorín. E quem levo",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xZHRvZkJxSHlyRmpzNHo4MWY1anpQczd1QVZuUWEwcnJSS05rdUFET1QyRC1HelNyWkZocXpoNEtFb0RwMF90WGRLX2V1em1NZGhPcE9n?oc=5",
-     "data": "2026-12-17T23:12:59.000Z",
-     "url": "https://www.instagram.com/reel/DhEU8aOBHqs/",
-     "imagem": null
-    },
-    {
-     "titulo": "Super São Paulo #saopaulofc #spfc #futebol2027",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XWHktUXBoTkhxNWtDNy1nN0l3WFg3dEJ4NXBQOUJuVDlWNTNtX0lkNGszWTNBcV81a0lsTjcxT2NOdnBHOVZ5NF9pdXN0NjlDSFBQR2hn?oc=5",
-     "data": "2026-12-17T23:10:06.000Z",
-     "url": "https://www.instagram.com/reel/DhDCoX_Pk_5/",
-     "imagem": null
-    },
-    {
-     "titulo": "ISSO É TROCO DO PÃO PRA NOIS😂😂😂😂 #corinthians #palmeiras #saopaulofc #flamengo #futebol",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1maGw3WGhMM29Md2dtVFZGNzByZEhGVGhheDN2S1M2RDBIa2JnbzhLUl90Sm1ZblIxbE5vT1NnRWp2VE9RZFFtdjNMTnZjZ0IwZjZPQVg5S21teVRranc?oc=5",
-     "data": "2026-12-17T22:48:50.000Z",
-     "url": "https://www.instagram.com/reel6/reel/DhESPLsyhSp/",
-     "imagem": null
-    },
-    {
-     "titulo": "soberanos",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBILUJUUDFZZjVrdjA5a3BXUUlNalpIZDZwXzRZRXd0ZUFhSXgydjQtSEN0Qlhta1d3aDZmQldyWjVPTDgteElfbUoxbkJ2OFpzSmc?oc=5",
-     "data": "2026-12-17T22:44:27.000Z",
-     "url": "https://www.instagram.com/p/DhER8DuyPH1/",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QZlBaNXJsbDU4akEwc3hJNkQwSklOZXlIcGV2amR0SERxRXFCellLNTh3QV9zb0cxc2pEcW1KMjl6WGRkbGJSMFZZTnpTZDJNS0E?oc=5",
+     "data": "2026-12-17T20:19:48.000Z",
+     "url": "https://www.instagram.com/p/DhEBYJjFwTb/",
      "imagem": null
     }
    ],
-   "noticiasStatus": "ok"
+   "noticiasStatus": "ok",
+   "noticiasErro": "HTTP 429"
   },
   {
    "nome": "Santos",
@@ -660,6 +589,30 @@
     "posts": []
    },
    "noticias": [
+    {
+     "titulo": "Entenda por que o Santos trata a renovação de Cebolinha como batalha vencida nos bastidores",
+     "fonte": "ge",
+     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNU0xjM1VLZVctd19OR05PdzVVZUgtemRLWl95RVQ3Q1I4UzdwcTZNYTB5ZV9mX1BuMEk3YUVBZmFZTi0wTlUtOWZoVEhLMkJwZXhKN1o2Skc0SklNLTNBdkloNWVOZUs2SEhRMUZ4dHA2bGtCNTRNakN2ajNidXVIS1FPa1Rqa0dtakVKYUJ2MlBNR3JNbzJWd0FYTTNvUXR0eVdRQXg1Z3dySGZEWElBdi1MVzhPTlVUTjNUQk80U0U1X3pwY3dSd0NGbDBsMHFPYS1IeFIxd1l1Q21GZVpWZURYeXFpNmNMNjVYZWR4MWxTcC1qOUNScHhlZWprQkNJandEVnBMNUTSAZcCQVVfeXFMT2FJQkZMcnJhTVE2aktuUXVaN0E3N1dQWGZaY0Q0ZG9BUjM2SnlGbFNDTGpRMUdWVHlPTThQcGtQZzgyb081Rks0QjM1b08zelhoUXlRT0J5Q3JkbFl3d253S2ZKdlRwM3NIdndGeFpHN2VLZkFVVmEzdGUwOW96Vy1zdm9jaVphY3Y4X2U0cE1iQjdMODYzYV9Dazl3cFNHNVFLSnZ0MDZTdUttTV9FOGI3TjRlRlltay1FbXpBd3lZVUEtZHBQYjNfS2kxa283Z05Idmx5ZDRQb0tnREZLdHpVMGVaRDZGQ2pCNmZWQjhRbFd2UWhsRnUxVUlnc0FDOUJCMXR0NS1MTzFKR0pXekJDaHN2NlU4?oc=5",
+     "data": "2026-12-18T07:00:32.000Z",
+     "url": null,
+     "imagem": null
+    },
+    {
+     "titulo": "Filho de Jairzinho e reprovado por Tite: conheça Jair Ventura, novo técnico do Inter",
+     "fonte": "ge",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTXVoMHVLM1VpdkpiV0ZYUXZvTU9UX0ZrTE9fQ2VJOHl6Z1F1a01Mb0I0YmppVzI2VTNIMEN5czRxaS1aWTdENllSZlhfV2tBTGN0QTJ5b2w4UXpaWkd2dHpoMWN4ZFpnMHliMF95ZE9pNHNXR2RMZTBRSEl3a2pnX1NCWDhHc0lHSy0tSnVxcUs1WVdqaTU1NkJmWlBYMjg1cHp2bkJXbVdHSWsxVElPaFE4SFZGWFJLczZPRFBfaWt1aWgtMzloX0VjeDAydmhBTzN3TzBLWnV4VWxKd0dkdE1LR1NRZ00zSVFKWmNOMHfSAf8BQVVfeXFMTWRjLS1iWm5zcmVVdzE4QUI4aVFDd29oU3VZaXhOZmJGN1l6eGpIRmdrUkZSemUxMXNEZkF5LUF1aFR3bzVGVzF2ZHpfcFRxZ1NaamI3a3lERUdLVl9HelVGQzB0ZnYzVnl2RkNlZVJvT3NOT0FPY0ppTlJyVndWcHhsbzRSVHpseGxJTWI0b2NmaUJFSXk0Z21vZ21oSjZvTm1aSDBfVVM3QU05WUxWNHF5cE1GMXZJellaVlN1d0NsMkdZMGNRUHFxYnJyNnVTUFMyRHdFcVNUNEh3TWJaNWhVcnNCWWk2OWJRN1hIUDloWDFmZVBndVVSZ3MzUFNj?oc=5",
+     "data": "2026-12-18T07:00:32.000Z",
+     "url": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/18/filho-de-jairzinho-e-reprovado-por-tite-conheca-jair-ventura-novo-tecnico-do-inter.ghtml",
+     "imagem": "https://s2-ge.glbimg.com/mhxSVQyk0WJGmS4JJ-WwPo3xOOI=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/X/Z8KqAeRE6QmGFKhiWyqw/chegada-jair-ventura-ge-1612-frame-284810.png"
+    },
+    {
+     "titulo": "Carrasco do Palmeiras esteve muito próximo do Santos",
+     "fonte": "Terra",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUUpvRG9VSnpxZHNITUQ0RDJFQXFwQno2RTIwS0l1U3E3a0FHeC1NWXRwNTBfTlpFbVRRQkY5V0Qzdm9PbWd2cDhvVTlfX1NPUzJVbTZRM1YzcTVTeTl4bVcwY3lQZEZIN2plSHBWaTUySGNqb2liclpHTkF1NG1PU05Na3VwMkluR1k0MVZZc0VHOXN4NTQ3MG9IOXVyWEluNEhlczVVVXFBdURYLVBNMEtNWFhDYThTWEFndmxhQ2wtcFowaG11NW5hZ093NFc1aWVRek13?oc=5",
+     "data": "2026-12-18T02:41:00.000Z",
+     "url": "https://www.terra.com.br/esportes/santos/carrasco-do-palmeiras-esteve-muito-proximo-do-santos,779db1b4eb4e0d3943616a87fad29e3ambbdhg9p.html",
+     "imagem": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/18/1834120405-1b1f7577-449b-404d-acc0-f0f963d19766.jpg"
+    },
     {
      "titulo": "Santos anuncia renovação de Everton Cebolinha; saiba detalhes",
      "fonte": "CNN Brasil",
@@ -725,77 +678,85 @@
      "imagem": "https://media.vtvnews.com.br/wp-content/uploads/2026/12/17182118/Everton-Cebolinha-Gabriel-Barbosa-e-Neymar.jpg"
     },
     {
+     "titulo": "Últimos vídeos do Botafogo",
+     "fonte": "ge",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOazY3S3JvX1RxQlo3b3MxWGtZRlZCVkNFTXI2b3hPWnVrbnVuSUtuRHNGcEVXQUl0NVJaQTBDaWZnZFJIWlBOS21vUUs2Z1VobEtIRzZRVEdFdWw3U1ZoRDVMVWhVaVd6M0hrY2pXejlieEpyZzgxZjlrV3I4NDIxZ1pDOVBYS05zLXZUZFB3?oc=5",
+     "data": "2026-12-17T22:13:00.000Z",
+     "url": "https://ge.globo.com/futebol/times/botafogo/playlist/ultimos-videos-do-botafogo.ghtml",
+     "imagem": null
+    },
+    {
+     "titulo": "Melhores momentos do futebol | futebol | ge",
+     "fonte": "ge",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2UG5jTUgtNUszTHNzZG0wOVJTV0dvcDVXeDVOei1PeXpZMFB2VnJwVkprNVZGMkdLVlpNNmNkTVgxb0ZzeU40dmhQRnVrSVgyUm5xVHJUUENKV2ljdmE2cmg1ZGx5TF9aN0hucmRCNUREaFRFaVZlZ3hOU2E?oc=5",
+     "data": "2026-12-17T22:13:00.000Z",
+     "url": "https://ge.globo.com/futebol/playlist/melhores-momentos-do-futebol.ghtml",
+     "imagem": null
+    },
+    {
+     "titulo": "Vídeos de melhores momentos do Corinthians",
+     "fonte": "ge",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTUQyU2ZHbFlUQmRRdDJDQmo4UFlwS2lieS1Fdmd1S2hkTTRFcWd5dE5BeUlVVU1tS044YXJDd1luU1ZPRWVNMDhqU240SkZLU0cxYjhfUDJwUThFSUN3TEF5eWx4THhFMlo2SWdwMkc4Yi16TVE0TUFxeVdWckt5T2xrMm9hTkFJdXM3RER1c25ITDZUYWxBbGhoWUdxdmlfNFhrQVU0RQ?oc=5",
+     "data": "2026-12-17T22:13:00.000Z",
+     "url": "https://ge.globo.com/futebol/times/corinthians/playlist/videos-de-melhores-momentos-do-corinthians.ghtml",
+     "imagem": null
+    },
+    {
      "titulo": "Santos x São Paulo em SJC? Martins Pereira na disputa para receber o Peixe!",
      "fonte": "Life Informa",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ3NSekVTejZlV3l4UGhtekx4YUV5T0RDNm1HZnpnUWVKN1dzMlZGTjM1T2Jpd1dGODdHT3BoSTN1NUFVdjk4Z3NBMXlRbG1xaGVIX3RMSDA5XzJfVW5rYURtSWFSZFhadkpqLXROV0hhdDNBLThHWkoxa0FLWnZtSWVWa2ZsejN2MTVhV0dpVXhxdFNrNVpDaklPWUZrcTVXUHVzbmlnTEY2MFAwM2J3ckJ3WQ?oc=5",
      "data": "2026-12-17T22:07:14.000Z",
      "url": "https://informa.life/santos-x-sao-paulo-em-sao-jose-martins-pereira-na-disputa-para-receber-o-peixe-no-paulistao/",
      "imagem": "https://informa.life/wp-content/uploads/2026/12/santos.png"
-    },
-    {
-     "titulo": "Monaco goleia Lincoln Red e avança em primeiro na Liga Conferência",
-     "fonte": "ge",
-     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObm1BVkZOenk5cE8ybkFqdFJsazFoOENyZlV5R2ZtUDNRWlV1ZWg1ZnNqTjhiR1I1RkZZa0p5NE9fU0h5RUlBLW9TcnB3clAxQ0F5VDNaZEJFZUQtYTFndWZ0dWNPREZQZEJsbkZRVnNjdldyamI2SjU2N2Y5dXdPVklaRDcwS0ZmY09MUDRaTGN0eVBFNWJsZ01Fbk1sQ3VicmVDbmkzV2w4VXp6amNzREtxOU8yWTA5Q09uY09HWjZLRDdXNlVwa3YwSlRab2IwY3lKUVMyb1Z5XzE4ekU5T242YV96NV9veHBZYWhZZWrSAf8BQVVfeXFMTVBESDd6TzRSZnd1OFgyT3V4UGpNN19TNHRvNmFFNEc5aWxHUWJQQUV0TURPLTQteTkzU0g3bUJ0aUNMNlpDeGswcnBmMmxPcUFrU3RxcEZxbDh5Qi1pUVNsMHhCdWZFdGtfN01lNW93TFBidUFhcWdXcFdyVWd1d3FJbEEzZzYwS2daa3VZU2x6MUp2VFIwSVJSVnJnXzd5akZfd3ZEdVJnOTExczNUR0VwZXVGX294T3Q0d2wzVGhGWWtkQXdGaVdkMWR2cm56MDhVdWV4X2Z3U1Q4TGZodHZ3ZkRKWW13dUNNRG5NT3VxVE1hOS1aTHI0WU5HUy1z?oc=5",
-     "data": "2026-12-17T21:59:54.000Z",
-     "url": "https://ge.globo.com/futebol/futebol-internacional/liga-conferencia/noticia/2026/12/17/monaco-goleia-lincoln-red-e-avanca-em-primeiro-na-liga-conferencia.ghtml",
-     "imagem": "https://s2-ge.glbimg.com/N9hvj8sTM_X17MSdcXaKrzPR8lY=/5693x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/M/U/RPL5B5T2Cj0RfxuA9MIg/2026-12-17t214722z-661171061-up1emch1oiwzr-rtrmadp-3-soccer-conference-asm-rdi.jpg"
-    },
-    {
-     "titulo": "\"Santos está pronto para a Libertadores\", diz Willian Arão",
-     "fonte": "ge",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZEpxMkJOV3AtTkcxQk1jUkRUOVc5bElpS2RKU0pvNXlJNFlhdURqUFNjM1F0bFFFMm0wMnN2QmhhakRMMWEtMjRNazF4ZVJqRkxyMEZkRjh4MWQwdlV2RGotX2JCbldoUnBCZnk5cWxlMTdBYzkwUm9va0VTdWp1NWZPdFVxa0xEZFpaOTYxMGVVSWcxWnRhSnJ4TVNKQdIBrAFBVV95cUxPUjkzYl9JUWYwc0JuVDFYVU0xS2RNWUVuZWk2RGxoT2t5U2JZZldISEVVa000ckhCYmVqaXd4NnoteTkydlIxSHRJV2NDMGxmS3pfcTNRUlJrQjVMMWhLYnUzbDRRRlpWdmQ3SVAwX00yNjZjUWVnRHlDaXZ2bGV1cmVKMEtTN1Vib3NKbmdxcUVXOVF2QWU4X3NpajR2VXFrN3NOcUpYWURLNXEz?oc=5",
-     "data": "2026-12-17T21:17:54.000Z",
-     "url": "https://ge.globo.com/video/santos-esta-pronto-para-a-libertadores-diz-willian-arao-15343744.ghtml",
-     "imagem": "https://s01.video.glbimg.com/x720/15343744.jpg"
-    },
-    {
-     "titulo": "Capital FC inicia pré-temporada e anuncia primeiros cinco reforços para 2027",
-     "fonte": "ge",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcjh6R1Z4WHNvLTh0b0Zmb3FjTmFjRmhrOVRJVlNDdDFCbGdLOE1oR1RyS3AzT2xlQTAxYWZqb3UxeWI0LWdNeVRYNkpGZUFpb2NXUDhxUnBVQzhyMmdmSHpfajVaOXFUR19OVm9ZQmhTWkNmbXJ2QjVqbUFfdVE2cVZia0dTd0JQQWhQOVJ6UXExM3F2RFFVQVBSOUhBZ3Y1MGd2NzNGcWszTXZBY3hzVmFMNUtVaHNJUGpjdTlYSGFfTmxxTGhJSkkwYTlfQzdGRzBTUE9XSUpmLUc2WFNYRllsbFXSAfMBQVVfeXFMUHo0QldFU0l5NlR3TWpxaFZKTVBzdjlPZ08xRVJTSTFwNHVqTlN1UmZCaXF4aVNJVFBINjRZdEZlcVpXaVJ1OHEyQUJVX3hGM2M4WmJuVVdPal9pYUtEQnc5U1lqRGNDUUZncDZfNHFLblVlMXItQ0t0ZGVzUVVXSUZ6WC0tdnYzdm9iMnhNamY1OWpZSWdVb3lSOGJNTkJiaVJjWFlJcXdBb0ZNWXkwYUV3enNtQ3diOWwtQm1pQ0VfZkdCR3JSMUNmYV9NemFtOFV0ZmZZa2s4Q3VfUGNvWDJIWDJxRW8xc1RWSTdaTDREb0dN?oc=5",
-     "data": "2026-12-17T21:12:30.000Z",
-     "url": "https://ge.globo.com/to/futebol/times/capital-fc/noticia/2026/12/17/capital-fc-inicia-pre-temporada-e-anuncia-primeiros-cinco-reforcos-para-2027.ghtml",
-     "imagem": "https://s2-ge.glbimg.com/igmAPNXSz5m9h_6TQmyB75grZjM=/1600x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/x/1Fc94bRbWzwhrCMKABYg/whatsapp-image-2026-02-20-at-18.42.04.jpeg"
-    },
-    {
-     "titulo": "Ricardo Catalá é apresentado oficialmente no Atlético-GO e projeta temporada competitiva",
-     "fonte": "ge",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOYl9lVExGR1lqQ0owSldRbUs0Wk5PcW9aUnRmTU9uN1RvTW5URkVQcVlVeWw5c1dQYWRpbFYtemhGWUxIdVFrNW4wZkdKOUNUU2JFZTRZU3h4SFZZNThnWjJLV3FCZmNrTnNkcDRNSC05eXdXQ29DMGhxNEx4RzJaZVJYVUh1TzNmVXd0WlctZ2V2SVljQU1OLVAzSWpjUnJ4dVhUSml6VnQ1NGktOXY1dTJSNjBUUlY3RVpvZi1IaGlMaWhIQXVLTlhyVjVnbWNpZjdqUks4elk0bEJIUkliQ3pXY2RvUkxmbXBGc2RMMW1mNGNXZHfSAYQCQVVfeXFMT2NFd2tnS1FuQU1udDliT00yNkc2TWgxZWlIZFpzZlg0akZWaHUyQ3d3X0M2eFJab05UYS1VNThnd0FnMkg5RUEtejBiRS1lT012Vlp5M19teUpxUzlSMnlUZ2dWeEZab3FybnU1d0t3azRJdTNiOTU3eVJ5OVA3MDRvdVowdE0zS2dXWEQ2d3I5UnFOVUdOVmwxTFItQWkzMEVOTlFUTU9JTUZuSkZuRUZHcmVxREFGLTc0dExyTDZ2OG1PVmZhcmx2YkhycmpYalRwbDZnckktcVExY0tGVHZpWmN6LW5DcmlsUU5ZN1dpY2h1cldETlNPSXp5UmhhMUtreFE?oc=5",
-     "data": "2026-12-17T21:07:02.000Z",
-     "url": null,
-     "imagem": null
-    },
-    {
-     "titulo": "Mixto contrata meia ex-Santos e lateral do Guarani para 2027",
-     "fonte": "ge",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc2ktM19YNTczS2tNOGtWWnZaUVlhcGJobkJXS290OHcxRmNTNU1VTWpBWml3am5hQXMzQ3M1aE1acVBlLWVlaE1KUzZKdnZZcGV0LV9UckpNRE5DTkdxdGdkRkR4ekFzT1R5Z2hQNzJSUlk1WEY4aUFDRVBwVC1OTmQzZW84TFB0cXI3Njk5WDJScThqemFEVm4zS0xfeTZZMV9GRUFNajUwWHRvSnk5am4xSVBUZ2ZuX1M5X0pmUWgyc3c4Z0dtVtIB1wFBVV95cUxQbXZEUERoR3U4a0xtRTJQR3VTYktYZlpHRmZJMjJnMVZaRGFydHFfcC1Lbk5vMVdqbzJXcG54cVFLTDdvUGhMMDdiUlhZMFNJdWxwN2JSbUowemdVYndhY2Q0WmYwMjBaNGl0TDhpdjdnRHBqaFlDcExOazBHOFFBUE45YjZmVzdVckJuajBXZDV5eUZ6TjFQM2g0NXZka2k3alVKZWtjSlp4Y21sYXVDbTh3Z1c2ZXZMR2dMZU9Ld2h2UldqTkhZWml5TUVLeGdMVmozVnVzaw?oc=5",
-     "data": "2026-12-17T20:57:22.000Z",
-     "url": "https://ge.globo.com/mt/futebol/times/mixto/noticia/2026/12/17/mixto-contrata-meia-ex-santos-e-lateral-do-guarani-para-2027.ghtml",
-     "imagem": "https://s2-ge.glbimg.com/c7w3PN6-25Ujt9qBaY2cu078i1M=/2705x0/filters:format(jpeg)/http://s.glbimg.com/es/ge/f/original/2016/05/01/ronaldo.jpg"
-    },
-    {
-     "titulo": "Massaro destaca comportamento do Sergipe em primeiro amistoso de pré-temporada",
-     "fonte": "ge",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYmtHNC1hbk9IaFlQQ25yN1BSZm9Dd21pbVA2UERIbkVrZjZKbFhzMS1yMGVzWUpzby1NeEV0enZGZWZuak5PMWM4eHNxUEs4NjRsNzdOM1BUbUNBbDk1VUNVTU1nQTdIMThNLThCRlNJejRBb2dqSlVLMmF2MzBfTGdtUEozTlhFbnNMdjdTcERRN2V2OEptVEJTZXRRSDNYWVdCbXZrSzI0M0E5VTBJcXdmXzd4a1l4SUZhRUs5dmEtdVo1dk5rQjNpYTJwZlkwcTdoSEw2ZXNvelY5ZEhqd0Zoc9IB8gFBVV95cUxQNk5leEZrY3A3aTFyMUY1SlN0dHppUlFXdWpzYkNoUlRxdmNRYXAzZVFBQ0M1SDVJaWllWVFxQjhkQ2hVSUVDVVhZS3lkYmdwRzZmTlRLUEV0eGtfNmNmTmZjZWNnMUlKM1VaUmlpVGphNWZUYU5PRnc3cm1VV0Z1VVh3Y1htS1BSVW5oWkdwdXpxQnNCR0lNdXhiSVBVOFQwci11Rmhid2VrYWpKU0I0ZmxHN0pBNk1RNVVJb0FFLWxtdTRscTdFTFlqNHZ0QklTTDY1NTk3c1E5VlE2Z0tKQmN1a01SOTQ2RktyY2FhSkszZw?oc=5",
-     "data": "2026-12-17T20:52:01.000Z",
-     "url": "https://ge.globo.com/se/futebol/times/sergipe/noticia/2026/12/17/massaro-destaca-comportamento-do-sergipe-em-primeiro-amistoso-de-pre-temporada.ghtml",
-     "imagem": "https://s2-ge.glbimg.com/Dhss4YCpM4sIaq4Hu6WXDcYdDiw=/1298x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/L/J/AnvA21QA6tNodMoBLHbg/massaro-1-1-.jpg"
     }
    ],
    "instagramGoogle": [
     {
-     "titulo": "Quando você sabe que esses dois eventos estão relacionados, mas não consegue provar! 🤔",
+     "titulo": "ATÉ O FIM DE 2029! 🧅✍🏼 O camisa 7 Everton Cebolinha renovou seu contrato com o Santos FC por mais três temporadas, até o fim de 2029. O atacante chegou ao Alvinegro Praiano para o segundo semestre de 2026 e rapidamente ajudou a elevar o poder",
      "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MQUxObU5LMVMxSy1KUVlhQ3RVbDJBbUNkT3Y1Q3dySlNUTWx2ejJYc0VicWZXRU9KeG1MVXFIVVpFT3h4cDZmMkFtWE1hTXR3ay02V1JR?oc=5",
-     "data": "2026-12-18T02:39:41.000Z",
-     "url": "https://www.instagram.com/reel/DhEs1EAhwZM/",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wVzUwbFlENEhjTlBvUHRCNlRBb2g2NzYxOWRLVEFDZlEydF9hREdnSnRkSVlXZmh1dTFBUVVBcHduWk0tSUg5bzRNYjJOU1hJNkE?oc=5",
+     "data": "2026-12-18T07:36:48.000Z",
+     "url": "https://www.instagram.com/p/DhEikkdlpKT/",
+     "imagem": null
+    },
+    {
+     "titulo": "O destino é alvinegro. #AvengersDoomsday",
+     "fonte": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xdlpZYnB4b0dlSjdOX1FvVWhWV1dRUmt3TmFTaG5MSW9FejZuT2w5YV9mQlRTcUVnb2xaWFJiaFV0dHljdlhLd3gzWlBNUkhIOGxhX0hR?oc=5",
+     "data": "2026-12-18T07:22:23.000Z",
+     "url": "https://www.instagram.com/reel/DhEqustsLlD/",
      "imagem": null
     },
     {
      "titulo": "Para ajudar o pessoal na atualização da matéria. Quantos anos de contrato, Cebolinha? 🧅✍🏼 📸 @raulbaretta_photo / Santos FC",
      "fonte": "Instagram",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5idk1zZXRxc2gwRnlNaFN5MU5vVFNTdi03MGJzSm10RnVYcFJpZWI1cFhXVkR2TWdDdVFXV0swbXF5RmEwVF9ENWh3Q3cwQ1VscVE?oc=5",
-     "data": "2026-12-18T02:08:15.000Z",
+     "data": "2026-12-18T06:23:40.000Z",
      "url": "https://www.instagram.com/p/DhEpQ5NFneG/",
+     "imagem": null
+    },
+    {
+     "titulo": "Plonto, nação santista. Contlato renovado! 🧅✍🏼",
+     "fonte": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZTEtFQ2tvdXEtX19WbER2YlJKUFlyQTMwSXpMOWNQQVg1SnJJYmhzbVdNSlIwOGdNSHg3QWRsblZnYkxNWkhWM0k2YUFDTU9lamc?oc=5",
+     "data": "2026-12-18T04:32:24.000Z",
+     "url": "https://www.instagram.com/p/DhEicLGlkN9/",
+     "imagem": null
+    },
+    {
+     "titulo": "Eles tem estilo, hein, @santosfc? 🐳 Dia 1 de BSOP One fantástico!",
+     "fonte": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhWXF3eDNlbGJkVVJkU0MyN1FiT0NGM2xiWGV6SmtQNzlEOWwxQ3hlVFQzck02em1LN1h4NkR2eTkxdFZYMmlLTmV1TmoxeEhEc3c?oc=5",
+     "data": "2026-12-18T03:32:06.000Z",
+     "url": "https://www.instagram.com/p/DhEy3NJG39t/",
+     "imagem": null
+    },
+    {
+     "titulo": "🚨CEBOLINHA RENOVA COM O SANTOS!! #cebolinha #futebol #santosfc #sfc #santosfutebolclube",
+     "fonte": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NdFVHQk5ibXNxUlNnNmdwR0JVOUhpZ21VeWxQdDVDTmc1MU5hbUVoUE1EQ3p6bVZsS2JkNTVqaWhaemdLUU9sSzdlMjVva1N2bFhCY1Bn?oc=5",
+     "data": "2026-12-18T02:10:15.000Z",
+     "url": "https://www.instagram.com/reel/DhEpXq0uUiY/",
      "imagem": null
     },
     {
@@ -829,38 +790,6 @@
      "data": "2026-12-18T01:52:20.000Z",
      "url": "https://www.instagram.com/reel/DhEnY_0wUws/",
      "imagem": null
-    },
-    {
-     "titulo": "CEBOLINHA FICA NO SANTOS!!! 🐋🖤🤍 O Santos renovou com o atacante por mais três temporadas, até o fim de 2029, e frustrou o interesse do Grêmio no camisa 7. A permanência já estava encaminhada e faltavam só trâmites burocráticos para a assinatura.",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxVjI4YjR1Nm1GTVpvcWpEd2VmbzdSYUl1QzItM1VmeThGd0Nrd1E0bktsVk1qMEZ6ZGhDeDFPUWlGNVR2a2tMTUhxNVpkZXFBeEE?oc=5",
-     "data": "2026-12-18T01:45:45.000Z",
-     "url": "https://www.instagram.com/p/DhEmruaDj6q/",
-     "imagem": null
-    },
-    {
-     "titulo": "ELE VOLTOU PRA MAIOR COMPETIÇÃO DO CONTINENTE! @neymarjr 🎥 - @libertadoresbr",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12M0lJYnd5VmE1SWQtRVR5VzlCTlhxSXZ5MlJRa0VLamJNSElscHZseDVfWFdKdDU5TjFKc3pSRjhhOFVSb2t2WUdLOFNHeWkzOTJnejFn?oc=5",
-     "data": "2026-12-18T01:42:01.000Z",
-     "url": "https://www.instagram.com/reel/DhDs74oMowc/",
-     "imagem": null
-    },
-    {
-     "titulo": "CEBOLINHA ATÉ O FINAL DE 2029! 🐳 O atacante Everton Cebolinha, que chegou ao Santos junto ao \"pacotão de reforços\" do Peixe, renovou o contrato com o Alvinegro Praiano até o final do ano de 2029. Nas redes sociais, o time anunciou a extensão de c",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kM3AxUEk5X2MzcDhDT1dMaHI0ZGp1UldrRDhoUkF3WHFXX2pmRUVjeGNFU0hyOWdYVnphVHFsWEx4SkF0czVESVR5eExLZUNlRkE?oc=5",
-     "data": "2026-12-18T01:28:16.000Z",
-     "url": "https://www.instagram.com/p/DhEkm9cIWXT/",
-     "imagem": null
-    },
-    {
-     "titulo": "O Santos oficializou a renovação de contrato com Everton Cebolinha. Nesta quinta-feira (17/12), o Peixe anunciou um novo vínculo com o jogador de 30 anos. Agora, o atacante possui contrato até o fim de 2029 com o Alvinegro Praiano. Em publicação nas r",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhcVhpcE12WG5mazJGc0t4M1ZhT25fYWlaMEg4M3cwQWdVUzBFOHFvblIzalBLa3Z2T2NEYXdpLTFhNEUyM3VPLUZEbi1Od3FHbFE?oc=5",
-     "data": "2026-12-18T01:27:35.000Z",
-     "url": "https://www.instagram.com/p/DhEkmxvIl_Q/",
-     "imagem": null
     }
    ],
    "noticiasStatus": "ok"
@@ -877,6 +806,22 @@
    },
    "noticias": [
     {
+     "titulo": "MERCADO DA BOLA: PRIMEIRO ALVO É DO NOVORIZONTINO! ALISSON DE VOLTA, FIM DE ARBOLEDA, SANTANA E MAIS",
+     "fonte": "OneFootball",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSmViaGJDeXNkQXA0ZDVDN1E0bl9FUEZHb1ZraGVXR3l1Rm96MzJ2WlRkNURScWtwcF9FZmY0ZG1zQzVNSzBFNktTSENkdUNfUjVqblI5OXlXMjZTMnJUUkVGQXlUVjEzQWo4X242VFp2bzVfVDE2ZTQ4NEJzcVE5MVpvUTRSeWZBamxVWmcxYzNENTNCTjlLbDJtWWFaZGJxendHQ3hvdmNWcmVSdkhCanlJNHVBdlJIWUZoUDBqMG9tSWNfMXVsTTNyMkpyNF83R0xhNXVyTGM?oc=5",
+     "data": "2026-12-18T06:09:22.000Z",
+     "url": "https://onefootball.com/pt-br/video/mercado-da-bola-primeiro-alvo-e-do-novorizontino-alisson-de-volta-fim-de-arboleda-santana-e-mais-43982011",
+     "imagem": "https://photobooth-api.onefootball.com/api/screenshot/%2Fv2%2Fphotobooth%2Fcms%2Fpt-br%2F43982011%3Fdate=2026-12-18"
+    },
+    {
+     "titulo": "Novorizontino entra na briga por Gui Negão e divide planos do Corinthians",
+     "fonte": "iG Esportes",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQmQ2eGlLeksxMFBIcG1nTGdrTFhBT01pZF8xS09PSGhmVHFjWC01bkRYVmF3dEVnajhsY3A3UUFQdUZrQVFsMm9rYlZrZGNnMGs4NEZFTHpfczVIbUsxQWZDSERFU2lRT3dLbTFtdDdvTEQ4ZE1JaDlIRm9XLXBvQVRGcnA3aGt4aDJJUHFrZTBrLUJOWTNndTE3aDA3MTZSeEpjTHNWRGRHM3lnYXpxZDhRR29ESzQxUll6Yk5wWUJ3NE9wcFNQOXdIUllXZ0XSAdQBQVVfeXFMTTRSSVY5WlVUY0tWeHFtRmdfbkpDaG5MZmlHbnJScHJ2MUZYb0dIUnp4VXNxSWVhNXdfMjZCZW1rNlVuWVNBNWxpQ0doU2lZM0RkNjkwNXpvV0NPS29Rdm1SeHRZRVFxSENhZDRZWVVsUkFZN25qaE5GeTJnQzhCM2ZEOHM1VFhMT01WSktrT3NTbHdBZUh0Y2FHSmdjbEs1cnFuNXZlbTZnaGg4MHVDbTIxS296UnlsZUJENkJiR3g2elM4bEV2dEhYeTl5Y0d0WEIyOUU?oc=5",
+     "data": "2026-12-18T02:55:00.000Z",
+     "url": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-17/novorizontino-entra-na-briga-por-gui-negao-e-divide-planos-do-corinthians.html",
+     "imagem": "https://i0.statig.com.br/bancodeimagens/73/p5/y1/73p5y1rnmvq2mteq475clluyi.jpg"
+    },
+    {
      "titulo": "Novorizontino leva campeões da Kings League para pré-temporada",
      "fonte": "Futebol Interior",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUVJTaVFCZzhISEx5WUVKNlkzVVNpNHQ0VURXZXlScFJrRkx0V3JqRkhHMG9PcU83ZmlzR2ZQeFpXZkpvS1F6SlFJZV9rcGhSNkJtakJWVU1hRnJ6MEltdWZhdGR5UzNSeE5TOTVfTy11eWdRa2Q1QXpHSDZEaHFnRk5OaGhjTXhiVHFzOU9jcjNLb0RwU2p2YTBTN0c3UXc?oc=5",
@@ -885,133 +830,133 @@
      "imagem": "https://images.futebolinterior.com.br/2026/11/furia-novorizontino.webp"
     },
     {
-     "titulo": "Paulistão: FURIA Novorizontino dá início aos trabalhos para a temporada 2027",
-     "fonte": "Futebol Interior",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZLVRmaTZkUkdyeGtvS185OWEydE1aMm9jQ2NPWGZKejhZTVpyR3FXRGR3MU5CUHhfX0Rsb0lBM19NMHgyMGd3SVNib1kwY0drcFJKM2xfZlNfOGJXZEd4akZxbDN4QUdRdFBybjlqOFpBRVgxLXRKU3JFcHo?oc=5",
-     "data": "2026-12-16T22:30:31.000Z",
-     "url": "https://www.futebolinterior.com.br/novorizontino-se-apresenta-para-2027/",
-     "imagem": "https://images.futebolinterior.com.br/2026/12/a1x7YDna-image.webp"
+     "titulo": "Campeões da Kings League treinam com elenco do Novorizontino",
+     "fonte": "Dhoje Interior",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcFpHZmUtMGdaYXItUkxUZUJmVDFXZDk5NDlnd2lzUVd3RGc4MVRsTEhKWW9rbExEbkZBQ1RPQWJZX1h2Ujh3dzB1NkJ2MldWQzNzUTZZQmE5U3hTcmhvSXd4QTk4RDJVVEl6djhfQjNhZzc4QkIyWHpVMnNBbk00MFNhSFJtXzdJcUZHemNCVkMxM1JGTXF2LXpMNnN1MWxGZHc?oc=5",
+     "data": "2026-12-17T23:33:00.000Z",
+     "url": "https://jornaldhoje.com.br/noticia/campe%C3%B5es-da-kings-league-treinam-com-elenco-do-novorizontino",
+     "imagem": "https://4ce126b636f8efb7a62a6f9ac5ec7301.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1797537552848x190027966855711440/Novorizontino.png"
     },
     {
-     "titulo": "Paulistão A2: Gilbertão recebe melhorias para ano de centenário do Linense",
-     "fonte": "Futebol Interior",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ1FtSDFBVkt3VnhyNVNNM1ZNa2JRQ1VmS3NCNzhCRDBsaHQ2QUxvRkE4Y3B6UEdjVDRkY0JtalFoMXgtcm5VeVpaNjM2ZzVvZF9NNTdtdUEwUlhLRnR6cmNCN0FNMVlUTTJnVTF6ZTRidGppdFhiTWNMbTlKa0Q5UQ?oc=5",
-     "data": "2026-12-16T17:04:57.000Z",
-     "url": "https://www.futebolinterior.com.br/gilbertao-recebe-melhorias-linense-2027/",
-     "imagem": "https://www.futebolinterior.com.br/wp-content/uploads/2026/12/obras-Gilbertao.webp"
+     "titulo": "Novorizontino integra atletas da Kings League ao elenco profissional na pré-temporada",
+     "fonte": "Bahia Notícias",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSXdpUFNrRllwODNfODROVEhvRGZPQ05GR2R6VVRTVEhQVW41SDJDSVFsby1MRThPQUEyVWVQTE5wY3RvdldTX0Y1amdQRmdOeGJ4cXd1cm90MFdVNzNPNXVad0Y3LUtySzNRMHhMSlZBNUVhMGp0OGVyNlBkeWtfZ1RXZmJWZ19ISFJlYnViY0tOemxYNjl5aHpFT2E2clg2VDVFbl84eVhQLXpaVUFQVEVoUWJjMHAyam8yVHR4NUZ5ak8zWjFOWEhIZF9FdjRkcTZ2LWFHM24?oc=5",
+     "data": "2026-12-17T23:30:00.000Z",
+     "url": "https://www.bahianoticias.com.br/esportes/noticia/81451-novorizontino-integra-atletas-da-kings-league-ao-elenco-profissional-na-pre-temporada",
+     "imagem": "https://www.bahianoticias.com.br/fotos/esportes_noticias/81451/IMAGEM_NOTICIA_9.jpg?checksum=1797543509"
     },
     {
-     "titulo": "Internacional confirma manutenção ne Abel Braga como diretor",
-     "fonte": "Futebol Interior",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54QlhEc1diMWlyV3N0NEhYcU1ueC1mZUoxQXhwTkg4MG1ZWWRLc3FzdG02UUhfT1dSNTItWHVvamdvSWZQZ0VkTWxVcnY0UkJqYlJqbmsxRE9hVnNHRVNEY0xEa0NROTNxWkFTb1B1RFYwTnR1R0E?oc=5",
-     "data": "2026-12-16T16:18:44.000Z",
-     "url": "https://www.futebolinterior.com.br/internacional-mantem-abel-braga/",
-     "imagem": "https://www.futebolinterior.com.br/wp-content/uploads/2026/12/internacional-renova-abel-braga.webp"
+     "titulo": "São Paulo faz sondagem por zagueiro da Fúria Novorizontino",
+     "fonte": "tmc.com.br",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPd1ZSN0lIVU5GWXRHNkJneWo0S2xZNVdBNFZZUTBhYnFzUXhXOG8wcnp3aVBBWGpjWVhwMlpobW5HY1JMNWdkTzVmanBEQUpheU9YOE93MEpKb00tY3JDazlUank5WE9SMlRfS19MeXE4ZDA2REp4eTQ3WWZNa2lIZw?oc=5",
+     "data": "2026-12-17T22:01:49.000Z",
+     "url": "https://tmc.com.br/esporte/sao-paulo-sondagem-zagueiro-furia-novorizontino/",
+     "imagem": "https://tmc.com.br/wp-content/uploads/2026/12/patrick-novorizontino.jpg.optimal.jpg"
     },
     {
-     "titulo": "Vila Nova contrata ex-Flamengo como reforço para a Série A",
-     "fonte": "Futebol Interior",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3WTdtTEtuWjdjYmtLRHNESHU2TjdJaGhodm1CcEQ2aE1WUGE0bkJmLWY2MlVWaXlxZHFSV3Y0Z0ttaTlSaC1XdlNrak1OWWIyZ0pOX3RrM3Iza0FUNDF0RG1nbGV2T0NEczJ1VDE4dm9EV09LbVVJ?oc=5",
-     "data": "2026-12-16T16:11:35.000Z",
-     "url": "https://www.futebolinterior.com.br/vila-nova-contrata-cesar-martins/",
-     "imagem": "https://www.futebolinterior.com.br/wp-content/uploads/2026/12/vila-nova-contrata-cesar-martins.webp"
+     "titulo": "Da Kings League ao campo: Novorizontino anuncia dupla do Fúria FC para a pré-temporada",
+     "fonte": "UOL",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcUJCdlFFSmxYakNqX3hCd1h0Wk5VZ24zUV82TG9XV195UzAyQXk1MlhvUmUzdkZSTkF0YTF5ODUxUmJJM0IyQURPMUozNTJncUdQWjR0eDRUTXIwVHBKR21nc05qbUpXN2hsbTZ6WlZqUEdsdVJza3UzdG9OdGQwbnRuOFcwZkFRQnJEMTVnOXJwckpiZUJLWkMyMjczUHBLNEFzWkNwX2VsVEM2XzE3dWRqQlBrX1E?oc=5",
+     "data": "2026-12-17T19:20:42.000Z",
+     "url": "https://www.redetv.uol.com.br/da-kings-league-ao-campo-novorizontino-anuncia-dupla-do-furia-fc-para-a-pre-temporada/",
+     "imagem": "https://www.redetv.uol.com.br/wp-content/uploads/2026/12/fdfd-1-1-780x439.webp"
     },
     {
-     "titulo": "Novorizontino confirma mais três reforços para 2027",
-     "fonte": "Futebol Interior",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQbGFKWFBIMFFFeGZrSTdPTVcxMk9ndHdJY3dvMXd5dnM1WTd0c2ZHWHVSOFd1OW12SmpVdmFJeU00YzVuRDc0eXpPWGZzRUlMQXllaGo5THlCWEp5SEJyRDM2cFlvbS1OcldBaV94a0ZKX21NdG8zaWpNWjI?oc=5",
-     "data": "2026-12-16T15:48:09.000Z",
-     "url": "https://www.futebolinterior.com.br/novorizontino-confirma-tres-reforcos/",
-     "imagem": "https://www.futebolinterior.com.br/wp-content/uploads/2026/12/pedro-perotti-novorizontino.webp"
+     "titulo": "Novorizontino convoca dupla campeã da Kings League para a pré-temporada na Série A",
+     "fonte": "Diário do Pará",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMTNBc2hlX0k4RHpFMk5QNm8ycWRVcXRkdkkxX09MUnVlQjNmLXZKb1g4SDl4U0RNUWJud3VMZTduYlNJcjFSUEhnRGR3S3FvYXhhd2xlWTJjblZOLUczR2tLby1CYm95ZVdqc0tiZ1FudUxJX0Frb2FRTmRBTkxrSFNlbmNSSWNPUHBkdlgtdUdHdw?oc=5",
+     "data": "2026-12-17T18:28:01.000Z",
+     "url": "https://diariodopara.com.br/bola/novorizontino-convoca-dupla-kings-league-pre-temporada/",
+     "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/convertida_1320x768_958163595_1850288249426769_1937855988762499972_n.jpg"
     },
     {
-     "titulo": "Mirassol acerta contratação de zagueiro ex-Vasco e São Paulo",
-     "fonte": "Futebol Interior",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tMjNHVVM5WFdMMjhhV2toeUlabUpaYjVWQXBOZHQwc0RTSl9nRENFZ2pzQm80Y3ZaZlo4YzRsak1kSENRNzl4TTdnRzRUckFDZGl1ZzhNcVhRb3ZqV2gwWUtKRUJnbXpEbVdXZGZjQnlKYmFib29mVVRmSQ?oc=5",
-     "data": "2026-12-16T15:26:58.000Z",
-     "url": "https://www.futebolinterior.com.br/mirassol-contrata-zagueiro-leo-pele/",
-     "imagem": "https://images.futebolinterior.com.br/2026/12/athletico-pr-empresta-leo-pele-mirassol.webp"
+     "titulo": "Campeões mundiais pela Seleção, Dedo e Leleti treinam com o Novorizontino",
+     "fonte": "Gazeta de Rio Preto",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSXZEYWdtenl5dlpFRmtLeEpfak9FamlnQ055Zkl2bzQyaElsaml6OG9UT09qRXpmdU15UjZmLTd0Y25nbFBJaTlSX3ZGYUpXdC00NFlRSUZsYjVWU0R1REE2RlozQUpCSGtOeV9vX2RwZUVHWmlqdGxnYXJCTUZXSkgxMjlxN3ZNVzhPQWNBV0FGa2dURDMzSW5wYVB2aE0zbEUtVHlEeDFTTE5JNXc?oc=5",
+     "data": "2026-12-17T18:21:37.000Z",
+     "url": "https://www.gazetaderiopreto.com.br/campeoes-mundiais-pela-selecao-dedo-e-leleti-treinam-com-o-novorizontino/",
+     "imagem": "https://www.gazetaderiopreto.com.br/wp-content/uploads/2026/12/reforco-Novorizontino_Ozzair-Jr._Furia-Novorizontino.webp"
     },
     {
-     "titulo": "Paulista A3: São Bento confirma chegada de lateral ex-futebol carioca e capixaba",
-     "fonte": "Futebol Interior",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90NEhKdlQ2eXZkdkZuOXV1VnlVbmkwQkhpck43aHR3ZFZWY1cxMjlab3RlZnJuTTdGRWF4aS1XTVgzTlJ5cm8zSUxpbVJLQnlaZkp4NktuaWVFRGt0bHF5a1kyZFdqdjhfRGtFakd2WnVvbzlfMnRCM3BwTGRRTWs?oc=5",
-     "data": "2026-12-16T15:19:38.000Z",
-     "url": "https://www.futebolinterior.com.br/bentao-chegada-lateral-ex-rio-capixaba/",
-     "imagem": "https://www.futebolinterior.com.br/wp-content/uploads/2026/12/r7BEp3ME-matheus-oliveira-sao-bento.webp"
+     "titulo": "Novorizontino se reapresenta e inicia preparação para o Campeonato Paulista",
+     "fonte": "G1",
+     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNNHo2djdlZTVLSWpUbVE5VHJTMWh1OG5ONnRYMHJnUlhyY2JaOERPMXVoREp0elR2bDdEcnV3SnhWQ3QzZ0w1dnBVbUJ4RWhUaG9GLWxCY0cwUUhEU3BPSEFmWVBhUGI5ZDhocWtNSEVFdWhHanVNTWZVa2ItTXItT1pPTnYydzdDWjRkYnhDWDJlemU5RVp0R0tqLVpCM2FDVndmVUhEVFZtdjAxZDg5ZlAtbWFGWHVPWTJoSjgwNVlOR3dZWjFGeDA3QWlJNGVQTzVjTGo4akFjYkVBcnljWHlUV010T01aNTVRMWpNTHh4TTRoWnNvZlFyeEVTQjBzMlZ1ZXNxUFlVdG50V0HSAZwCQVVfeXFMUGZpRzdFOEowb3gzQ1p4bDlteGlmTjJqVXlhNGtEY1pmX21wcG5HNkwtZEJmVmo4WExEVDVDVjVQOWpGUlNrdzFBTXp1ZmlHdXJnN0pDQWpFNG1pc1dUSk9uZlMwbnR2SS1FWkhsNERmZXlZYlZtYW9MTlJQYWtWMzcyb1FFb1lEQUUzYkZPcHR4ZlZzd3dXWkpEUnVMeU11ZTZWTkRHNVF5RHZBcU82M29TaUZmdmhzRGsyRHpGaHpjOXRlYXlxc0tSTGJzXzFEblhSU3FBQnJmOUFqRzU4WjJBaGRUNF9mN1Q4T3FzUE5yQzNLdGNsWFpzZjk2MkVwU2xDMkl2YVRnRGtNNVBhclU1YnZOaHd0UmlCME0?oc=5",
+     "data": "2026-12-17T18:15:23.000Z",
+     "url": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/videos-tem-noticias-1-edicao/video/novorizontino-se-reapresenta-e-inicia-preparacao-para-o-campeonato-paulista-15343235.ghtml",
+     "imagem": "https://s04.video.glbimg.com/x720/15343235.jpg"
     },
     {
-     "titulo": "Clubes argentinos miram a contratação de lateral do Internacional",
-     "fonte": "Futebol Interior",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb2Rob2JRdEVEeUZfSzVYNGdKTXA0UG9WYURXQVNwNXNhOEhBaVlmV0s3WmhTQVVxNk1IRUxOUGpaS1Vkd09DR25yXy1wdHhYTFdFYUhpeHNfX2VORVdFajFDY2hxWEkyX1JiMUV2S3FtN2FnVmZZVUs1WHJtZ2U0MU1kWjZvbl9R?oc=5",
-     "data": "2026-12-16T15:05:17.000Z",
-     "url": "https://www.futebolinterior.com.br/clubes-argentina-miram-bernabei-internacional/",
-     "imagem": "https://images.futebolinterior.com.br/2026/12/bernabei.webp"
+     "titulo": "Jovem promissor do Corinthians desperta interesse de clubes do Brasil",
+     "fonte": "CartaCapital",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQS18wTVlQMnEwNHUxV19rMmtCS2ZqOUNEanZzdVlzT01UWWNRZnVqYURfZXBWV3VnY2p0b1VYU25CVE1EZkYzcWVuRHd2Ny1Vbzl6UEdLZjZWR0JUbm4xbExhY0ZuOU9DTURfTTgtVTJtTVpzYVhaZ0RNSFhnNTVMOURpQTdKQjVBQldhSWwwc3I5ZGR2RHZPWHNVZlF5dzkxWUNlT3Q1OGRwZnVpc3NR?oc=5",
+     "data": "2026-12-17T17:58:00.000Z",
+     "url": "https://www.cartacapital.com.br/esporte/jovem-promissor-do-corinthians-desperta-interesse-de-clubes-do-brasil/",
+     "imagem": "https://www.cartacapital.com.br/wp-content/uploads/2026/12/vasco-da-gama-v-corinthians-brasileirao-2025-1-1024x683.jpg"
     },
     {
-     "titulo": "Chapecoense oficializa primeiros reforços para 2027",
-     "fonte": "Futebol Interior",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lZTRXNzYzM252OVZIWkNRNnd6WFZkSnlRUUxJeUhpeWdfUF9qQXcyTldybXZ1YVJQRmE2MnA0bFByZFBaTDlQclg0bGFwM2FRcF9OTkpEVkdiOHE4bm16M1UwYk1rbnBmN1BtOFZJTm9US3Buc2c?oc=5",
-     "data": "2026-12-16T14:39:59.000Z",
-     "url": "https://www.futebolinterior.com.br/chapecoense-oficializa-reforcos/",
-     "imagem": "https://images.futebolinterior.com.br/2026/12/ZE-RICARDO.webp"
+     "titulo": "Novorizontino integra dupla da Kings League ao elenco profissional",
+     "fonte": "TV Sim Brasil",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaUtEZmZTeF8wVzI3cUhKZnN0d2NaX3RsaEtvUUZ4a0dTYWtSblBTWVdiSHZvNTZIZ3hObExnTkhMMnVjX0xfb1B0NHQyMktOVDVlY2dpSFB2RkVnMVQxSEt2SlRqNWJCM1VGQ1FHanR1a0tXOXRVZVJINW56dy1EZGdNUjBRejNOOVFndlBVeTJJZWpVSXRwWDZqeDBoZ19NNmYyZl95UW5uQkVZaTNaeElKQ1RaSl9qcU05WkZqdHdCeGdmZ3psbDh4ejd6Zw?oc=5",
+     "data": "2026-12-17T17:56:56.000Z",
+     "url": "https://tvsimbrasil.com.br/sp/novo-horizonte/esportes/noticia/2026/12/17/novorizontino-integra-dupla-kings-league-elenco-profissional",
+     "imagem": "https://tvsimbrasil.com.br/_next/image?url=https%3A%2F%2Fapi-news.tvsimbrasil.com.br%2Fstorage%2Farticles%2F105d4d4f-9938-49b2-bc1b-fcabef85bd9c.webp&w=1200&q=75"
     },
     {
-     "titulo": "Leonardo Jardim diz que Mbappé quase deixou o Monaco de graça",
-     "fonte": "Futebol Interior",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbThNRHpSNGNKYXlxbnFnUkpocHJHb0VINlNDRm9PTjUtWUp3djUtTHQ4SF91c0N6QUE5dFNsOHl1VnppYjFXSGJxSUJyMHpzWXhJam8xcng1dzViQkcwTW5veHhHLWF1amlEMGhxSG90Y3A0Q3llV2pvY1VwajRHN2dMMzZQeVBKLWhuUUNtRUQ?oc=5",
-     "data": "2026-12-16T14:21:59.000Z",
-     "url": "https://www.futebolinterior.com.br/leonardo-jardim-mbappe-quase-deixou-monaco-de-graca/",
-     "imagem": "https://images.futebolinterior.com.br/2026/12/mbappe.webp"
+     "titulo": "Novorizontino leva dois jogadores da Kings League para a pré-temporada",
+     "fonte": "O Hoje",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORGhYLUJ2cHdPZGQ2VW1XLUdZS3hZUDJjUjNFOHdDbnVCT3NDNXJZRENtMGRsUmZ5UXB4LUdZZFI1SlJlTzJ6TWlCMlFUdncydXRlX1Rfa0VHQVRQOFBvUThCWmxodVRIMy1HRXROUHAwSUx4cFJxM1hQQ21iYmlsQnk4bjJJck9rWkl2djhvcFZwNWtvY3EyR2wtc1VaVkRsOUE?oc=5",
+     "data": "2026-12-17T17:52:05.000Z",
+     "url": "https://ohoje.com/2026/12/17/novorizontino-leva-dois-jogadores-da-kings-league-para-a-pre-temporada/",
+     "imagem": "https://ohoje.com/wp-content/uploads/2026/12/Captura-de-tela-2026-12-17-145017.webp"
     },
     {
-     "titulo": "Paulistão: Guarani confirma acerto com lateral que estava no Londrina",
-     "fonte": "Futebol Interior",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTUhSQV9CRW92S1lzS1JRenowS2pHdE9QNmJrSzNYcFVsMEMzamNsNFByaFdXS3FydHhDVW1aUHM5QU5TWkhFc1dWQ2ZXdmN4VUVmSkowSDZJUzZVNV9VZ1FtZ083aGRQdlpfOFFJTzlfOE56cjk4a2xCWmVoWnpDeHh6X1h0dw?oc=5",
-     "data": "2026-12-16T14:03:22.000Z",
-     "url": "https://www.futebolinterior.com.br/paulistao-guarani-confirma-lateral-londrina/",
-     "imagem": "https://images.futebolinterior.com.br/2026/12/KEVYN.webp"
+     "titulo": "Dupla da Kings League fará pré-temporada com a Furia Novorizontino",
+     "fonte": "Band",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYXNld2N6TXFXNW1fT2lReWxPbkFrT3d4TVZEbkFPMjhoVmZ2SU1ZSTd0VnVOazVSbzhXWlZmYmpkdkx5OHhQZHRFNFo4bXI3cFc5UVVuVVFyUVRSaVV0X1FWN1A4RTNMTGEyeHZBdXdpUGVud21hRnlvaGs4d0hpbGlXdXAzbExaM1BKUzhYNk9fMFZLazMtdUFxdzQyRDdvSlJoRFBsQkdHdGRvU3dPUmpnR1NPSHNwM1BqbnBlN0lpM2FFRlE?oc=5",
+     "data": "2026-12-17T17:15:32.000Z",
+     "url": "https://www.band.com.br/esportes/futebol/campeonato-paulista/dupla-da-kings-league-fara-pre-temporada-com-a-furia-novorizontino",
+     "imagem": null
     },
     {
-     "titulo": "Fifa anuncia vaga extra, e América do Sul pode ter oito países na Copa 2030",
-     "fonte": "Futebol Interior",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZjFwSkV1TDZSc0YtZEI2OFBKekVJeVF0ck1JN2xPWS0xZk5qZWlkai1RQ2ppeEN6X0NWbjNfb2dWZ25uVW56MmNGTUlLZDJUYnRFb090anFJbC11a0xQT0JFNUhrd1BWUHdvTEdWN1pxUDdOTjQySW9Yekl4eTFMb0tBa3VaMkRYWllYUg?oc=5",
-     "data": "2026-12-16T13:22:25.000Z",
-     "url": "https://www.futebolinterior.com.br/fifa-anuncia-vaga-extra-america-do-sul-copa-2030/",
-     "imagem": "https://images.futebolinterior.com.br/2025/04/Alejandro-Dominguez.jpg"
-    },
-    {
-     "titulo": "Nova regra da CBF pode provocar desmanche de clubes menores durante o Brasileirão",
-     "fonte": "Futebol Interior",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZW53dU01STdIajV4ZTRPTmdwRmpTSEZZZ3I3Vkg2NUxhYmVhVnc2UFN2LXZHYW9DWF8zOGlqaWtudzNQRjFvRmszWlhVbGlaTFJhZ2JmMGdVdkVGbURKZVNLejVreVNVQlNPX0VELWxvc19PNlBoWDVydEladFN6NUZUZHRzck4yS2MtbmkyR2hoS09nTHdWYi03TzNlOGtfQnU1ZnRCaTNhOEg5c3VSWGstR0tIWW9B?oc=5",
-     "data": "2026-12-16T12:57:27.000Z",
-     "url": "https://www.futebolinterior.com.br/nova-regra-da-cbf-pode-provocar-desmanche-de-clubes-menores-durante-o-brasileirao/",
-     "imagem": "https://images.futebolinterior.com.br/2026/12/cbf-tranferencias-brasileirao.webp"
-    },
-    {
-     "titulo": "Novorizontino inaugura nova era e inicia preparação para a temporada mais importante de sua história",
-     "fonte": "Futebol Interior",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOXzYtSzdOVF90bWY4U0w1bVhiaUhLMG8yek1QZlhia1Y2N0JlaGVjbGp4RjdxWXlyZGc3Z05LODR4ck9tYW9SNDc2VzBiTkNmcXpfNVotVDVhU3ZWcVlJckh2dWN0WnBxOXZDNmViZ2hqbExucklMV3hUaGpmdlJZVUNObS1XR2ROZ25FeUNWeHBNNUdZdWQ0Z0M2Y3N3NWk5VUs5SXQwRzFlRW15dE4zNHJES1lzMm51LW9rQk9jd1U5LXFOSjhoNXpyY0x6dERPc2c?oc=5",
-     "data": "2026-12-16T11:38:24.000Z",
-     "url": "https://www.futebolinterior.com.br/novorizontino-inaugura-nova-era-e-inicia-preparacao-para-a-temporada-mais-importante-de-sua-historia/",
-     "imagem": "https://images.futebolinterior.com.br/2026/12/novorizontino-nova-fase-elite.webp"
+     "titulo": "Fúria Novorizontino promove jogadores da Kings League para o time principal",
+     "fonte": "Metrópoles",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMTQwQUFCal91cVNlN0Y4Tlh1YnZWRVNMUzN5UVczcUVHblQtQ2R3aG5xbWZiajhFT09ELWdoUmFBcFpmT3B6Slp3cVo3aUY1cGVMQnNrbUxyMVFNTEJ4eVBGc0xRbFNLQXRBZ3JWYkY3cGs4WW5VNTVXcHAwR3BJWUltVEt0R1pwUjMwbnFGZk5pS2gxVHZUWG9fTGxTbWRTek1oZDFxLVJ0SFVnQ3BqdA?oc=5",
+     "data": "2026-12-17T16:58:00.000Z",
+     "url": "https://www.metropoles.com/esportes/furia-novorizontino-promove-jogadores-da-kings-league-para-o-time-principal",
+     "imagem": "https://i.metroimg.com/SdK2vTttPtRVLX62EP-zBg6EXMW5HY7k2s0UakHi_6A/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/furiafc-kingsleague.jpg"
     }
    ],
    "instagramGoogle": [
     {
-     "titulo": "PATRICK NO RADAR DO TRICOLOR! 👀🇾🇪 O São Paulo consultou a situação de Patrick, zagueiro de 27 anos do Novorizontino. O defensor entrou no radar do Tricolor como opção para a defesa, e o contato ainda está na fase de sondagem, sem proposta of",
+     "titulo": "🟨⬛ 𝑩𝑶𝑹𝑨 𝑷𝑹𝑨 𝑨𝑸𝑼𝑬𝑳𝑬 𝑹𝑬𝑬𝑵𝑪𝑶𝑵𝑻𝑹𝑶 𝑪𝑶𝑴 𝑨 𝑩𝑶𝑳𝑨! Saudades não é, meus craques?! 📷@ozzair_junior / FURIA Novorizontino #FURIANovorizontino #PaulistãoSil2027",
      "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WN3dkM2w0NWx1TmJJZlZHdWk5b0xmMFFxWmdGampzeGo1ZWlUcEVWR3l0Y3c0QUhvWkI3cTdRVy01dDlYaWNmQW5sMUNaUFBYVVE?oc=5",
-     "data": "2026-12-18T01:31:01.000Z",
-     "url": "https://www.instagram.com/p/DhElAXimKy9/",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50T2R3NjdSYm00RjhtTVF3Z3hYRmpnci16dlAtb2J4ZkFuWDRoSXJOWi1nMGNlZHpkMkV1NzA2ZXZlR0o1SGxqX21pdnZWcDNySEE?oc=5",
+     "data": "2026-12-18T04:20:08.000Z",
+     "url": "https://www.instagram.com/p/DhEZweVDe2E/",
+     "imagem": null
+    },
+    {
+     "titulo": "👀 DA KINGS LEAGUE PARA O PROFISSIONAL? Leleti e Matheus Dedo, destaques da FURIA, estão participando da pré-temporada do FURIA Novorizontino. Será que vão ganhar espaço no futebol de campo? 📰 GE",
+     "fonte": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FVV9PNjgyVGFFaldEel9NRGNBTm83Wlk1cy1lbXZUYmx2azhnQWl2Y3dUUGhPYVJoRTBwTUNiWHE0Q1hsbU92c0NUNURnOE1LRHc?oc=5",
+     "data": "2026-12-18T03:50:12.000Z",
+     "url": "https://www.instagram.com/p/DhE07Rfsg-j/",
      "imagem": null
     },
     {
      "titulo": "A FURIA NOVORIZONTINO ESTÁ COM DEDO E LELETI NO ELENCO DA PRÉ-TEMPORADA 🤯 Os jogadores que já conquistaram o mundo com o Brasil na Kings League agora terão a oportunidade de treinar com o elenco da equipe do Brasileirão 🏆🇧🇷 Ser",
      "fonte": "Instagram",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XcmpIUEU5MGVOdVBYWklmZlBvb0lDVHlwblJORVZnWkVWRERPMjZsWnlVWnNiNTZsaDJEQXpNdjFtSDdtcENpckpVSGlhRXZLakE?oc=5",
-     "data": "2026-12-18T00:32:37.000Z",
+     "data": "2026-12-18T03:37:00.000Z",
      "url": "https://www.instagram.com/p/DhDczkbCl1z/",
+     "imagem": null
+    },
+    {
+     "titulo": "PATRICK NO RADAR DO TRICOLOR! 👀🇾🇪 O São Paulo consultou a situação de Patrick, zagueiro de 27 anos do Novorizontino. O defensor entrou no radar do Tricolor como opção para a defesa, e o contato ainda está na fase de sondagem, sem proposta of",
+     "fonte": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WN3dkM2w0NWx1TmJJZlZHdWk5b0xmMFFxWmdGampzeGo1ZWlUcEVWR3l0Y3c0QUhvWkI3cTdRVy01dDlYaWNmQW5sMUNaUFBYVVE?oc=5",
+     "data": "2026-12-18T01:31:01.000Z",
+     "url": "https://www.instagram.com/p/DhElAXimKy9/",
      "imagem": null
     },
     {
@@ -1061,26 +1006,9 @@
      "data": "2026-12-17T22:11:01.000Z",
      "url": "https://www.instagram.com/reel/DhEN_Llqkw4/",
      "imagem": null
-    },
-    {
-     "titulo": "DE OHO NELE! 🚨 O São Paulo consultou informações sobre a situação do zagueiro Patrick, de 27 anos, que pertence ao Novorizontino. Até o momento, o Tricolor ainda não apresentou uma proposta oficial pelo defensor. 🗞️ | UOL ______ ⁣ ⁣⚠️‎ Fique por",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54MFRoZGZGTEk4NXNVV29iTy1hOThkUVFKOEE2RjcwTHlOMFF4eG5vdEg4OVlFOTBDaG15TUJxTlNudklHX2EwZDRFV3BaelJnakE?oc=5",
-     "data": "2026-12-17T21:40:54.000Z",
-     "url": "https://www.instagram.com/p/DhEDbIgs95w/",
-     "imagem": null
-    },
-    {
-     "titulo": "DA KINGS LEAGUE PARA O PAULISTÃO SIL? MATHEUS DEDO E LELETI FORAM CONVOCADOS PARA A PRÉ-TEMPORADA DA FURIA NOVORIZONTINO! #PaulistãoSil 🎥 @furianovorizontino",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TY3c5clcwaTVNZmtVclJLc1ZoUGJPUXhsX0MzakZUNm5YaTQtQWpfZU9YdWdVblBRTjltbFFUNEZZLWZPMnRfMV81OXA4WDdoWTJuWHBB?oc=5",
-     "data": "2026-12-17T21:38:35.000Z",
-     "url": "https://www.instagram.com/reel/DhDzAvahjkG/",
-     "imagem": null
     }
    ],
-   "noticiasStatus": "ok",
-   "noticiasErro": "HTTP 429"
+   "noticiasStatus": "ok"
   },
   {
    "nome": "Red Bull Bragantino",
@@ -1093,6 +1021,30 @@
     "posts": []
    },
    "noticias": [
+    {
+     "titulo": "Jogador emprestado pelo Atlético-MG faz desabafo",
+     "fonte": "Terra",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSnBueGxGczdnbDZuR1k4V0FMTTJHcHVlZmNZNDFlbXJ3SVFCSjRnU0NkZ0VwTTdRZ3hka2xnSzRPb3lpdVlPeWswTVQxVjR3WGdqRktQVGxYdE14VVgwUXJZazFJdDE4QWJHZm1XWHlYXzk3ZlJBUHZJVVhzT1F5X0RnV3R6cF9VZlpfb0pub2F3eWNlSkFNZHlKdGJxVEUwWUd3OGJqVEx1UW5ESmJOZHVMU0JJUUtNZHRnNFJ1WHlWeVhRZ09OdFdSTTM4dzRJNXRja3lKaw?oc=5",
+     "data": "2026-12-18T09:11:00.000Z",
+     "url": "https://www.terra.com.br/esportes/atletico-mg/jogador-emprestado-pelo-atletico-mg-faz-desabafo,1c11c29cd384807475939d52711416858tjn4hgf.html",
+     "imagem": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/18/1138473557-escudo-do-atletico-mg-2.jpg"
+    },
+    {
+     "titulo": "Henry Mosquera, do Bragantino ao Vasco: acordo de 4,5 milhões",
+     "fonte": "Tu Futbolero",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeEFsOUJDN1VERUZYUTNCcVFRcVc4bVdIbERXODl6UjdSdXBkbFQtS293YTk1SGdkbFNOTk9TckZ1NVRlek5oZ1BoM0Q5UDNvM2FrWFV2c2pBY2ZHT0Zzb0NjaDZCT3lHX3g2Z3RidHJ2Y3NtZmNmUVlmR1RKaTcwT0pERno0cVBsQmFKNEF1VnFuZTBpLThxeTlmTEJoWkF3TGlQMUVGNEdTZw?oc=5",
+     "data": "2026-12-18T07:31:06.000Z",
+     "url": "https://www.tufutbolero.com/pt/noticias/henry-mosquera-do-bragantino-ao-vasco-acordo-de-4-5-milhoes-56ff0f",
+     "imagem": "https://www.tufutbolero.com/cabeceras/v5/henry-mosquera-del-bragantino-al-vasco-acuerdo-por-4-5-millo-56ff0f/pt.jpg"
+    },
+    {
+     "titulo": "Sérgio Carvalho: Lucas Moura sem perfil para seguir no São Paulo",
+     "fonte": "Futebol Interior",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWEVQSjlWWkkydFdXWVZIR0lVQlN2TENMVzZtN2cyUVNuaDlRSFcyRDdDbThoaENVa3JrV3NNRHdtYk9lMGFvOU50V0xFcUh2ZElJLURtaF8tTUI3blBSbXpwdFFFRldPQkdDVlZVdjR0NVdhWWxSWUhDYTlmMlUtUHFSUHBjdjZzZUx0d3BKb0YyMUNodm94ZURfVUZHWlhk?oc=5",
+     "data": "2026-12-18T05:03:55.000Z",
+     "url": "https://www.futebolinterior.com.br/sergio-carvalho-lucas-moura-sem-perfil-para-seguir-no-sao-paulo/",
+     "imagem": "https://images.futebolinterior.com.br/2026/05/e-o-futuro-de-lucas-moura-entenda-como-esta-a-renovacao-no-sao-paulo.webp"
+    },
     {
      "titulo": "Endrick manifesta desejo de deixar o Real Madrid",
      "fonte": "Futebol Interior",
@@ -1126,6 +1078,14 @@
      "imagem": "https://images.futebolinterior.com.br/2026/12/XKZAlSwM-image.webp"
     },
     {
+     "titulo": "Joaquín Papa chega ao Rio para iniciar planejamento do Flamengo",
+     "fonte": "Futebol Interior",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lSE1KTlRESzhHWjNMTlZhZk9jaGZPaS1vVE96MUtrV1hCWTdyb2NXaWxQb2lBR0pneHBrbWJ4Z19JY2szNXNBUHpuVVpHd1hDOExqZWZ2bC04b1pRZ0h6WlVfaEQzRkhDZG9GOXhMR3lDZC1uNzZUTzhkdw?oc=5",
+     "data": "2026-12-18T01:30:35.000Z",
+     "url": "https://www.futebolinterior.com.br/joaquin-papa-chega-assinar-flamengo/",
+     "imagem": "https://images.futebolinterior.com.br/2026/12/gSj06m4s-image.webp"
+    },
+    {
      "titulo": "Fifa oficializa transmissão das Copas de 2030 e 2034 para a Netflix nos EUA",
      "fonte": "Futebol Interior",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBRQzhrUDQweHZZMWNnd0pyZkNzMC1QYWI1UC1zdkZFWEhrcXpBZWhOaDdvTWdodW1EUFA4cHBEV2cwVmdwLUNxeWFQLVNKM3kxRDRCWVU3eHhydWMtNUhoaU80d19Od2hIc2xtUjR4b20xaDBCNWZ4WlhjRzI?oc=5",
@@ -1140,14 +1100,6 @@
      "data": "2026-12-18T01:16:39.000Z",
      "url": "https://www.futebolinterior.com.br/data-e-horario-recopa-sul-americana-27/",
      "imagem": "https://images.futebolinterior.com.br/2026/12/cx0pjsR2-image.webp"
-    },
-    {
-     "titulo": "Cria de Bangu, Ryan celebra convocação para o Sul-Americano Sub-20",
-     "fonte": "O Dia",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMXVOWTd3NERyeEFiOVdSdFBBSmNLaE40amVIaGhBU0J3dkk2dlFuTW55S3IxWkI0OWkzMFFKeEszVzg2eDNMaTRjRFdJLU1fNUtPTFVITExNbmxoazRKNlhrYnFqaEYzRlhNczUyc0cxOFd0Y0NhdGxxZTJsVXpTa1gyX0Q2U0xsRVo3NVpqc0VKR0xJMklielRXX0JJNHZTZTNtN1pYYzQzSV9icFpJU09sUG5FajVD0gG-AUFVX3lxTE96bjEtbHVEREJQR2FZTW9nRHBOMmlKS1FFaVIxRHpLVTRCNHF0RkNqMUI2ZUg3c1JuVzUybnJJR0dzV21DY1VwZUNSQ05IU2VoenFqU1haaWZjbkEtUHJOUUpqeHdXUWdRRW51Yi1qbEF2VVlvWFc2NnEyU1BweFlIRm1ka3lxQkozQlRyakJPcTlxTGRUSFdhZkRPdExRNTh6c0prOUw4VWtIYnZVekJkUjQ3eWx1STFBaFVlRkE?oc=5",
-     "data": "2026-12-18T01:01:55.000Z",
-     "url": "https://odia.ig.com.br/esporte/2026/12/7332762-cria-de-bangu-ryan-celebra-convocacao-para-o-sul-americano-sub-20.html",
-     "imagem": "https://odia.ig.com.br/_midias/jpg/2026/12/17/1200x750/1_bra_x_eua_23_jpg-39865033.jpeg"
     },
     {
      "titulo": "Com 100% na Seleção, lateral celebra convocação para Sul-Americano Sub-20",
@@ -1188,33 +1140,25 @@
      "data": "2026-12-17T23:27:07.000Z",
      "url": "https://www.portalsalvadorfm.com.br/esportes/ex-vitoria-luan-candido-encaminha-acerto-com-athletico-pr/",
      "imagem": "https://uploads.psnoticias.com.br/2026/10/IMG_9983.JPG-2048x1365.jpeg"
-    },
-    {
-     "titulo": "Ryan e Jhuan Nunes, do Bragantino, são convocados para o Sul-Americano Sub-20",
-     "fonte": "Jornal Opinião",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdndMTFFTOGV5SEJwRHM3UzVNdG8xRWJwQnFOejlIYjhBOXM0OElKaTVzNjZ5dVhLcDAwMDhqb0NBQ3RROEYtVE56TEFlcEZ3azlibi1MQnNYeWhCVjdqMEhXQkdtay1vQXg2TjZNV2VGMzlhT3VzZmpTQVZ6N01Pc0k2djA3M1F1QzZrYjZTYjd0RHdVakNIQnM0eXNZTjZ4cHB6OA?oc=5",
-     "data": "2026-12-17T23:09:25.000Z",
-     "url": "https://jornalopiniao.net/ryan-e-jhuan-nunes-do-bragantino-sao-convocados-para-o-sul-americano-sub-20/",
-     "imagem": "https://i0.wp.com/jornalopiniao.net/wp-content/uploads/2026/12/ryan-e-jhuan-nunes-do-bragantino-sao-convocados-para-o-sul.jpg?fit=1920%2C1080&quality=76&ssl=1"
-    },
-    {
-     "titulo": "Palmeiras analisa contratação de destaque do Bragantino; entenda",
-     "fonte": "Revista PLACAR",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOXJkWE1jb3g3WGhNZFJHb3c4NHJwNTNJRjhKWVZtTEhQd1NVQ1F5d0FielFNYTd2VVgtMEs2NERwOFRhZzZqUHBGZG5jYTR6RkZ0MHB2LTRyajRqTVdsTnZJYjJnUkU1Y3I2dExuSzZnVmotcS12RFAzZGlXYXJ1MmFRci1tUEVUajNwS3p4UnVnc3hCWUlyZg?oc=5",
-     "data": "2026-12-17T23:00:53.000Z",
-     "url": "https://placar.com.br/placar/palmeiras-analisa-contratacao-de-destaque-do-bragantino-entenda/",
-     "imagem": "https://placar.com.br/wp-content/uploads/2026/12/image-2026-12-17T174019.306.png"
-    },
-    {
-     "titulo": "Mais dois clubes da Série A demonstram interesse em contratar Jemmes",
-     "fonte": "explosão tricolor",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeGQxeG5uZVhObXIxV2U4QlZWRlkxaWlpcnpJcDZrRHRvaHR4Z1EzYXJjcVZqU251NHMxM1Rsa0h0OG5CRHlUS05VZDh0dU5URFB6bDVlWUh1REdEZ25Ecm9lcDZiMnRSbFhIOUdLanI5VzVIMXktZVdScmM5akxPeHNqS0U?oc=5",
-     "data": "2026-12-17T20:53:36.000Z",
-     "url": "https://explosaotricolor.com.br/jemmes-interesse-mirassol-red-bull-bragantino/",
-     "imagem": "https://explosaotricolor.com.br/wp-content/uploads/2026/03/8541541562560.webp"
     }
    ],
    "instagramGoogle": [
+    {
+     "titulo": "A TORCIDA DO RED BULL BRAGANTINO PODE FICAR TRANQUILA... 😮‍💨🐂 A BASE VEM FORTE! #FutebolBrasileiro 📹: @ardronebr",
+     "fonte": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zN2RkZTJOb3UtV1VHWkU4TmlGQ2pobmJtOE1DWG85LVVrZDROaUJ2VWFpNGFjSWdkZTJ6YUZwTFAxMDd3ZVZsLWdCQ0EwelkzSktTY3NR?oc=5",
+     "data": "2026-12-18T05:31:10.000Z",
+     "url": "https://www.instagram.com/reel/DhFAcNrRS61/",
+     "imagem": null
+    },
+    {
+     "titulo": "Barcelona 🇪🇸⚡️ #barcelona #longaexposição",
+     "fonte": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0LXFSc251bnVjOFduMkF4RzhLNDJmb1pGZlRSR3JwT1FHajR4X2VpaVVsbmZfLUhqQTJiOUZyNUlKNUxyQjF4S3ltT2Y2c256UGc?oc=5",
+     "data": "2026-12-18T04:21:07.000Z",
+     "url": "https://www.instagram.com/p/DhE4eOdGG6z/",
+     "imagem": null
+    },
     {
      "titulo": "🚨 AGORA | Palmeiras tem interesse no meia-atacante Lucas Barbosa, do Red Bull Bragantino O Verdão consultou as condições para contratar o jogador de 25 anos. Valorizado, Lucas Barbosa também recebeu sondagens da Europa e dos Estados Unidos.",
      "fonte": "Instagram",
@@ -1240,11 +1184,27 @@
      "imagem": null
     },
     {
+     "titulo": "Red bull bragantino tem torcida? #sport #futebol #futebolbrasileiro #fy #reels",
+     "fonte": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0WFB1WUxnZ2JKRUpHWmRFd2g1eWdsSjRpajFJN2ZMd1FUdWs4NlE4QnFPdDhKWUN1Mk04T2VDY1B5aUdFbnRZVmRWdTVvdlhVTHNlZDJ3?oc=5",
+     "data": "2026-12-18T00:37:36.000Z",
+     "url": "https://www.instagram.com/reel/DhESXiPBDA_/",
+     "imagem": null
+    },
+    {
      "titulo": "Red Bull Bragantino acerta a renovação de contrato do goleiro Tiago Volpi até o fim de 2028. O jogador de 35 anos chegou a entrar na mira do Vasco. 🗞️ @loredotv 📸 @andeliraph",
      "fonte": "Instagram",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGeGlKeFhhLWZaUXd4eHRpMjlRak9RdFR5dEY5SUtKX3RoRHh6Q0V6cm8yVG1OcjhzNnpKQ2tDckJ1VHg0Z2dQTTFNQlZrSU03LUE?oc=5",
      "data": "2026-12-18T00:31:33.000Z",
      "url": "https://www.instagram.com/p/DhEeMX_Mqzv/",
+     "imagem": null
+    },
+    {
+     "titulo": "@redbullbragantino 2026 🔴🔥 Resumo de uma linda temporada realizada em Bragança Paulista - SP ! Sempre criando uma atmosfera única no Cícero ! O massa bruta fez bonito em 2026 diante de sua torcida, e a Magic ateve presente nos principais moment",
+     "fonte": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QcTVPTXRjbFNIb2t3anlrSGhjRzhfS1kyZktKVWNIcC11bWxJQkRMdUdYWGl5QmVRUTh0MDhxWGoyZzFTMlhkcU9Pa21hSDE1am1Ccnp3?oc=5",
+     "data": "2026-12-18T00:23:59.000Z",
+     "url": "https://www.instagram.com/reel/DhEc35TIO_l/",
      "imagem": null
     },
     {
@@ -1261,38 +1221,6 @@
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHX1dBLW9NNlczM19vd1FBTkJoWm81TjlPVGQ2eFQ1NW1SaXlwQ3I4cmZRS3FGbmtiTkhpUEdENkZ4ejEydFJtdDdodlhtRzlEVUE?oc=5",
      "data": "2026-12-17T22:57:40.000Z",
      "url": "https://www.instagram.com/p/DhDyH-_jqbg/",
-     "imagem": null
-    },
-    {
-     "titulo": "VERDÃO JÁ DE OLHO NO MERCADO! 👀🐷 O Palmeiras tem interesse na contratação de Lucas Barbosa, meia-atacante do Red Bull Bragantino. O nome faz parte de uma lista do scout palmeirense, que buscou condições para entender quais seriam os mold",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3a2lQOUZENnRvQVhqNDNsbkNDWG1OZzlRdnZtUE9nWWVNMV9nQ25PLXY3RzlTZ20zSkVpSDJKeDlRNkJXUnJqNmFzVXUtY1ZkQWc?oc=5",
-     "data": "2026-12-17T22:54:11.000Z",
-     "url": "https://www.instagram.com/p/DhDp6c5jcnA/",
-     "imagem": null
-    },
-    {
-     "titulo": "MERCADO DA BOLA! ✍️🔴⚪ O Red Bull Bragantino anunciou nesta quinta-feira (17) a renovação de contrato com três jogadoras do elenco feminino. ▪️ Martina Del Trecco ▪️ Ana Carla ▪️ Catarina As três atletas renovaram seus vínculos com o Massa Bruta",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zSHphcThCejU5UlFRN2NqRE15Zy01dl85b0JrRkFSOTJLM2dfZkxQdkFNanBqUTVMcm9mNl9nUW9VS2dodk5JZzRreF9QeFduekE?oc=5",
-     "data": "2026-12-17T22:30:07.000Z",
-     "url": "https://www.instagram.com/p/DhEQTNgirPm/",
-     "imagem": null
-    },
-    {
-     "titulo": "⚽ ESPORTES | PALMEIRAS TEM INTERESSE EM LUCAS BARBOSA, DO BRAGANTINO — MAS É SÓ SONDAGEM O Palmeiras tem interesse em Lucas Barbosa, atacante do Red Bull Bragantino, para a temporada de 2027. Segundo a apuração, o Bragant",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVdHpVczM2cWlVX2pFSnlkcFRoRXRKNEp0cU1vdHRKWS1WYXEwRUxkRm1DWVNKaVl1dUVIZnVCbk5KUG5TTWVKeVpkdlhnbTB4OVE?oc=5",
-     "data": "2026-12-17T22:27:55.000Z",
-     "url": "https://www.instagram.com/p/DhEQC5YPEk_/",
-     "imagem": null
-    },
-    {
-     "titulo": "Chegamos com a parte 3️⃣",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43QWlHZlNETlk0REIwN3dFQjF5SEpIdjhCbFdqUHliWGJTMVFBbXJWYkx1b3ZPNnNQazVpTmZqSHVHQ2paS1ZXRWRXWUtuem9PRGMtMVpn?oc=5",
-     "data": "2026-12-17T21:09:26.000Z",
-     "url": null,
      "imagem": null
     }
    ],
@@ -1398,12 +1326,12 @@
      "imagem": "https://images.futebolinterior.com.br/2026/12/Edu-Miranda.webp"
     },
     {
-     "titulo": "CBF define confrontos da primeira fase da Copa do Brasil 2027",
+     "titulo": "Lembra dele? Atacante revelado na Lusa acerta com equipe da Série C",
      "fonte": "NETLUSA",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZTBmTkNyV1c2UDJnOGIyZk5RdFFSbk80aFd6cXRRZVJFeTNrdXVISGtCV3lsS3lKN3JpYllxNlcwTnlBUlZfa0hiXzZEVFlMcGIwQnRDWFlndlR5UmN1X1JwaTNPQWVxRTdJZWFGYWt3akN4TWxNX2FnalNFcjRHS1lNbmtJSXE5cFlxNG9uaFg4RVRlZUJDOUFyTjRjVk9maU4xQWxob1FuTHc?oc=5",
-     "data": "2026-12-11T17:54:00.000Z",
-     "url": "https://netlusa.com.br/noticias-da-portuguesa/cbf-define-confrontos-da-primeira-fase-da-copa-do-brasil-2027",
-     "imagem": "https://netlusa.com.br/wp-content/uploads/2026/12/copa-do-brasil-cbf.jpg"
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbTZ4MmlIREpyY2pOM0ozcmczMVhXOE9ITXIyeFNZMDhxWW9QeXI0cEFjc3FnY0k3UnlPRE1FQjJibi1EZk9aRlppazJ5SjJjTHFUazF0TmpsaVFvOHF6dU5MeUlkaFFoUXlJSWpobmVrb1UzZTVKbzI3UWZCVmJRR3M4X3ViTHdOT0ZSNEZxeWpJNG9faUw4X25oazJHZGN4UVYxdm5yZmI4TXFHcUU0Q0lR?oc=5",
+     "data": "2026-12-12T17:03:00.000Z",
+     "url": "https://netlusa.com.br/noticias-da-portuguesa/lembra-dele-atacante-revelado-na-lusa-acerta-com-equipe-da-serie-c",
+     "imagem": "https://netlusa.com.br/wp-content/uploads/2023/04/Bruno-Xavier-Agua-Santa.jpg"
     },
     {
      "titulo": "Lembra dele? Ex-goleiro da Lusa acerta com a Portuguesa Santista",
@@ -1421,6 +1349,14 @@
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52WEVsR1dsQnVtZmJJNzBYT3k4SEFpdFYtTXlMbFlqQzRLTDBIMnBGbXFfLTdtV3pSdU9yZWJRWmg3U3p6eXpYc3ZDbU9SMDJNYkRsaF9n?oc=5",
      "data": "2026-12-17T22:08:18.000Z",
      "url": "https://www.instagram.com/reel/DhENgwNzmRj/",
+     "imagem": null
+    },
+    {
+     "titulo": "Photos by ONCDOFT (@oncdoftvzla) · December 17, 2026",
+     "fonte": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5eVpCUzF5aUhFV2JnYUhKOVZzWWxDMU50SmhTYmFvd2NVQ0lVdkRxdkk2Y1NHaFQyQmlBWTY0bmZjNlFNWlNpLTAxLUxydGJGM3c?oc=5",
+     "data": "2026-12-17T21:39:12.000Z",
+     "url": "https://www.instagram.com/p/DhEKedEkZ8t/",
      "imagem": null
     },
     {
@@ -1485,14 +1421,6 @@
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81NjdaQTdZUEhnVFVEMG9fVkNyOFF5NXVSQTg5VENCZlJnd0hMcU9mc3Z1M0xwbDI2cHFHSFBfVnpqcTBfQ1ZKczJ1elpkalRzSGtUU0NB?oc=5",
      "data": "2026-12-17T13:27:29.000Z",
      "url": "https://www.instagram.com/reel/DhDSF_rD8Ej/",
-     "imagem": null
-    },
-    {
-     "titulo": "Ele saiu de Presidente Prudente direto para a Champions League… e chorou quando ficou sozinho na República Tcheca. 😢⚽ João Sales conta como foi chegar à Europa sem falar a língua. Episódio completo no YouTube do Estúdio Fronteira. #EstudioFront",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzQ01Bd0FGaDFYUTNocEJwYWdib1lka0dhWV9YcDZjeGJTLXNKQWpGaXNMTW96Z1hLZE5YN2U4YWFVRkprSVVlSnpQcjM3VHo5ZWRaamtn?oc=5",
-     "data": "2026-12-17T12:48:05.000Z",
-     "url": "https://www.instagram.com/reel/DhDNoamOhm4/",
      "imagem": null
     }
    ],
@@ -1574,6 +1502,14 @@
      "imagem": "https://cdn6.campograndenews.com.br/uploads/noticias/2026/12/16/6b2343195bbd1.webp"
     },
     {
+     "titulo": "Pouso Alegre empata com Capivariano em jogo de preparação para o Mineiro",
+     "fonte": "G1",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWTUxbGpWbHAybmJaX1RYcWhwa3FYdDVlSkRvMm1BM19keWZ1YkJWS3hPZ0Z5a2dhOXMwbW1hVXdmTzRrV3dhdWxmRm5HcEducUM4T0xTSDR5amRrYmVhd0Q1Ym5LdUpwaUpiU2MxTTU3VFVvNjVUN0EtZXJmRl9WVXNBTEdXMmEydi1IUUNPeFdqMVlvWk5GNHRJdE1Pb3c0bEJtOTREOTF5Z2dwV2czTy1iNC1kc2JfaVpvVWNQdVYzMTdxcEl6NF9yZ1hXN1F4dXoyV1RtNzRlZzhndG5HN1AxTDA0X1ZMVGVoMEVRY3Z6RHfSAYICQVVfeXFMUGhURVdEMzNYdV9xdlluUzgzSU9WTm9aZUlJdkp6ZENqQ3FLUHFMNDVCeHN3RUpKRFA3NEhMQVJzMGlaX0t6NUx5eWxGSG84TWN4b3JLc3JsNC1DNUJWNndZV2VCd2R3OEFPeUVEU3dZdS1zaERVT28zT19DVExDUHpMUlVlTEVNSU45MXNGTmh1Sy1jUnkteFVpS1NzQm9XejVFRlVBTjRJeEYtOGJ1NjZINVM2RDNDUFF3LWFXRS1IREhiNk50eHNla1QyMnI1ZWRqQmVDTHdrVU1tS2V5aHdFYl9oa0RROXBIQ1BmZkVNcFJXOWg3bS15Nkl2T2JKOUJB?oc=5",
+     "data": "2026-12-16T23:19:43.000Z",
+     "url": "https://g1.globo.com/mg/sul-de-minas/videos-jornal-da-eptv-2-edicao/video/pouso-alegre-empata-com-capivariano-em-jogo-de-preparacao-para-o-mineiro-15341038.ghtml",
+     "imagem": "https://s03.video.glbimg.com/x720/15341038.jpg"
+    },
+    {
      "titulo": "Ex-Cruzeiro, João Paulo é anunciado como reforço do Capivariano",
      "fonte": "ogol.com.br",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM2h3TS1vY0NBVC1uV3hDY1BXZ1pGM1VDR1pWYVBYakdmQ3FvOW5QLXFrdlMwd1F5LWV5VkV6R3EzRzFqUUl1OVd3MEpidnk4VHZkSzJGUm81c1pfRGVua0drQUJWNU81N1hQeVVWaDFwTm5PempESlJyUGdWN1QwYTlIQml2bDlUTWRIYVhfZnFub1EwVGc?oc=5",
@@ -1614,14 +1550,6 @@
      "imagem": null
     },
     {
-     "titulo": "Paulistão A2: Gilbertão recebe melhorias para ano de centenário do Linense",
-     "fonte": "Futebol Interior",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ1FtSDFBVkt3VnhyNVNNM1ZNa2JRQ1VmS3NCNzhCRDBsaHQ2QUxvRkE4Y3B6UEdjVDRkY0JtalFoMXgtcm5VeVpaNjM2ZzVvZF9NNTdtdUEwUlhLRnR6cmNCN0FNMVlUTTJnVTF6ZTRidGppdFhiTWNMbTlKa0Q5UQ?oc=5",
-     "data": "2026-12-16T17:04:57.000Z",
-     "url": "https://www.futebolinterior.com.br/gilbertao-recebe-melhorias-linense-2027/",
-     "imagem": "https://www.futebolinterior.com.br/wp-content/uploads/2026/12/obras-Gilbertao.webp"
-    },
-    {
      "titulo": "Internacional confirma manutenção ne Abel Braga como diretor",
      "fonte": "Futebol Interior",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54QlhEc1diMWlyV3N0NEhYcU1ueC1mZUoxQXhwTkg4MG1ZWWRLc3FzdG02UUhfT1dSNTItWHVvamdvSWZQZ0VkTWxVcnY0UkJqYlJqbmsxRE9hVnNHRVNEY0xEa0NROTNxWkFTb1B1RFYwTnR1R0E?oc=5",
@@ -1631,6 +1559,22 @@
     }
    ],
    "instagramGoogle": [
+    {
+     "titulo": "🚨 PALMEIRAS 2027: UMA TEMPORADA DE GRANDES DESAFIOS E MUITAS DECISÕES! 🟢⚪ O calendário do Verdão para 2027 promete fortes emoções ao torcedor palmeirense! A temporada apresentada na imagem prevê disputas de peso, com Campe",
+     "fonte": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wOHlCWXdjNU1sSmU1ZXlnVlY1R1RPTHV4enBWVXVablFQa2lnN204Y0IyT0VlOWxfUmhHbllETkh4MzlfUVRPRjNFQ2dVN000Tnc?oc=5",
+     "data": "2026-12-18T05:22:14.000Z",
+     "url": "https://www.instagram.com/p/DhEDLhaBjZq/",
+     "imagem": null
+    },
+    {
+     "titulo": "Anote na Calendário !!! 🙌🐷💚🤍",
+     "fonte": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jclJVcldmdXpkQlVYb3l4ZFVvemxnSjBneXRsUVZfXy14dUE2cC1vRVotd3JMZ01iZVN2SmpIcmVkNXhrMnZGTTMxTkhFdWNKTlE?oc=5",
+     "data": "2026-12-18T02:50:49.000Z",
+     "url": "https://www.instagram.com/p/DhEjrcDmA4N/",
+     "imagem": null
+    },
     {
      "titulo": "E aí, torcedor, já sabe quem é? Deixa aqui nos comentários 👀. #jogador #futebol *escretedeouro *digital *md *digital #digital",
      "fonte": "Instagram",
@@ -1645,14 +1589,6 @@
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IRE9Jc0E4aVVQWVJLQWhSZzdKQ2pOYUhjaFBoWW5LZUl3Q0Z5eTExbW9Bc3czV0NDLV8wTk85TzkzeGp6bnNxbEVPSXBVWFp1RlE?oc=5",
      "data": "2026-12-17T23:36:09.000Z",
      "url": "https://www.instagram.com/p/DhEX3BlAQF0/",
-     "imagem": null
-    },
-    {
-     "titulo": "O caminho dos representantes baianos na Copa São Paulo de Futebol Júnior de 2027 começou a ser desenhado. Bahia, Vitória, Camaçariense e Fluminense de Feira conheceram seus adversários na primeira fase da competição após o sorteio realizado pe",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11c3pPazZNcks5T1pZY0Z2eHZpSnRnSm10cnctUVgxX1A0d2xXR3NOVGQyd202SDUtUmN2a3d1WUZPc2U4THE0MFRkZEdiZFI0THpQZ1ZR?oc=5",
-     "data": "2026-12-17T23:30:00.000Z",
-     "url": "https://www.instagram.com/reel/DhEJdMjxuVQ/",
      "imagem": null
     },
     {
@@ -1672,19 +1608,19 @@
      "imagem": null
     },
     {
+     "titulo": "A @federacaopr divulgou hoje a tabela detalhada da primeira fase do Campeonato Paranaense 2027! 🗓️ Confira os dias e horários dos nossos jogos e já marque na agenda, porque queremos o WD lotado! 🐶🏟️ Pra cima, Maringá! 🖤🤍💚 #Maringá #maringa",
+     "fonte": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxOERCNDVDQlF3M1lSSXprbjFBWGpxQWI5QU05T09YeHo0ZWRLbXVZNmxSdGwxa3dDc1hVek5mNlN0Y0hTZ2J0V1dlb3J2MU5xeXc?oc=5",
+     "data": "2026-12-17T23:10:56.000Z",
+     "url": "https://www.instagram.com/p/DhEU9uyoeV3/",
+     "imagem": null
+    },
+    {
      "titulo": "Abel Ferreira volta ao Brasil durante as férias para planejar 2027. Após passar alguns dias em Doha com a esposa, o técnico esteve na Academia de Futebol nesta quinta para conversar com a diretoria antes de viajar a Portugal. Verdão busca reforços pontu",
      "fonte": "Instagram",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sQWI3RHZOdDN0YV9fVTV3T09YS3JOOWhvVFV5UTNiVGpGZDM4dVVLRERfYzV5N1hPb2NsNnhYbmVQaGY0NnU3UThlRHZORVRJMWc?oc=5",
      "data": "2026-12-17T22:37:53.000Z",
      "url": "https://www.instagram.com/p/DhEIFVcS22U/",
-     "imagem": null
-    },
-    {
-     "titulo": "A Copinha está chegando e o grupo está pronto. 🔥 Ouvimos os nossos atletas na reta final da preparação para a Copa São Paulo de Futebol Júnior 2027. Expectativa lá em cima, grupo unido e muita vontade de fazer história. \"Caímos num grupo forte, mas e",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kSWhfN3ZQYmNnVTBqMExfR2JFTGRYZkg5R29oZVRhN284THNYRUZVUkJDYWFwOVVCbHpHQkpBUktTVFBaYXpuOElsUndYeDNkOWFmWVJ3?oc=5",
-     "data": "2026-12-17T22:32:06.000Z",
-     "url": "https://www.instagram.com/reel/DhEQEavhE-E/",
      "imagem": null
     },
     {
@@ -1696,19 +1632,11 @@
      "imagem": null
     },
     {
-     "titulo": "E AGORA? O Palmeiras sequer iniciou a temporada de 2027, mas já sabe que terá desafios para administrar o calendário. A sobreposição de datas entre competições pode obrigar o clube a lidar com jogos adiados logo nos primeiros meses do ano, em mei",
+     "titulo": "De olho na Copinha 👀🔰 Visando a Copa São Paulo de Futebol Júnior, a maior competição de base da categoria, os nossos crias da #BaseForte do Sub-20 realizaram 2 amistosos em Belo Horizonte. Os amistosos foram realizados contra a equipe do @coim",
      "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3ZjdqdTdEY3ZkdkhBWmpmR0oyQnRtX29jMFpFbFNQbDB4djRwUkdfRktKWFhhbzE2QjJqMzdEWnlSZ2xCWWQ2SGUycmtMUUh4elE?oc=5",
-     "data": "2026-12-17T21:09:43.000Z",
-     "url": "https://www.instagram.com/p/DhDlYj1wwMs/",
-     "imagem": null
-    },
-    {
-     "titulo": "A bola parada também foi protagonista no Brasileirão 2026! 🎯⚽ Reunimos alguns golaços de falta que balançaram as redes nesta temporada. Mas queremos saber: qual foi o mais bonito? 👀 ⚽️ Neymar - Vitória x Santos ⚽️ Matheus Pereira - Cruzeiro x Pal",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BZmxpS2x4c2g0WWgzVkd6VHNxSE15eWVSUjJxN0tfMUFzQ1FkZXFWWk1LUXpwQktfQkh1V1RVbFluNnF0MHRfM1BRRzRSd2N2QUE?oc=5",
-     "data": "2026-12-17T21:04:30.000Z",
-     "url": "https://www.instagram.com/p/DhEGgPpFc3l/",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9udWlVUEY0Tk9mNHB1bjRlVktzOTBPSF9xMk1WaVQ4QkNzcWVDU2Z6SF9aWTdXN2EyTzZqcjhuc1JjYmRzM0xUZHB0WmdaSVliR1E?oc=5",
+     "data": "2026-12-17T21:18:15.000Z",
+     "url": "https://www.instagram.com/p/DhDbG_8nmB5/",
      "imagem": null
     }
    ],
@@ -1790,14 +1718,6 @@
      "imagem": "https://media.vtvnews.com.br/wp-content/uploads/2026/12/16135916/contratacoes-guarani-2027.jpg"
     },
     {
-     "titulo": "Guarani acelera a reformulação do elenco a menos de 1 mês do início do Paulista",
-     "fonte": "Hora Campinas",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZEl5emhfcmJVVW9KS3dhOTVmWDF6dkg5ZmdQbXd5enBlbjltQmNNQWFKbnlSc0w4T1AxZ2d4eXZNVG81NmZfc0JTRldlYXpyQkxLcnVyQWlBQVBDLXdDbnAtWXI0ZDhYQ3lKdXpnMUMzYnRmN1o4ODdWbjIwdDBMNl9sRVdESzExOWR6ckIzUjh5eEFDYWhaaUxVRzlXT3N3cC1VZ2xyRUVJTHlG?oc=5",
-     "data": "2026-12-16T17:18:50.000Z",
-     "url": "https://horacampinas.com.br/guarani-acelera-a-reformulacao-do-elenco-a-menos-de-1-mes-do-inicio-do-paulista/",
-     "imagem": null
-    },
-    {
      "titulo": "Guarani começa a mudar estrutura de poder e prepara nova era sob nova influência",
      "fonte": "Futebol Interior",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMkV5b3R0YW9rR2pFcXJCZGFxa2J0azZaWkxaUFBzT0FpU011a05DRkhSeDJ1Q0VoMnVEZ1llay1IbTU3SFFzTk5BWXNiMXZPb0lfQU5IT1ptaDFOUWJsOGdGNE11VGtjMzI3SjRJZ2ppVUtmc2xMQkRjX3JwbXZabzVRTW1nMmtYTnV4MXBsR19FVEpob2xHazBmR0YxMVRISHppOGxnbFA0S0FDNEVMT3N1ZFRta0k?oc=5",
@@ -1844,6 +1764,14 @@
      "data": "2026-12-15T15:09:04.000Z",
      "url": "https://www.futebolinterior.com.br/guarani-contrata-volante-thiaguinho/",
      "imagem": "https://images.futebolinterior.com.br/2026/12/guarani-contrata-thiaguinho-2027.webp"
+    },
+    {
+     "titulo": "Guarani oficializa a contratação de Thiaguinho",
+     "fonte": "Guarani Futebol Clube",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPU1VmLUZIbk5BUzkwal84ei1WMENYdmtLZkExQVN0Y2NkekRLTk9IenpuVVM2cUdXZHoySVZIeHNWNGpVaFRrZjAyZzNhVDgwY2tPSlZUdFJ1TlpiY2dLb2k4bUxIZWsyU0xOZVhFN0s0Vkg5cWJJZjBHb1lPYUstNG4tb1ZBcU1zNWZLNA?oc=5",
+     "data": "2026-12-15T14:17:34.000Z",
+     "url": "https://guaranifc.com.br/comunicados/guarani-oficializa-a-contratacao-de-thiaguinho/",
+     "imagem": "https://guaranifc.com.br/wp-content/uploads/2026/12/IMG_3121.png"
     }
    ],
    "instagramGoogle": [
@@ -1864,11 +1792,11 @@
      "imagem": null
     },
     {
-     "titulo": "O Esporte Clube XV de Novembro de Piracicaba agradece ao Guarani Futebol Clube, aos seus torcedores e à toda população de Campinas que contribuiu para a arrecadação de itens que serão destinados às pessoas atingidas pelas enchentes em Piracica",
+     "titulo": "QUE MASSA! 📸 👏🏻 O maranhense Emerson Freitas dos Anjos, conhecido no futebol como Vagalume, foi anunciado como novo reforço do Guarani Futebol Clube para a temporada de 2027. Natural de São Luís e criado no Coroadinho, um dos bairros mais c",
      "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RczltblFlYlpZdUlyYkNBaGNqMkhwYTlicVhZOFJRcGJLX2lFVjRHVDJjRzlicE91T1dYV0V2TzVfOEN0NFhCRFA2eFIzeFlsYWlUM3pn?oc=5",
-     "data": "2026-12-17T22:17:14.000Z",
-     "url": null,
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wc3BIdTNlckxQS0MwM1U4RlhscGFOQ0ZBcDhvR1FlX1FjcjM3cElaUlhoaTlMb2VmSTJhSnRGNVBwYVNZenJaZHVob0hnTUdvR1E?oc=5",
+     "data": "2026-12-17T22:43:21.000Z",
+     "url": "https://www.instagram.com/p/DhER0Qpmypm/",
      "imagem": null
     },
     {
@@ -1896,6 +1824,14 @@
      "imagem": null
     },
     {
+     "titulo": "O Esporte Clube XV de Novembro de Piracicaba agradece ao Guarani Futebol Clube, aos seus torcedores e à toda população de Campinas que contribuiu para a arrecadação de itens que serão destinados às pessoas atingidas pelas enchentes em Piracica",
+     "fonte": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RczltblFlYlpZdUlyYkNBaGNqMkhwYTlicVhZOFJRcGJLX2lFVjRHVDJjRzlicE91T1dYV0V2TzVfOEN0NFhCRFA2eFIzeFlsYWlUM3pn?oc=5",
+     "data": "2026-12-17T20:03:44.000Z",
+     "url": null,
+     "imagem": null
+    },
+    {
      "titulo": "Oficialmente apresentados! ✅✅✅ Thiaguinho, Vagalume e Kevyn concederam coletiva de imprensa no Brinco de Ouro. 🎙️ 👉 Assista à entrevista completa na TV GFC (link nos stories). 📸 @raphaelsilvestre27/GuaraniFC #OMaiorDoInterior 🇳🇬",
      "fonte": "Instagram",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NbVhyRWR0VmIwX0dqV2dqOEEwWlB3dzc1X3kzdW40N25GalR6d2swaWczSWlZdDZRcGtaMlVHemZpVHd6cXlYLXgyN3FpN1RES0E?oc=5",
@@ -1904,27 +1840,19 @@
      "imagem": null
     },
     {
+     "titulo": "DE VOLTA - Wantuil Rodrigues está de volta a Francana para 2027 ! Aos 69 anos, possui um forte laço com a Veterana, prova disso, será a nona temporada que ele comandará o clube, antes, ele já trabalhou em 2001, 2002, 2007, 2008, 2011, 2012, 2023, 2",
+     "fonte": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGclFETGMtd3RHOVhpUFUyaDBwVEdqbHJibWdNVzBsMzBpeTIyN0RwaFkySDlNQWUwemxPQVB0Q1dzQk5yT3lReXNMWkh2VFdDa2c?oc=5",
+     "data": "2026-12-17T19:12:17.000Z",
+     "url": "https://www.instagram.com/p/DhD5pw1IavJ/",
+     "imagem": null
+    },
+    {
      "titulo": "NOVIDADES NO BUGRE! 🏹🟢 | O Guarani apresentou nesta tarde os três primeiros reforços para a temporada de 2027. Kevyn, Thiaguinho e Emerson Vagalume participaram de entrevista coletiva no Brinco de Ouro. Os jogadores já estão em pré-temporada",
      "fonte": "Instagram",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KYTMwVTJtWVdwN0dBTkZPMEVPWU8wVkxpOXVyLW1LUnJaR1hwSzBCSEdEdEhUTFhyOHVTMExucVdXWGtkZEItSDdnc1h3aTNHbzhtRnRR?oc=5",
      "data": "2026-12-17T18:57:20.000Z",
      "url": "https://www.instagram.com/reel/DhD32s_TxTE/",
-     "imagem": null
-    },
-    {
-     "titulo": "#tbt❤️ Retrospectivas ANO 2021 LOCAL: CAMPO DA PORTUGUESA - ILHA DO GOVERNADOR - RJ EVENTO: JOGO DAS ESTRELAS --- Apesar de pandemia , fiquei no gramado com a proteção da máscara. Esse vídeo foi editado em 2021 Houve um erro",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rTnI5bWlOZzgtVFJUZUhBZVF5Yk1YNWowcmdmUV9zTVl0azBTeFFONlk2Ylh4MEs5VFdkd3Vrc2M2M2paZU9Yd2toUk43WXV1Z0hKcTJB?oc=5",
-     "data": "2026-12-17T18:09:02.000Z",
-     "url": "https://www.instagram.com/reel/DhDxw_IhAQ7/",
-     "imagem": null
-    },
-    {
-     "titulo": "Criciúma acerta contratação de Renato Marques, de saída do Mirassol. Tigre fecha acordo em definitivo com centroavante para 2027. Atacante disputou nove jogos pelo Coritiba na última temporada, sem contribuir com gol ou assistência. Renato deixa o Jos",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vZXZkY2dzbkk3blpaNUhuYWE1Nkk4YVIxRGl2WkhlTUpVRmlQT2VZVEgxbFF2SEJ6X09oUTFleDNVaWRRcmNsM2tyeWYxakRHUFE?oc=5",
-     "data": "2026-12-17T16:41:14.000Z",
-     "url": "https://www.instagram.com/p/DhDoXuWJKgr/",
      "imagem": null
     }
    ],
@@ -1967,7 +1895,7 @@
     },
     {
      "titulo": "América-RN, QFC e Rio Grande têm nove jogos marcados em três sedes na Copinha 2027",
-     "fonte": "www.brasileirao.com.br",
+     "fonte": "brasileirao.com.br",
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5xcTNzeTBpTU5kRVBEVjBZQV9ZS2lydFM1RW83aE5GS1FDclVlLVdlQS1jZ3NGOGg0VkgyLV90UVFDRlp4WmMybnVlV3NOU05VSjZrOUE3ek9HT3czVGR5dzY1M0hzT3FSLXo3aVliLXZ2a3FPQzBN?oc=5",
      "data": "2026-12-17T21:05:40.000Z",
      "url": "https://www.brasileirao.com.br/copinha-2027-tabela-clubes-potiguares",
@@ -2064,35 +1992,35 @@
    ],
    "instagramGoogle": [
     {
+     "titulo": "Primeira @alcanscupkids @botafogosp.academy @base.botafogofc invictos! 🙏🏻 +⚽️ +3A @escoladefutebol_futshow @sou10.esportes",
+     "fonte": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5iSTcwMlhCbktQRG8zQ3E0bHp0N0NRQlVFN0JxVzM3RkVmNF9hWkF0SWJYTFdjYVU5MVZEZHAtcGVrLVFuZ2lyZ3BFcUU3dVVFZ3c?oc=5",
+     "data": "2026-12-18T03:39:39.000Z",
+     "url": "https://www.instagram.com/p/DhEznXZBnKo/",
+     "imagem": null
+    },
+    {
+     "titulo": "FORÇA, THIAGUINHO 😰 De muletas e bastante emocionado, Thiaguinho, ex-jogador do Petrolina, usou as redes sociais para pedir ajuda e desabafar sobre a situação que enfrenta desde o dia 30 de maio, quando sofreu uma lesão defendendo o Assisense,",
+     "fonte": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAydktMWXFxTFFPQ0x0SlFKWTNIemtMSmhqdWppZjRmX0Y2TUFWd25XcWJNOEhkNkpONnhxQzdMVV8xNkN4OXhFWjU5WUpreWRRQzFucGRR?oc=5",
+     "data": "2026-12-18T02:49:19.000Z",
+     "url": "https://www.instagram.com/reel/DhEt4lmsbTe/",
+     "imagem": null
+    },
+    {
+     "titulo": "⚽🎙️ Alberto Valentim é o convidado especial do BnT Esportes! O técnico do Operário Ferroviário participa de uma entrevista exclusiva nesta sexta-feira (18), às 18h30, ao vivo no canal do Boca no Trombone no YouTube. O treinador vai falar sobre sua trajet",
+     "fonte": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40Zl9iSW9kNjVtc3B4ZlFJdFFPMWtTcGIxNm1KanRCNmhjQWpnWjJ0d0FGa1IweUR4OUNJUDRQMDMtY0FoV0ozbzJIWm9TV0tqV0E?oc=5",
+     "data": "2026-12-18T02:15:20.000Z",
+     "url": "https://www.instagram.com/p/DhEp15DDNT5/",
+     "imagem": null
+    },
+    {
      "titulo": "Rock and roll na veia 🤘🤘! Novo goleiro do Santa Cruz 🐍, Matheus Albino revelou que o seu gênero de música favorito é rock, citando algumas bandas de muito sucesso. #santacruz #futebol *escretedeouro *digital *aa *js *digital #digital",
      "fonte": "Instagram",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TcFhpYjBQRE4yaUtFZkp4aGlrMWpBeFcyQmYyM1Q4RkI0YTM3QzA1V3FxUDBCd0RzdXJmSDdVamYyYXZ5RjZ2SkZreWZnWGZmcVpiX2dR?oc=5",
      "data": "2026-12-18T02:00:24.000Z",
      "url": "https://www.instagram.com/reel/DhEjTC2tKkv/",
-     "imagem": null
-    },
-    {
-     "titulo": "🇪🇪 Números de João Klauss, atacante que está encaminhando sua vinda ao Grêmio: • 275 partidas • 97 gols • 20 assistências Passou por HJK (🇫🇮), LASK Linz (🇦🇹), Hoffenheim (🇩🇪), Standard Liège (🇧🇪), Sint-Truiden (🇧🇪), St. Louis City (🇺🇲) e LA Galaxy (",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80UjVBak14OEtobHhDTVAtaVl1UUFjRXp5MVVwanh6eFFQTlRzSlFxeFA4WFJ3dnVveFNFRDFrNnlTMy04Ul9PRzFvUFZYaXlNaVE?oc=5",
-     "data": "2026-12-18T01:55:06.000Z",
-     "url": "https://www.instagram.com/p/DhEghPDqqCl/",
-     "imagem": null
-    },
-    {
-     "titulo": "🚨 URGENTE! Grêmio tem negociação avançada para contratar o centroavante João Klauss. O atleta de 29 anos está livre no mercado a partir de janeiro e chega para composição de grupo. (@saimonrb)",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Oc3hKSF92TDVfMjNXcFJFa1dsVU00Rkd2V2M4UUNkMXRRbXQ0Tll3U0JsQ1ItV3lfNDcycHJ4enFRQVRoRS0zSjNBRXdXTkJtVmc?oc=5",
-     "data": "2026-12-18T01:33:50.000Z",
-     "url": "https://www.instagram.com/p/DhEMWypiPJr/",
-     "imagem": null
-    },
-    {
-     "titulo": "Os presidentes da Inferno Coral, Túlio Melo, e da Jovem do Sport, Henrique, se pronunciaram após a proibição das festas das torcidas organizadas, após ação do Ministério Público de Pernambuco (MPPE). Eles destacaram os altos investimentos nas festas",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PR216VVpZY0hTclJaYkp0U011S1lTNTZJdHNtMVlnZ3dQbl8telNacEJaVG1CSFBVOVN5Zlo0WDBsN09KSWhGdGxGUHVPUFZ0dXc?oc=5",
-     "data": "2026-12-18T01:10:56.000Z",
-     "url": "https://www.instagram.com/p/DhEL0YtFg6N/",
      "imagem": null
     },
     {
@@ -2109,14 +2037,6 @@
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZeURDeHBxdlZNdVQwR0R6bE9HZUIxRi1HVEJlMkZMMjFqdEV0MkZ5dzhEUjNmbnhNWkNQRWJpRjE2Uk1mYzdFY0lCcVdVdXVDZHc?oc=5",
      "data": "2026-12-18T00:50:15.000Z",
      "url": "https://www.instagram.com/p/DhC9srUhR6o/",
-     "imagem": null
-    },
-    {
-     "titulo": "O Náutico 🔴⚪ já está se planejando para a próxima temporada e anunciou algumas peças importantes, como André Lima e Zeca. Qual a sua expectativa para o Timbu, torcedor? Deixa aqui nos comentários 👇. #nautico #futebol *escretedeouro *digital *aa *js",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RUGxVQXo0ZVhQY0xPVlZqQ3p4MnB5VTVCWFRyUk5ROGtnczQ5elFkY2N5RkxXMUpTSE4xUEk3SDdCcEdMenQtaVJYeXltVzluVkIzd3d3?oc=5",
-     "data": "2026-12-18T00:45:41.000Z",
-     "url": "https://www.instagram.com/reel/DhEdQM0ipw9/",
      "imagem": null
     },
     {
@@ -2142,6 +2062,14 @@
      "data": "2026-12-17T23:40:03.000Z",
      "url": "https://www.instagram.com/p/DhAskSDBur3/",
      "imagem": null
+    },
+    {
+     "titulo": "Athletico Paranaense entrou em contato com zagueiro Lyanco, do Atlético/MG, há alguns dias. A ideia era de um empréstimo, mas o salário do jogador foi considerado alto pelo Furacão. 📰| Monique Vilela 📸| Rafael Guedes",
+     "fonte": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TUUFSNUc3SENxMl9TRm5OdzRSLXZVaXd4VGRzTm5TUTd2dTJUc2Q2ampTeEphNVFmSEE5enVJZmItLXpmQjFoOHl5SEgxQlJjR1E?oc=5",
+     "data": "2026-12-17T23:27:24.000Z",
+     "url": "https://www.instagram.com/p/DhEWny7AxsT/",
+     "imagem": null
     }
    ],
    "noticiasStatus": "ok"
@@ -2157,6 +2085,22 @@
     "posts": []
    },
    "noticias": [
+    {
+     "titulo": "Sérgio Carvalho: Lucas Moura sem perfil para seguir no São Paulo",
+     "fonte": "Futebol Interior",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWEVQSjlWWkkydFdXWVZIR0lVQlN2TENMVzZtN2cyUVNuaDlRSFcyRDdDbThoaENVa3JrV3NNRHdtYk9lMGFvOU50V0xFcUh2ZElJLURtaF8tTUI3blBSbXpwdFFFRldPQkdDVlZVdjR0NVdhWWxSWUhDYTlmMlUtUHFSUHBjdjZzZUx0d3BKb0YyMUNodm94ZURfVUZHWlhk?oc=5",
+     "data": "2026-12-18T05:03:55.000Z",
+     "url": "https://www.futebolinterior.com.br/sergio-carvalho-lucas-moura-sem-perfil-para-seguir-no-sao-paulo/",
+     "imagem": "https://images.futebolinterior.com.br/2026/05/e-o-futuro-de-lucas-moura-entenda-como-esta-a-renovacao-no-sao-paulo.webp"
+    },
+    {
+     "titulo": "Resumo do Dia: Interesse do Mirassol em Lima, despedida de Samuel Granada, convocação de Riquelme e situação de John Kennedy (17/12)",
+     "fonte": "NETFLU",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQb2RJUmRfN2h4QkVLNE90cDlaalNCMnFJRnJoZXJXQVQ3VS1kYXVYeGJoT2E0blpGSll2MFVzS3hsaEJCSF9nS01SSGE2TDUxZ1BFakhMN3ZkNzZaTDBJdTJsNTBYZDlvSElUNjVhTWhFWHZKMmo5SHBmSlNlZ1Z6Y2NMak5sUlc4UTkyNlZoUDJpaDZwSW9ma0MyRUgxUDdod0dWeGpaNlhISXFkTkxZSENjOHRub3ZpZEw2a1RHOWduUnF1M1NJdm1XTjVNX041TlNJUFN6ajVPY3ZwR0FvRE5lY0d3U3k4X2c?oc=5",
+     "data": "2026-12-18T02:50:08.000Z",
+     "url": "https://www.netflu.com.br/resumo-do-dia-interesse-do-mirassol-em-lima-despedida-de-samuel-granada-convocacao-de-riquelme-e-situacao-de-john-kennedy-17-12/",
+     "imagem": "https://cdn.netflu.com.br/wp-content/uploads/2025/09/54817457032_7ef1dc966f_b.jpg"
+    },
     {
      "titulo": "Endrick manifesta desejo de deixar o Real Madrid",
      "fonte": "Futebol Interior",
@@ -2230,6 +2174,14 @@
      "imagem": "https://images.futebolinterior.com.br/2026/11/furia-novorizontino.webp"
     },
     {
+     "titulo": "Vini marca, Endrick dá assistência e Real Madrid avança na Copa do Rei",
+     "fonte": "Futebol Interior",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU1RUSEFlX0RwZ0hfb2tUbnhYaWZybDhhdm0wdlRiRnRnMUVuUTdtRnJBTUIybkdqcUNMY0h2cVg1bU1HeHpIYldQNVN0Z0lxWFItT2lLRGtqOHotODByMmNXc2w0Wnk1Rk5LRzIyV1B6YUxEYXpsM1RuZHNPRERtSFl2MDVMdmZfZVNhNjVfSC1wRVgxNEpmNHJyck9FZEM2emlyREFQa20?oc=5",
+     "data": "2026-12-17T23:37:42.000Z",
+     "url": "https://www.futebolinterior.com.br/vini-marca-endrick-da-assistencia-e-real-madrid-avanca-na-copa-do-rei/",
+     "imagem": "https://images.futebolinterior.com.br/2026/11/vinicius-junior-real-madrid.webp"
+    },
+    {
      "titulo": "STJD nega recurso do Botafogo para investigar Grêmio x Mirassol",
      "fonte": "iG Esportes",
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdWlaQ1o2dEZySmpRU3dvTVdYbjRqc2toY2RYV3JLS2JMeU5fVkQxZV9HV3c5cU5xTHBDX29LN3BCOURmOVprTjBCSGMtQUtuLTZBVkEwWW1XSFBBNE40VlNWVmVqbjNPai1FQXNJN1ktVFlNaGs5Vk03ZkU1VGdxMC1rWk5lQ2F3QnpPb251M1ZYaE5SMF9ETTdCVWZHb2VQRUZEVVl0ZVB1YjlqN3J2bTVzNk94OXdodzBSdGxMU1JTLTRKMUHSAcYBQVVfeXFMUHVpWkNaNnRGckpqUVN3b01XWG40anNraGNkWFdyS0tiTHlOX1ZEMWVfR1d3OXFOcUxwQ19vSzdwQjlEZjlaa04wQkhjLUFLbi02QVZBMFltV0hQQTRONFZTVlZlam4zT2otRUFzSTdZLVRZTWhrOVZNN2ZFNVRncTAta1pOZUNhd0J6T29udTNWWGhOUjBfRE03QlVmR29lUEVGRFVZdGVQdWI5ajdydm01czZPeDl3aHcwUnRsTFNSUy00SjFB?oc=5",
@@ -2252,33 +2204,25 @@
      "data": "2026-12-17T22:08:08.000Z",
      "url": "https://somosfanaticos.fans/br/mercado-da-bola/mirassol-clubes-sul-americanos-disputam-spinelli",
      "imagem": "https://media.somosfanaticos.fans/wp-content/uploads/sites/17/2026/12/17190227/GettyImages-2299053506-fotor-2026121719112-1200x740.webp"
-    },
-    {
-     "titulo": "Botafogo avalia ir à Fifa por Grêmio x Mirassol após rejeição de recurso no STJD",
-     "fonte": "brasileirao.com.br",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkUUtXUTQ1ZTdTZ3R6aVppek5wSHBQOXBuRWZUY0k2NjFfdEdCYVRBbHRmbkJ5NG9WUjk4NzZCeW52U1JTdl9oOF9BZzJfY1FjMHF6WUlGaC1GT09CVlItbnJyYTdmcjhEbVRvSw?oc=5",
-     "data": "2026-12-17T21:58:39.000Z",
-     "url": "https://www.brasileirao.com.br/botafogo-fifa-gremio-mirassol",
-     "imagem": "https://www.brasileirao.com.br/wp-content/uploads/2026/12/botafogo-fifa-gremio-mirassol-2986273b.webp"
-    },
-    {
-     "titulo": "FFU elege Petraglia como presidente após saída de Barcellos",
-     "fonte": "Futebol Interior",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSkx4V2wzamdKYlc0S2E0Q3pDdlNHZEEyU3VDT3lGVTRJTXp0dkx6NHR2MGYwTGlPZlZoLWRDV3BSRWowZ1VsT2lGN2dBYmdCZG51ZVVfZG9VX09ROGRMMWFTSVBBM0ExaDZubVNTREx2MTdCRDlxNEdCUy1sOGE1ektJZy02V3VXQXQwenBRcHZGN0ZiT01FY1E4aw?oc=5",
-     "data": "2026-12-17T20:09:05.000Z",
-     "url": "https://www.futebolinterior.com.br/ffu-elege-petraglia-como-presidente-apos-saida-de-barcellos/",
-     "imagem": "https://images.futebolinterior.com.br/2022/03/petraglia-athletico-pr.jpg"
-    },
-    {
-     "titulo": "Botafogo conquista prêmio internacional por campanha contra violência à mulher",
-     "fonte": "Futebol Interior",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYWR1V0dfNVdHeUp4MHNOMTNYLWVuVE54ZXVnNzJZZ2N5eTB6R3RpSTRJM1NvaUVsNlZWS2NndS0zLVhuNk5fVGdVV0lIZzhTRm1OcV9wM0lVcEM2SXktaDBWb3NvLVBsTWExUFRPUkpOZ0M3aWtoNDRVdlVTRUV5NQ?oc=5",
-     "data": "2026-12-17T20:06:20.000Z",
-     "url": "https://www.futebolinterior.com.br/botafogo-conquista-premio-internacional/",
-     "imagem": "https://images.futebolinterior.com.br/2026/12/premio-bota.webp"
     }
    ],
    "instagramGoogle": [
+    {
+     "titulo": "🚨 O atacante Apolo e o centro avante nigeriano Moses Ali, que estavam fazendo testes na raposa, devem permanecer em definitivo por aqui, faltando apenas alguns detalhes para o anúncio oficial. Ambos vem inicialmente para a equipe Sub-20. Notícia dad",
+     "fonte": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmNkVVd2owd25EclZxN1FOcmxlbkxlMEMwU3FvSWNSNGc5OFlRUk9FMnVnNWNWUFZYczEzWng5Z3hRVTB6Y1dwVU9YRHQxbkR3bHc?oc=5",
+     "data": "2026-12-18T06:03:04.000Z",
+     "url": "https://www.instagram.com/p/DhEbc5jPzMz/",
+     "imagem": null
+    },
+    {
+     "titulo": "Quinta é dia de #ᴛʙᴛ com as Leoas na estreia da Copa Maria Bonita! 🔴⚫️ 📸 @igorcysne.hype / @sportrecife",
+     "fonte": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yVExjTFlzRldVeU1WbFlrcFA3bUg2eFJWcEpQUUhZWjQwTVBUUDBrdWZxYUY1emtnTVU5WmlpN2hIcS1FQXgzVU9KMzBwbE5aUnc?oc=5",
+     "data": "2026-12-18T03:41:32.000Z",
+     "url": "https://www.instagram.com/p/DhDr4HhG5Vj/",
+     "imagem": null
+    },
     {
      "titulo": "MURALHA LEVOU O PRÊMIO DE \"AÍ, MEU GOLEIRÃO\" PRA CASA... 👀🏆 Será que ele queria mesmo ter ganhado o prêmio? #PanelaSportv #Futebol #PanelaAwards #BrasileiraoNaGETV",
      "fonte": "Instagram",
@@ -2301,6 +2245,14 @@
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tSl9zdGRCU1VzdG80VWtRYm93ZFVHOUI0WmpIRnRpd0NiVTRaeXZtSWhrOEc4NUtIR0RWVm1NV2xrbEZmWlllRU9lUXB6dnRuUHo1UWFB?oc=5",
      "data": "2026-12-18T00:49:00.000Z",
      "url": "https://www.instagram.com/reel/DhETdZhuY3G/",
+     "imagem": null
+    },
+    {
+     "titulo": "🚨SPINELLI NO MIRASSOL??🚨 O futuro de Claudio Spinelli no Vasco está incerto. O atacante argentino recebeu uma proposta de empréstimo do Mirassol, que agradou à diretoria cruzmaltina. Agora, cabe ao próprio jogador decidir se aceita a transferência.",
+     "fonte": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEeHF1S2FqMF9ocWVnLWJsVFRTSTlYdTlvS2NHdkFoOFh1b3RnU2ZIcmVyQzhoa0pJblpBcEVtV0tKcG9FZk4tNVphdXdVbjViRzlyNE5R?oc=5",
+     "data": "2026-12-18T00:40:41.000Z",
+     "url": "https://www.instagram.com/reel/DhEe998B9Fq/",
      "imagem": null
     },
     {
@@ -2333,30 +2285,6 @@
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41U3dNVy03V1M5Q05wTUZNZXJ5TjJDbVVOUTM5MENVTXF2WFZJM0xJbWxzZkdtMnU5bTBfX2hNWlZPSWtGVkxMWVlzOEp0a3N6NHFDUkR3?oc=5",
      "data": "2026-12-17T23:09:11.000Z",
      "url": "https://www.instagram.com/reel/DhEUqdntgzR/",
-     "imagem": null
-    },
-    {
-     "titulo": "💛💚 Gratidão por um ano inesquecível! 2026 foi um ano de conquistas, aprendizados, evolução, superação e histórias que ficarão para sempre em nossos corações. Tivemos o privilégio de viver momentos incríveis ao lado dessa equipe maravilhosa e de rep",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oMUpPR29PNkw3a3BPSVV3TmtybGk1Y1FsV1BpWjUyWmdqZm41ZHd3clpZMlhKY2pnVnVaVDJaejFaT0Q0MksxQmw5cFMyWWV3TmpzN0VB?oc=5",
-     "data": "2026-12-17T22:55:27.000Z",
-     "url": "https://www.instagram.com/reel/DhESvkGxvfF/",
-     "imagem": null
-    },
-    {
-     "titulo": "Foco total na preparação para a Copinha! 🟢⚪️ Torcedor, confira um resumo da tarde de treino da categoria sub-20 no CT Água Amarela. #VamosChape",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NTTBweFZjSmdpMGNIVzg1ckw2RUhRaFQyaTB3MGFXdTJ1VTJTTGdzamZJeWt0QjJodGpCdkE3SnJLOHR3Wm1oVV9hZzZoU09ublptQWlR?oc=5",
-     "data": "2026-12-17T22:49:41.000Z",
-     "url": "https://www.instagram.com/reel/DhESTL1BylV/",
-     "imagem": null
-    },
-    {
-     "titulo": "Papo reto com Loko! Pelo amor de Jesus Cristo! O que tem haver isso? #reels #instagram #reelsinstagram #futebol #saopaulo",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nQWVlcEQxOVN5QkNibEV6MnpYbHBza1VzTEdTOTdXMV9rY2FUWXlnRjlvbF9hemhXRGxjQzkxS2daeVdPRzF2QjlrRVJNSmZCNU1Zbk5n?oc=5",
-     "data": "2026-12-17T22:06:19.000Z",
-     "url": "https://www.instagram.com/reel/DhECE1zMa1-/",
      "imagem": null
     }
    ],
@@ -2412,14 +2340,6 @@
      "data": "2026-12-11T13:00:00.000Z",
      "url": "https://esporte.ig.com.br/colunas/luizademar/2026-12-11/trio-paulista-conhece-o-rival-na-primeira-fase-da-copa-do-brasil.html",
      "imagem": "https://i0.statig.com.br/bancodeimagens/85/zl/5t/85zl5t7deezcacbebpltvt8w5.jpg"
-    },
-    {
-     "titulo": "Paulistão: veja como foi o ano dos adversários do Botafogo-SP",
-     "fonte": "ge",
-     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWWxReUJ2N0hCMG95ZjZaX2xlakYxOThZYzJBLXNmQlBlcDdjaXNZMm5BcEdyLTFQbThFOVZydl9rQktXWU1xUzV1YTBaaTY3VVVGemEtTlI4dGRCRmdGM1JoM1B6bVFIMDczR0U0ZmZnQUJKV3o3cjZ0bWVVdG9xRXFzRTkzVG9meEZhUi1lWlFfSW01c0o5OTlGcGY3U2x2R2RwTWQ1ZkJXWkJnNVlIQU5ZRVBLcklJZXpSWFJsbGIycEEzN2VwYU5aX29CbW1Ob0UxUjU0Z2V4WFpDZHU1SDhhMUZZUm5EVmNneTNCM2TSAf8BQVVfeXFMTkJKZ0JoaWUtWllwMUpYZnNZTDlmUmZYR2ZBSXEwUUE2NjkzUG16Ri1NSTJyOW9Ccm5PaUhKZVY2c1ZJQktNX2pqdlZVcGdtTFd1aHpTRmwyS0ltbzJJZUNadlYydnA2OXcxN2hhYzdWcDlxZXBramo4NWw0Yzg4SFd0bHItMGt4bVFEYk41Q1IzZHY5Y3lMTFZZS0ppaW1LdVRaZEllNFVhRU1XamZyTnQxMXp3QkphZFJDRmRDTWVTNmxDcEpleG1hMG1DM1o1QXN4QURWQWJoRk1jcmRYWnVCR2hkTk5qSXlNc0VCeFpHZnUxeHlWcFFQTW5oVlRN?oc=5",
-     "data": "2026-12-11T09:00:00.000Z",
-     "url": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/botafogo-sp/noticia/2026/12/11/paulistao-veja-como-foi-o-ano-dos-adversarios-do-botafogo-sp.ghtml",
-     "imagem": "https://s2-ge.glbimg.com/HAMNsr-jaGaTF7ntCxjhRn7fhJc=/2048x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/4/1/B6WGqWS9ek3Tc67tduAA/55699230943-5dd6b888c4-k.jpg"
     }
    ],
    "instagramGoogle": [
@@ -2485,22 +2405,6 @@
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBNktyYjlGNVExMFJsU0hzWkZFa2NZeGxweHI4ckhQYzFPQVRtZGRrQzVFUnJKREF0bnI5MFRyejkxOE1qVmdhWEpEQlFWdkoycGc?oc=5",
      "data": "2026-12-16T19:28:14.000Z",
      "url": "https://www.instagram.com/p/DhBWr4ZiTem/",
-     "imagem": null
-    },
-    {
-     "titulo": "Datas e horários definidos! 📅⚔️ O Esquadrão já conhece a tabela da primeira fase da @copinha! A estreia será no dia 2, contra o América-SP. Depois, enfrenta o Grêmio-RS, no dia 5, e encerra a primeira fase diante do Araucária-PR, no dia 8. Todas as parti",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10cmR0LVpDX0p2WjZtRDFtczFQa0hEei01QzZUR016U1lJSlJzZkxQa2RUbVBPT1JVQ3lxeWVvRTM2RWlxYTdORF9PMFJrYUVYbmc?oc=5",
-     "data": "2026-12-16T10:36:08.000Z",
-     "url": "https://www.instagram.com/p/DhAZxmjvOAO/",
-     "imagem": null
-    },
-    {
-     "titulo": "🚨 | DESTINO DEFINIDO PARA 2027! Com a reformulação do elenco da Inter de Limeira para a temporada de 2027, alguns jogadores que defenderam o Leão em 2026 já têm novos clubes definidos. Confira o destino de cada atleta até o momento: ▪️ Gustav",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JSEk0bWdaN2c4eGRDZ0kzcmUyOXFRVkpLNVRocWxZYjNZMlJlWXJEdjFqNGlFUGNsb2dvVEw5c0pIc3Z6Ml9GcVVFeF9McjNTVEE?oc=5",
-     "data": "2026-12-16T02:55:52.000Z",
-     "url": "https://www.instagram.com/p/Dg_AfcYASu9/",
      "imagem": null
     }
    ],
@@ -2572,14 +2476,6 @@
      "data": "2026-12-17T12:00:32.000Z",
      "url": "https://engeplus.com.br/noticia/sao-bernardo-se-despede-de-executivo-e-profissional-deve-ser-anunciado",
      "imagem": "https://engeplus.com.br/img?src=2026%2F12%2Fportalengeplus-sao-bernardo-se-despede-de-executivo-e-profissional-deve-ser-anunciado-73f28098.jpg&w=1200&q=75"
-    },
-    {
-     "titulo": "Marco Gama deixa o São Bernardo e Criciúma deve anunciar executivo nesta quinta-feira",
-     "fonte": "4oito",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVEJQRXc0V2dXVVJtWGN3b1FuVDFPaFRjRTdDblVUTkNuMHV2eksyeTJST09ZZDl3TnFRSE5ZSDdmNnZKMzh4Y0FSMUQ3NHYzNzlMZV9BWkxQakc2MHo2dEEwVks0d25RY05xdmhad1dSUzZOWFVyQkltSW5ZLXViNHc4TnpXdVJhY2Q5YUdRR3c2bEZ3UVp1akF3MlZta29xSDRPaEhQa0U3bHNXb0d6U3pZa1N1OFJKNC05WHVJUlBjSVk5dWlKdTlpa2ZBdDBq?oc=5",
-     "data": "2026-12-16T23:18:00.000Z",
-     "url": "https://www.4oito.com.br/blog/enio-biz/post/marco-gama-deixa-o-sao-bernardo-e-criciuma-deve-anunciar-executivo-nesta-quinta-feira-17089",
-     "imagem": "https://www.4oito.com.br/image/emM9MSZxPTk4Jm9ubGx5X2ltYWdlX25hbWU9MSZzcmM9L21lZGlhL3Bvc3RzL0lNRy0yMzk5XzExNTU4LmpwZyZyPTE3OTc0NjMyNTMmdz02MTUmaD0zMDA=/IMG-2399_11558.jpg"
     },
     {
      "titulo": "Acertado com o Criciúma, Marco Gama tem saída confirmada do São Bernardo",
@@ -2742,28 +2638,20 @@
      "imagem": "https://assets-mantosdofutebol.sfo2.digitaloceanspaces.com/wp-content/uploads/2026/12/14090819/Camisa-titular-do-Noroeste-2027-Junpe-a.jpg"
     },
     {
+     "titulo": "Noroeste contrata o lateral-direito Weverton, ex-Londrina",
+     "fonte": "Jornal Opinião",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbDVnOWxVRWRWLWFoUXBGWEtQVFRjSklXODh1YnBHU2xiajNoQ0lxeUcybkpUazM0cjdtR2JXak01VEVVbml1UFhPc2FXSW5mMWtVanc0bGZkMUlKeHI4QU1pTS1HZlByRS1GSnloUmIxYnB3anJTRGdVUUd3bTlOcHpTWDdIbVBsY0Zz?oc=5",
+     "data": "2026-12-15T14:03:21.000Z",
+     "url": "https://jornalopiniao.net/noroeste-contrata-o-lateral-direito-weverton-ex-londrina/",
+     "imagem": "https://i0.wp.com/jornalopiniao.net/wp-content/uploads/2026/12/noroeste-contrata-o-lateral-direito-weverton-ex-londrina.jpg?fit=1920%2C1080&quality=76&ssl=1"
+    },
+    {
      "titulo": "Paulistão: Noroeste acerta com lateral ex-Ponte e Bragantino",
      "fonte": "Futebol Interior",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16Q2lBb0o1cWt0Z0VTVGpfTEY0LTRDQXNiUEloRmctcjJnUGJtRU9aSXJ3eXF1V3RmNEctVW9zb2d0R3pILWhDQ2tOMHlPejVvdGV4MFR2VkVEX0llbXduNGdMeDlGZHNxZllwR3Y0TWMwZ1VuckZRR1VhTzN2dWM?oc=5",
      "data": "2026-12-14T22:15:01.000Z",
      "url": "https://www.futebolinterior.com.br/noroeste-lateral-ex-ponte-e-bragantino/",
      "imagem": "https://images.futebolinterior.com.br/2026/12/Captura-de-tela-2026-12-14-191240.webp"
-    },
-    {
-     "titulo": "Ex-Vasco e Inter, Weverton reforça o Noroeste no Campeonato Paulista",
-     "fonte": "ogol.com.br",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLThDQkFnUUh1S2RXNVlPckRBcUZsaTI5a09CbEpWNkl0OC05UHhzNDZmWVlsX0E2UUtFYkI1YUVkdFN0UzJKS0ZJSktYR1l2Qi1wWkRyUFFWSnc0eXJvU0JqS1VXYTdoNTg0YmIzbm9zRzR2cHFkdktveUlrRmU2MUNLQnp1LTZBcGZvWnRfOUZWa0xOUjhNYjRQVUpWSnlvRDNRQw?oc=5",
-     "data": "2026-12-14T21:10:00.000Z",
-     "url": null,
-     "imagem": null
-    },
-    {
-     "titulo": "Paulistão: Noroeste recebe bola oficial na preparação para o estadual",
-     "fonte": "Futebol Interior",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCNmEtYmxzdThSSUh0OHBpRjdVZXVEaXJOVjQ0NEQxX2V6b0hPbVAza0hnTGUyS0hhTW5OZi1hVU5LRUltQW8tbzE4RENkUVJCMGFhLWk2RTVLQ1R0RGxsRzR5cURRWEJyT09pVFpJdl9GbDAtemhGaVdZQUx3Q28?oc=5",
-     "data": "2026-12-14T20:39:26.000Z",
-     "url": "https://www.futebolinterior.com.br/noroeste-recebe-bola-oficial-paulistao/",
-     "imagem": "https://images.futebolinterior.com.br/2026/12/noroeste-bola.webp"
     },
     {
      "titulo": "Presidente do Noroeste projeta 2027 e aponta Mirassol e Novorizontino como inspirações",
@@ -2780,14 +2668,6 @@
      "data": "2026-12-13T10:07:13.000Z",
      "url": "https://ge.globo.com/sp/tem-esporte/futebol/times/noroeste/noticia/2026/12/13/noroeste-anuncia-a-contratacao-do-meia-lucas-fernandes-ex-sao-paulo-para-o-paulistao-2027.ghtml",
      "imagem": "https://s2-ge.glbimg.com/sGJrXgs8tBA_EEgkshm8wIM9K68=/2983x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/q/z/ot5Ab2ScClvWteVhJqeQ/agif24100519364631.jpg"
-    },
-    {
-     "titulo": "Sesi Bauru perde de virada e fica fora da final do Mundial",
-     "fonte": "Futebol Interior",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5xejFsOG1KOUMtNU1OR3ZBRzkyVVpRZG03WDN1RzgtZFk2dVh1eVNKdnhiUl93T1JwVXdCajlEYjMzdTh3T25VTXdzdjJLa1VXN0lnQ1VmcUJya01pb0N2S2RHNmdpdkdzV25MTHQ1MlRhNEZIemlEQQ?oc=5",
-     "data": "2026-12-13T01:58:53.000Z",
-     "url": "https://www.futebolinterior.com.br/sesi-bauru-volei-perde-no-mundial/",
-     "imagem": "https://images.futebolinterior.com.br/2026/12/zNCdCbzj-image.webp"
     },
     {
      "titulo": "JCNET: Após 8 edições fora, Noroeste volta ao Ranking Nacional da CBF",
@@ -3040,11 +2920,27 @@
    ],
    "instagramGoogle": [
     {
+     "titulo": "Bola rolando em campo e atividades na academia! ⚡️⚽️ 🔙 Voltamos: começou a preparação do grupo que disputa as primeiras rodadas do Campeonato Mineiro! ⚫⚪",
+     "fonte": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sT1pNMTY3MjYyNlF1dXhHbnB2X0prS1Fzc3VfZEFST256bVR5dUZhY01vNHktbEtyVVcyOEJNZWxIbVd5WWJfTjF5TUkzN0J1enc?oc=5",
+     "data": "2026-12-18T03:01:27.000Z",
+     "url": "https://www.instagram.com/p/DhEZMvloxpI/",
+     "imagem": null
+    },
+    {
      "titulo": "🏆 GRANDE FINAL - PRINCIPAL MASCULINO 🥇 🖊😱 MAGNUS 3️⃣ 🆚️ 3️⃣ CORINTHIANS #Futsal #FPFS #DNAFUTSAL #Magnus #Corinthians",
      "fonte": "Instagram",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YNDRuVnEtcXB3VkdqTHRkS1k5MU1uUXRsRGYxWEUzRTBBYTJubmR2WWRhOWhqVWFkS2toOThmVlBWUnR0ZXdqZ0lDc0VNVGhqeHFNZEVn?oc=5",
      "data": "2026-12-18T02:29:40.000Z",
      "url": "https://www.instagram.com/reel/DhEioMhq-qz/",
+     "imagem": null
+    },
+    {
+     "titulo": "🏆 MAGNUS, CAMPEÃO PAULISTA 2026! O @magnusfutsal levanta a taça do Campeonato Paulista na Arena Sorocaba. O @corinthiansfutsal fica com o vice-campeonato. Parabéns às duas equipes pela grande final! 👏 #FutsalPaulista #FPFS #PaulistaoFuts",
+     "fonte": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SVFJHVkpyeGw1bklCU1JkVjFKdnM2enFpSVVqaGxoZzNNbGhzSnU1cXpqTWRXdlZsWnBmb2pxTHltYjFQWVlFQldXOTJNeWZlaUE?oc=5",
+     "data": "2026-12-18T01:56:27.000Z",
+     "url": "https://www.instagram.com/p/DhEn6J3Dlhf/",
      "imagem": null
     },
     {
@@ -3101,22 +2997,6 @@
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE53VWJaSGZ2elBFTVhySkZCaTlMbGNrWkdVWlFKYW1aakRsRFhMMEhOOV82WmZyU3N0RGVlU0YxZGU1ZFoxWDliNDZpbFZkbVhCdXc?oc=5",
      "data": "2026-12-18T00:23:18.000Z",
      "url": null,
-     "imagem": null
-    },
-    {
-     "titulo": "🏆 GRANDE FINAL - PRINCIPAL MASCULINO 🥇 Golaçoooo! Maicon acerta um belo chute e diminui o placar para o Corinthians, na grande Final do Campeonato Paulista 2026, na Arena Sorocaba. MAGNUS 2️⃣ 🆚️ 1️⃣ CORINTHIANS #Futsal #FPFS #DN",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tQ3o1WkQzbElTX2F3NjFkRm16djI0c1lPQTNKbUhmSUliUXNBYW14X3V5anRmM0Q0ZGVPS09UdGYteXFLaUNubWxycEhLdjZ6aFNyUDZn?oc=5",
-     "data": "2026-12-17T23:56:16.000Z",
-     "url": "https://www.instagram.com/reel/DhEZ6o9Kp8s/",
-     "imagem": null
-    },
-    {
-     "titulo": "🏆 GRANDE FINAL - PRINCIPAL MASCULINO 🥇 Linda jogada e golaçooooo! Carlinhos amplia o placar para o Magnus, na grande Final do Campeonato Paulista 2026, na Arena Sorocaba. MAGNUS 2️⃣ 🆚️ 0️⃣ CORINTHIANS #Futsal #FPFS #DNAFUTSA",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96SVd0SkEtalc1VVZBNnJJTkQ2aXdlQVo3QnNTa0dxaGtvNkNBRkszLXdiZWVwSFNuZTRVRndfTDlZX3ZXUWRBanR2YjZHQXd6cmlRNmRn?oc=5",
-     "data": "2026-12-17T23:55:16.000Z",
-     "url": "https://www.instagram.com/reel/DhEZHU1K8hZ/",
      "imagem": null
     }
    ],
@@ -3180,6 +3060,14 @@
      "data": "2026-12-16T16:58:28.000Z",
      "url": "https://araraquaraagora.com/noticia/66865/jorge-macedo-deixa-a-ferroviaria-apos-tres-acessos-como-diretor",
      "imagem": "https://araraquaraagora.com/cartao/_uploads/2026/12/apos-conquistar-tres-acessos-jorge-macedo-se-despede-da-ferroviaria-ea55a3702b4a3464.jpg?foco=50,50"
+    },
+    {
+     "titulo": "De projeto social a referência: Ferroviária celebra 25 anos de futebol feminino",
+     "fonte": "ge",
+     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNNl9CS0hyUW1jTFhoT3VhV0pvSTRjTDNndFZtTkJsNDJ1NE1kajM4a2txZVZua0toejQ0c29MZ2FqMThDQlF1bnAtSFg0eHBQYzRVM1Qwa0VEZ1EyRHJualVjbzFsLWpMRkhScEstWl9IZFN5amJBZ0YtRDBzWERtenhPYndpVW9ISWJXVUJtR0dxMEZLSTRlcEp2cDMyUWREZmFnZWpLOHVQT2o3QkNZQUpuU2d0S0xfMUQyeGx1SnM2RFlZZE1qaHVLYTZjNUw1eXBXY19BdktodElRczZUeUt5VG5QbUtRLUpveG51dlpDdVRGc3d2UTBqZWNON2REMEZ5VVptNE3SAZcCQVVfeXFMTUU2SF9RTHdXNlpHcEdJN3hENk9kTDdUbkQ0dFZJS2xMYkpsVlZiWnV3RHUwZ3BxRlJIUU5XRUhndU9BUERfb2Vpbm1rYlhlUFhpMUF2UC1iQ3pkRnhJTmx6cmRJNW1yVXJfd0VsS3VwVk1Hd3VBdU8wc09zUWJlek13M1FsSmQyRlJKYkFvdERJa3VrbW13M2Vudl9Wc2VzbUNuOUR0a0hta2hOSlRIVHg0cXpPb1FBcWhCX1JuVlFYeW9GZmFNcDZZYmJXQzFPNkVLZnQzeGx2VFhfZVo4MFdRZzExMDRkNkc0RE1pcU5uYjhzT055S21PbHFaUUVXT2NWaHRsM1dSMWpZb09NTDVNaHo2T21V?oc=5",
+     "data": "2026-12-16T14:00:01.000Z",
+     "url": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/ferroviaria/noticia/2026/12/16/de-projeto-social-a-referencia-ferroviaria-celebra-25-anos-de-futebol-feminino.ghtml",
+     "imagem": "https://s2-ge.glbimg.com/6gpdrkz7_LrwHDStPdS9j3oWHl8=/2047x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/6/V1c9ooTLyEFs8XlBtUTQ/55704454409-d518bd2b61-k.jpg"
     },
     {
      "titulo": "Paulistão: Noroeste acerta com lateral ex-Ponte e Bragantino",
@@ -3272,6 +3160,14 @@
      "imagem": null
     },
     {
+     "titulo": "#tbt de uma temporada muito especial no @vvarennagasaki_official 🇯🇵⚽️",
+     "fonte": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzUW1TX2tzN0o1d0IwWmROSHNkRDZLaUloY1pwYUhXZk5ESnk1Z2ExaGxPOWxCWWU2Tk8zdFpoTkZSdzN4RTBkRFFiRTN6V1V1VkJ5SlV3?oc=5",
+     "data": "2026-12-17T23:56:46.000Z",
+     "url": "https://www.instagram.com/reel/DhEaIr3vjw9/",
+     "imagem": null
+    },
+    {
      "titulo": "OS 90 MINUTOS INICIAIS JÁ FORAM! Quem será a grande campeã do @paulistaof? 💜🔥 E claro, aproveita que tá chegando o natal e garante o presente perfeito na @centauroesporte que é patrocinadora e apoiadora da competição, e ainda tem cupom pra",
      "fonte": "Instagram",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wYTJHOWhCUDcwYU5xaXE3ejk3V0EwTXZjcFhZdUx0aTlRbTR5SjdNaW1vREh4TzBPOVY0MTdicm9uVExnWjh1OE1RampydVVLcnBoQ3JB?oc=5",
@@ -3296,6 +3192,14 @@
      "imagem": null
     },
     {
+     "titulo": "Hoje foi dia de exames laboratoriais com a presença do @laboratorio.pasteur.sc e dos os nossos atletas, dando início aos preparativos para a pré-temporada.",
+     "fonte": "Instagram",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlamt3T3RtdEZROGNJMG15ZUxHSUV6Yy1qU2MzWUp3OHlYZGlHeHVzUndfZ20tWmQ5a0RGNmZHNHZaOThTaENmVmY1YVhKb2ZiWmY5aVp3?oc=5",
+     "data": "2026-12-17T15:42:22.000Z",
+     "url": "https://www.instagram.com/reel/DhDheszx11W/",
+     "imagem": null
+    },
+    {
      "titulo": "Registros de 𝒖𝒎 𝒅𝒊𝒂 𝒅𝒆 𝒄𝒉𝒖𝒗𝒂 𝒒𝒖𝒂𝒍𝒒𝒖𝒆𝒓 no CT do #OrgulhoDaBaixada.🌧️🍊 #VamosNova",
      "fonte": "Instagram",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MSzJRX0NvaGQ0aFJtT2NPN0hjZFJCckMxMEJwTU5wdHBPR0k0Vmw2YXg5OUtDYkJmdi1BdHhLeXk0c2hoSmhNb0p0OFhkTS1IcnpDX1d3?oc=5",
@@ -3309,22 +3213,6 @@
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qVnhIX292YmliYTNld1lfUUFnMFN1OXgyNVpfWW1XY0dsZDUzd2huN0o3dnJueHBETzVNWTcyc05MamEwVC1ZZnMxeWdQX0xLQkE?oc=5",
      "data": "2026-12-17T12:55:09.000Z",
      "url": "https://www.instagram.com/p/DhDOgO4Fga6/",
-     "imagem": null
-    },
-    {
-     "titulo": "Ele saiu de Presidente Prudente direto para a Champions League… e chorou quando ficou sozinho na República Tcheca. 😢⚽ João Sales conta como foi chegar à Europa sem falar a língua. Episódio completo no YouTube do Estúdio Fronteira. #EstudioFront",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzQ01Bd0FGaDFYUTNocEJwYWdib1lka0dhWV9YcDZjeGJTLXNKQWpGaXNMTW96Z1hLZE5YN2U4YWFVRkprSVVlSnpQcjM3VHo5ZWRaamtn?oc=5",
-     "data": "2026-12-17T12:48:05.000Z",
-     "url": "https://www.instagram.com/reel/DhDNoamOhm4/",
-     "imagem": null
-    },
-    {
-     "titulo": "Apenas 16 clubes do Rio de Janeiro estão no ranking nacional da CBF, e o Resende Futebol Clube é um deles! 🤩 Arraste para o lado e saiba mais informações sobre nosso projeto, que alcança grandes resultados com as categorias de base. 🏆",
-     "fonte": "Instagram",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41Qnh4NjB3N3FuTklrRkRLOXFIT1kwYTRRYlAwUmhNYlJOUGJuV2VsUGZXY3ZQU2pELUhGVUUwQUE2bkZ2VnZsZERwdm1OTk1Yb0E?oc=5",
-     "data": "2026-12-17T12:00:01.000Z",
-     "url": "https://www.instagram.com/p/DhDIM73Exya/",
      "imagem": null
     }
    ],
